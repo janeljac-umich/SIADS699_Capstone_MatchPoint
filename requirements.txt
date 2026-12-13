@@ -1,0 +1,35 @@
+# Python 3.12 (last tested with 3.12.15)
+# Install with: pip install -r requirements.txt
+# Versions match our last notebook run, except boto3 and s3fs,
+# which were pinned for compatibility.
+
+# Data processing
+numpy==2.5.4
+pandas==3.0.6
+pyarrow==25.0.0
+
+# Analysis and plots (02-04, 07)
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+# Preference extraction (04, 09)
+spacy==3.8.16
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# SBERT and DeBERTa (07, 09)
+torch==2.15.0
+transformers==5.24.1
+sentence-transformers==6.3.0
+
+# Matching API (09)
+requests==2.34.2
+boto3==1.43.117  # For S3 storage only
+
+# Raw data from S3 (01)
+s3fs==2026.9.0
+
+# Jupyter notebooks
+notebook==7.6.3
+ipykernel==7.4.0
+ipython==9.17.1
