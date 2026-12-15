@@ -26,8 +26,8 @@ The OkCupid dataset was originally published by Kim and Escobedo-Land (2015) and
 - **Permission:** OkCupid granted the authors permission to use the dataset under the condition that it remains public, as stated in the [revised dataset codebook](https://github.com/rudeboybert/JSE_OkCupid/blob/master/okcupid_codebook_revised.txt#L8) and the [original paper's Acknowledgements section](https://github.com/rudeboybert/JSE_OkCupid/blob/master/JSE_revised.Rnw). No separate dataset license is specified.
 - **Privacy:** Usernames are excluded. Links and email addresses are removed during preprocessing.
 - **Citations:**
-- Kim, A. Y., & Escobedo-Land, A. (2015). [OkCupid Profile Data for Introductory Statistics and Data Science Courses](https://doi.org/10.1080/10691898.2015.11889737).
-- [2021 publication addressing the OkCupid dataset](https://doi.org/10.1080/26939169.2021.1930812).
+	- Kim, A. Y., & Escobedo-Land, A. (2015). [OkCupid Profile Data for Introductory Statistics and Data Science Courses](https://doi.org/10.1080/10691898.2015.11889737).
+	- [2021 publication addressing the OkCupid dataset](https://doi.org/10.1080/26939169.2021.1930812).
 
 ## Repository Structure
 
