@@ -1,0 +1,18 @@
+profile_id,split,change,hypothesis,strength,this or these,item_id,question
+6321,train,new,I think this is mean.,unspecified,True,L6321n,c0
+7188,validation,dropped,I think this link is awesome.,unspecified,True,L7188d,c0
+14087,train,dropped,I am a mostly very sweet girl.,optional,False,L14087d,c0
+15570,train,dropped,I think this is funny.,unspecified,True,L15570d,c0
+19988,train,dropped,I also think anteaters are really cool.,unspecified,False,L19988d,c0
+20055,train,new,I have figured out how to enjoy life.,unspecified,False,L20055n,c0
+21310,train,dropped,I want to check out a show.,unspecified,False,L21310d,c0
+23109,train,dropped,I watch side with birdman.,unspecified,False,L23109d,c0
+27257,train,dropped,I find this youtube video funny as hell.,unspecified,True,L27257d,c0
+39372,train,dropped,I recognize the sheer amazingness in the dancing of these two.,unspecified,True,L39372d,c0
+40337,validation,new,I like to teach.,unspecified,False,L40337n,c0
+43281,validation,dropped,I eat books up.,unspecified,False,L43281d,c0
+43533,validation,dropped,"I identify with the waka flocka flame song ""hard in the paint"".",unspecified,False,L43533d,c0
+46640,train,new,I am going to the mall today.) (.,unspecified,False,L46640n,c0
+46968,train,new,I would love a spirited skill-trade.,unspecified,False,L46968n,c0
+53010,train,dropped,I like this one.,optional,True,L53010d,c0
+53731,train,dropped,"I am looking for general info, start with the sex workers outreach project.",unspecified,False,L53731d,c0

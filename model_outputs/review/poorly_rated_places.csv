@@ -1,0 +1,81 @@
+query_id,candidate_id,pair_id,pattern,score,reciprocal,query_side,candidate_side
+46626,12684,46626-12684,a reviewer could not tell on one side,0.8,0.0,fairly or better,can't tell
+20893,43971,20893-43971,a reviewer could not tell on one side,0.8,0.0,can't tell,can't tell
+20893,15359,20893-15359,a reviewer could not tell on one side,0.8,0.0,can't tell,can't tell
+20893,39393,20893-39393,a reviewer could not tell on one side,0.5714285714285715,0.0,fairly or better,can't tell
+59810,47054,59810-47054,a reviewer could not tell on one side,0.3333333333333333,0.0,can't tell,fairly or better
+48332,37226,48332-37226,a reviewer could not tell on one side,0.0,0.0,can't tell,a little
+48332,8689,48332-8689,a reviewer could not tell on one side,0.0,0.0,can't tell,fairly or better
+48332,37238,48332-37238,a reviewer could not tell on one side,0.0,0.0,can't tell,fairly or better
+48332,22640,48332-22640,a reviewer could not tell on one side,0.0,0.0,no,can't tell
+48332,46251,48332-46251,a reviewer could not tell on one side,0.0,0.0,can't tell,can't tell
+57702,47002,57702-47002,a reviewer could not tell on one side,0.25,0.0,can't tell,can't tell
+57702,41241,57702-41241,a reviewer could not tell on one side,0.0,0.0,can't tell,can't tell
+24876,43929,24876-43929,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,0.0,no,a little
+24876,19683,24876-19683,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,1.3333333333333333,a little,fairly or better
+55951,52519,55951-52519,the query person's wishes can't be checked for anyone,1.0,0.0,can't tell,can't tell
+55951,9068,55951-9068,the query person's wishes can't be checked for anyone,1.0,0.0,can't tell,can't tell
+55951,8259,55951-8259,the query person's wishes can't be checked for anyone,1.0,0.0,can't tell,fairly or better
+55951,23792,55951-23792,the query person's wishes can't be checked for anyone,0.6666666666666666,0.0,can't tell,fairly or better
+55951,9435,55951-9435,the query person's wishes can't be checked for anyone,0.6666666666666666,0.0,can't tell,fairly or better
+51064,57532,51064-57532,a reviewer could not tell on one side,0.0,0.0,can't tell,a little
+51064,31780,51064-31780,a reviewer could not tell on one side,0.0,0.0,can't tell,can't tell
+51064,27575,51064-27575,a reviewer marked a broken must,0.0,0.0,a little,no
+51064,9715,51064-9715,a reviewer could not tell on one side,0.0,0.0,can't tell,a little
+51064,4677,51064-4677,"no support both ways, shown to fill the five places",0.0,0.0,no,a little
+55006,23679,55006-23679,"no support both ways, shown to fill the five places",0.0,1.0,a little,a little
+55006,14252,55006-14252,"no support both ways, shown to fill the five places",0.0,0.0,no,a little
+55006,30557,55006-30557,"no support both ways, shown to fill the five places",0.0,0.0,no,a little
+6482,30892,6482-30892,"no support both ways, shown to fill the five places",0.0,0.0,no,a little
+6482,28013,6482-28013,a reviewer could not tell on one side,0.0,0.0,no,can't tell
+6482,5999,6482-5999,a reviewer could not tell on one side,0.0,0.0,a little,can't tell
+6482,58933,6482-58933,"no support both ways, shown to fill the five places",0.0,0.0,a little,no
+5872,52565,5872-52565,the query person's wishes can't be checked for anyone,0.0,0.0,can't tell,no
+5872,25420,5872-25420,the query person's wishes can't be checked for anyone,0.0,0.0,can't tell,can't tell
+5872,54421,5872-54421,the query person's wishes can't be checked for anyone,0.0,0.0,can't tell,can't tell
+5872,10107,5872-10107,the query person's wishes can't be checked for anyone,0.0,0.0,can't tell,a little
+50429,8730,50429-8730,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,1.5,fairly or better,a little
+50429,7204,50429-7204,a reviewer could not tell on one side,0.0,0.0,fairly or better,can't tell
+50429,4819,50429-4819,"no support both ways, shown to fill the five places",0.0,0.0,no,fairly or better
+45508,34126,45508-34126,a reviewer could not tell on one side,0.4,0.0,fairly or better,can't tell
+45508,59166,45508-59166,"no support both ways, shown to fill the five places",0.0,1.0,a little,a little
+18697,30758,18697-30758,"no support both ways, shown to fill the five places",0.0,1.3333333333333333,a little,fairly or better
+18697,38194,18697-38194,a reviewer could not tell on one side,0.0,0.0,a little,can't tell
+18697,1755,18697-1755,"no support both ways, shown to fill the five places",0.0,1.3333333333333333,a little,fairly or better
+18697,43971,18697-43971,a reviewer could not tell on one side,0.0,0.0,a little,can't tell
+54438,16199,54438-16199,"DeBERTa supported both sides, a reviewer rated a side lower",1.0,1.4285714285714286,a little,fairly or better
+54438,3037,54438-3037,a reviewer could not tell on one side,1.0,0.0,fairly or better,can't tell
+54438,24640,54438-24640,"DeBERTa supported both sides, a reviewer rated a side lower",1.0,1.0,a little,a little
+58440,38364,58440-38364,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,1.3333333333333333,a little,fairly or better
+10315,2615,10315-2615,a reviewer could not tell on one side,0.0,0.0,a little,can't tell
+10315,48714,10315-48714,"no support both ways, shown to fill the five places",0.0,0.0,no,no
+10315,40388,10315-40388,"no support both ways, shown to fill the five places",0.0,0.0,a little,no
+47448,53110,47448-53110,the query person's wishes can't be checked for anyone,1.0,0.0,can't tell,fairly or better
+47448,30390,47448-30390,the query person's wishes can't be checked for anyone,1.0,0.0,can't tell,fairly or better
+47448,31927,47448-31927,the query person's wishes can't be checked for anyone,1.0,0.0,can't tell,fairly or better
+47448,31917,47448-31917,the query person's wishes can't be checked for anyone,0.6666666666666666,0.0,can't tell,fairly or better
+47448,35503,47448-35503,the query person's wishes can't be checked for anyone,0.6666666666666666,0.0,can't tell,fairly or better
+38706,14514,38706-14514,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,1.3333333333333333,a little,fairly or better
+38706,10157,38706-10157,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,1.3333333333333333,fairly or better,a little
+38842,40951,38842-40951,"DeBERTa supported both sides, a reviewer rated a side lower",1.0,1.0,a little,a little
+38842,30957,38842-30957,a reviewer could not tell on one side,1.0,0.0,a little,can't tell
+38842,18228,38842-18228,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,0.0,fairly or better,no
+38842,42134,38842-42134,a reviewer could not tell on one side,0.6666666666666666,0.0,can't tell,can't tell
+41241,40388,41241-40388,"no support both ways, shown to fill the five places",0.0,2.0,a little,fairly or better
+41241,54866,41241-54866,"no support both ways, shown to fill the five places",0.0,0.0,no,a little
+41241,48078,41241-48078,a reviewer marked a broken must,0.0,0.0,no,a little
+41241,7660,41241-7660,"no support both ways, shown to fill the five places",0.0,0.0,no,no
+16142,20097,16142-20097,a reviewer could not tell on one side,0.0,0.0,fairly or better,can't tell
+26350,38424,26350-38424,a reviewer could not tell on one side,0.0,0.0,can't tell,fairly or better
+26350,47416,26350-47416,"no support both ways, shown to fill the five places",0.0,0.0,no,a little
+26350,31330,26350-31330,a reviewer could not tell on one side,0.0,0.0,can't tell,can't tell
+56077,30304,56077-30304,"DeBERTa supported both sides, a reviewer rated a side lower",1.0,1.3333333333333333,fairly or better,a little
+56077,6579,56077-6579,a reviewer could not tell on one side,0.8,0.0,can't tell,fairly or better
+56077,15278,56077-15278,"DeBERTa supported both sides, a reviewer rated a side lower",0.6666666666666666,1.0,a little,a little
+37290,50850,37290-50850,"DeBERTa supported both sides, a reviewer rated a side lower",1.0,1.3333333333333333,a little,fairly or better
+37290,5221,37290-5221,"no support both ways, shown to fill the five places",0.0,1.0,a little,a little
+37290,30892,37290-30892,"no support both ways, shown to fill the five places",0.0,1.0,a little,a little
+37290,42296,37290-42296,"no support both ways, shown to fill the five places",0.0,1.0,a little,a little
+18137,20790,18137-20790,a reviewer could not tell on one side,1.0,0.0,can't tell,fairly or better
+18137,42378,18137-42378,"DeBERTa supported both sides, a reviewer rated a side lower",1.0,1.3333333333333333,fairly or better,a little
+18137,1157,18137-1157,a reviewer could not tell on one side,0.6666666666666666,0.0,can't tell,a little

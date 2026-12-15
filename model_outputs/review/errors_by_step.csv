@@ -1,0 +1,12 @@
+step,what is counted,cases,of,shown by,share
+preferences (04),poorly rated places of query people whose wishes the reviewers could not check for anyone,14,80,reviewers' answers,18%
+first 90 people (SBERT),good people left out who were never in the shortlist,7,31,reviewers' answers and SBERT places,23%
+finding sentences (SBERT),"sides rated fairly or better without support, where no sentence was close enough to read",0,44,saved model outputs,0%
+finding sentences (SBERT),"the same sides, where the related sentences joined would be accepted",5,44,saved model outputs,11%
+DeBERTa,sides rated fairly or better where sentences were read and none accepted,44,164,reviewers' answers and saved model outputs,27%
+DeBERTa,sides DeBERTa supported that the reviewers rated no,2,175,reviewers' answers,1%
+DeBERTa,sides DeBERTa supported that the reviewers rated a little,23,175,reviewers' answers,13%
+reciprocal score,"good people left out with support on one side only, or on neither (score 0)",19,31,reviewers' answers and saved model outputs,61%
+the list of five,"poorly rated places with no support both ways, shown to fill the five places",19,80,saved model outputs,24%
+information in the profiles,poorly rated places where a reviewer could not tell on a side,45,80,reviewers' answers,56%
+dealbreakers,"poorly rated places a reviewer marked as breaking a must, none flagged by 07",2,80,reviewers' answers,2%

@@ -1,0 +1,6421 @@
+[
+ {
+  "batch_id": "batch_6b1e9f39f1bc81909603fb87aa642219",
+  "provider": "openai",
+  "judge": "sol",
+  "version": "evidence first",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "3a2f414dc8447c18f46d5c5a76c2ce9c",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "a19b9ca8dd09f574860acd4420c2c3d4",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "069e9064b69666ba01272808d4b3b836",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "ca6865a9b2678afb4d042516c86751e9",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "d1d17a258b772d811420e0913905c0a1",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   }
+  ],
+  "most": 0.6172,
+  "sent": "2026-12-13T13:35:54+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_01H5MYeQEzfPCmZUHrBnXguP",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "evidence first",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "113ec08ce1552ef11e2778f303d4f05f",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "f6ded0b201a088844a0fec67edc24620",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "2f6d49ff71c4320193876973ab326693",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "ebfcce572bfbcce7ead2681550277743",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "ff992022351d88190808dd0ac5bcbda1",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   }
+  ],
+  "most": 1.2343,
+  "sent": "2026-12-13T13:35:55+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "batch_6b1ea4a8560481909dd718bdd7edde6c",
+  "provider": "openai",
+  "judge": "sol",
+  "version": "zero-shot",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "edaaaa2640d183d1a943b2f99d0eae6b",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "55b67077d92b663f90fad03566f59f74",
+    "query_id": 10315,
+    "candidate_id": 1460,
+    "a": 10315,
+    "b": 1460
+   },
+   {
+    "key": "c5cad8cb36143f440cc9e1b04f15522c",
+    "query_id": 10315,
+    "candidate_id": 2322,
+    "a": 10315,
+    "b": 2322
+   },
+   {
+    "key": "4a0d8d2013daf2162231aa5408713c77",
+    "query_id": 10315,
+    "candidate_id": 2615,
+    "a": 10315,
+    "b": 2615
+   },
+   {
+    "key": "19f2c6e6046b185ecbd0a5179e4d0d69",
+    "query_id": 10315,
+    "candidate_id": 40388,
+    "a": 10315,
+    "b": 40388
+   },
+   {
+    "key": "d49a70c39dbec6a2efce6819cd503695",
+    "query_id": 10315,
+    "candidate_id": 42807,
+    "a": 10315,
+    "b": 42807
+   },
+   {
+    "key": "07d9d9ed81d6f7b0a98d8bedb2c760f5",
+    "query_id": 10315,
+    "candidate_id": 48714,
+    "a": 10315,
+    "b": 48714
+   },
+   {
+    "key": "a0ff72a5f1fae81aaaa004f26d24c94e",
+    "query_id": 26350,
+    "candidate_id": 23232,
+    "a": 26350,
+    "b": 23232
+   },
+   {
+    "key": "f4359d2f0d5bf0b7b39151d8da565c16",
+    "query_id": 26350,
+    "candidate_id": 28382,
+    "a": 26350,
+    "b": 28382
+   },
+   {
+    "key": "1f8391d2f6d83451667abb6feea412e3",
+    "query_id": 26350,
+    "candidate_id": 31330,
+    "a": 26350,
+    "b": 31330
+   },
+   {
+    "key": "8b635e4f7afcd3d4b4413f4272fd16d0",
+    "query_id": 26350,
+    "candidate_id": 38424,
+    "a": 26350,
+    "b": 38424
+   },
+   {
+    "key": "7233a5d42ffc6a222b95b014943451c7",
+    "query_id": 26350,
+    "candidate_id": 40115,
+    "a": 26350,
+    "b": 40115
+   },
+   {
+    "key": "159d2ceae12707ce81b3c0fd6048d4ec",
+    "query_id": 26350,
+    "candidate_id": 43278,
+    "a": 26350,
+    "b": 43278
+   },
+   {
+    "key": "5cdd0a4c8c12dc7507f0a881fbb01acd",
+    "query_id": 26350,
+    "candidate_id": 47416,
+    "a": 26350,
+    "b": 47416
+   },
+   {
+    "key": "071081efd4a02716f3f5199c7a8eb5ae",
+    "query_id": 37290,
+    "candidate_id": 12368,
+    "a": 37290,
+    "b": 12368
+   },
+   {
+    "key": "f3a7fa0dea73dff65fc20d3a079f7c06",
+    "query_id": 37290,
+    "candidate_id": 30892,
+    "a": 37290,
+    "b": 30892
+   },
+   {
+    "key": "5b012f11079eeeccfd904d0d730c731a",
+    "query_id": 37290,
+    "candidate_id": 42296,
+    "a": 37290,
+    "b": 42296
+   },
+   {
+    "key": "c6b52c4fa33b5f1fbb5fa384d13c0bb0",
+    "query_id": 37290,
+    "candidate_id": 48504,
+    "a": 37290,
+    "b": 48504
+   },
+   {
+    "key": "23641de5c608e09110471a0ab10517c5",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   },
+   {
+    "key": "98bf95cda57237e6839b6f790c6da399",
+    "query_id": 37290,
+    "candidate_id": 5221,
+    "a": 37290,
+    "b": 5221
+   },
+   {
+    "key": "0d718761a32ef7f0fd6b040f5ca63ce0",
+    "query_id": 37290,
+    "candidate_id": 54768,
+    "a": 37290,
+    "b": 54768
+   },
+   {
+    "key": "450a3daa0cd4cfcb773a713b2ae959cb",
+    "query_id": 37290,
+    "candidate_id": 9078,
+    "a": 37290,
+    "b": 9078
+   },
+   {
+    "key": "d2cb20a294d5c82ffa1b887d686c1c7d",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "916ba68332e3f9c2065cb1bf7d7e3d23",
+    "query_id": 41724,
+    "candidate_id": 14748,
+    "a": 41724,
+    "b": 14748
+   },
+   {
+    "key": "d7cb5193828b880bf663f08c497312cd",
+    "query_id": 41724,
+    "candidate_id": 248,
+    "a": 41724,
+    "b": 248
+   },
+   {
+    "key": "91a7bc0520d88676bfb45e9cc775320a",
+    "query_id": 41724,
+    "candidate_id": 32352,
+    "a": 41724,
+    "b": 32352
+   },
+   {
+    "key": "15b3df119416e8eb7e400ed35eadc6bd",
+    "query_id": 41724,
+    "candidate_id": 39340,
+    "a": 41724,
+    "b": 39340
+   },
+   {
+    "key": "7bf06b267c1819169dc3865b84063679",
+    "query_id": 41724,
+    "candidate_id": 40355,
+    "a": 41724,
+    "b": 40355
+   },
+   {
+    "key": "f1624d59434c1241aba3d95a51a32cf9",
+    "query_id": 41724,
+    "candidate_id": 44486,
+    "a": 41724,
+    "b": 44486
+   },
+   {
+    "key": "3d747bb5ab0c868330a18f0d5dc85c56",
+    "query_id": 41724,
+    "candidate_id": 56572,
+    "a": 41724,
+    "b": 56572
+   },
+   {
+    "key": "4146f8f4bcab945b7017a9788935f8ed",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "827c30255de850d1699ed31f6bb33803",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "24a467baf82de66005dc3d7c12ff4014",
+    "query_id": 43229,
+    "candidate_id": 17665,
+    "a": 43229,
+    "b": 17665
+   },
+   {
+    "key": "fc7a4044e112c88873121f9b8f19f9c1",
+    "query_id": 43229,
+    "candidate_id": 20161,
+    "a": 43229,
+    "b": 20161
+   },
+   {
+    "key": "1076f49c43885f8c0fc773cfe13acf1b",
+    "query_id": 43229,
+    "candidate_id": 23998,
+    "a": 43229,
+    "b": 23998
+   },
+   {
+    "key": "753b33870863aa65f35ec62a22ff29c9",
+    "query_id": 43229,
+    "candidate_id": 25065,
+    "a": 43229,
+    "b": 25065
+   },
+   {
+    "key": "595b6cb8dc439928a83671b7459a9584",
+    "query_id": 43229,
+    "candidate_id": 42672,
+    "a": 43229,
+    "b": 42672
+   },
+   {
+    "key": "bec86a857157cc550c80d5d51ceb2f0c",
+    "query_id": 43229,
+    "candidate_id": 44035,
+    "a": 43229,
+    "b": 44035
+   },
+   {
+    "key": "4e87aa5c92bb777a66572fa18c4cc45b",
+    "query_id": 43229,
+    "candidate_id": 44076,
+    "a": 43229,
+    "b": 44076
+   },
+   {
+    "key": "9d1db25357e1c5bed8c32487d636b0b3",
+    "query_id": 43229,
+    "candidate_id": 47571,
+    "a": 43229,
+    "b": 47571
+   },
+   {
+    "key": "3055157bfa01f84558915d8945d5c2f0",
+    "query_id": 43229,
+    "candidate_id": 52414,
+    "a": 43229,
+    "b": 52414
+   },
+   {
+    "key": "cdb9ffdaaec07a7919e321681d63e56d",
+    "query_id": 43229,
+    "candidate_id": 6636,
+    "a": 43229,
+    "b": 6636
+   },
+   {
+    "key": "145ad75ceef4079969ac4c9812fe02b6",
+    "query_id": 43229,
+    "candidate_id": 8066,
+    "a": 43229,
+    "b": 8066
+   },
+   {
+    "key": "636ca90e963c9d5931248c9de9e95eb4",
+    "query_id": 45508,
+    "candidate_id": 10099,
+    "a": 45508,
+    "b": 10099
+   },
+   {
+    "key": "0edca2204cf8957a2744c761e9e88bf1",
+    "query_id": 45508,
+    "candidate_id": 10686,
+    "a": 45508,
+    "b": 10686
+   },
+   {
+    "key": "16f92ab4981ace3f40d626a82486f749",
+    "query_id": 45508,
+    "candidate_id": 13902,
+    "a": 45508,
+    "b": 13902
+   },
+   {
+    "key": "365f25f2bad86d6811a752d379b8be8a",
+    "query_id": 45508,
+    "candidate_id": 20209,
+    "a": 45508,
+    "b": 20209
+   },
+   {
+    "key": "42d5ef96ed4b0c44d02d086649fccdc8",
+    "query_id": 45508,
+    "candidate_id": 24501,
+    "a": 45508,
+    "b": 24501
+   },
+   {
+    "key": "ba19f4ae194729ea2311cee357c5c7b3",
+    "query_id": 45508,
+    "candidate_id": 34126,
+    "a": 45508,
+    "b": 34126
+   },
+   {
+    "key": "0aaf3839c6d695cca478ddf0e8a9694c",
+    "query_id": 45508,
+    "candidate_id": 42672,
+    "a": 45508,
+    "b": 42672
+   },
+   {
+    "key": "779820834bae434b176a3712fb2b69ff",
+    "query_id": 45508,
+    "candidate_id": 50684,
+    "a": 45508,
+    "b": 50684
+   },
+   {
+    "key": "437a5ef4c9fd6087d4b508e65bcc6edc",
+    "query_id": 45508,
+    "candidate_id": 59166,
+    "a": 45508,
+    "b": 59166
+   },
+   {
+    "key": "cf52638b9b3ca55d2dc40022aa29d41f",
+    "query_id": 45508,
+    "candidate_id": 8066,
+    "a": 45508,
+    "b": 8066
+   },
+   {
+    "key": "39b10610070a2518c8fc102f9f012ee0",
+    "query_id": 48332,
+    "candidate_id": 18224,
+    "a": 48332,
+    "b": 18224
+   },
+   {
+    "key": "6ae26e2cfaecd043475499ac7a8e4100",
+    "query_id": 48332,
+    "candidate_id": 22640,
+    "a": 48332,
+    "b": 22640
+   },
+   {
+    "key": "8b27ca74a4b6c90e71a875fcff95fc55",
+    "query_id": 48332,
+    "candidate_id": 37226,
+    "a": 48332,
+    "b": 37226
+   },
+   {
+    "key": "26ac198fc8d4da0bf7cc2dc2726b5989",
+    "query_id": 48332,
+    "candidate_id": 37238,
+    "a": 48332,
+    "b": 37238
+   },
+   {
+    "key": "e1f0c9b77b30a7c6ea01e4e643247f17",
+    "query_id": 48332,
+    "candidate_id": 46251,
+    "a": 48332,
+    "b": 46251
+   },
+   {
+    "key": "1efd501176a58601b50b5e08dede0d5f",
+    "query_id": 48332,
+    "candidate_id": 56662,
+    "a": 48332,
+    "b": 56662
+   },
+   {
+    "key": "67ad659cc1b7955c88c1677f21c323ac",
+    "query_id": 48332,
+    "candidate_id": 8689,
+    "a": 48332,
+    "b": 8689
+   },
+   {
+    "key": "72e78008b4f66b8e9a74d42935d6fead",
+    "query_id": 55951,
+    "candidate_id": 1781,
+    "a": 55951,
+    "b": 1781
+   },
+   {
+    "key": "d4d5d6b08b988b96b65c51a26c7934e0",
+    "query_id": 55951,
+    "candidate_id": 23792,
+    "a": 55951,
+    "b": 23792
+   },
+   {
+    "key": "a05a2785845d7ede524720428ede0aaf",
+    "query_id": 55951,
+    "candidate_id": 29211,
+    "a": 55951,
+    "b": 29211
+   },
+   {
+    "key": "cf4396ab2d9cce845fd6c016166faaca",
+    "query_id": 55951,
+    "candidate_id": 33387,
+    "a": 55951,
+    "b": 33387
+   },
+   {
+    "key": "676a70bab86c1f05a5e24507a93c3229",
+    "query_id": 55951,
+    "candidate_id": 35557,
+    "a": 55951,
+    "b": 35557
+   },
+   {
+    "key": "94a82f9141628a5478855f8d690ef755",
+    "query_id": 55951,
+    "candidate_id": 39319,
+    "a": 55951,
+    "b": 39319
+   },
+   {
+    "key": "3908dc2c8629cd5b0d8cf2385948a106",
+    "query_id": 55951,
+    "candidate_id": 52519,
+    "a": 55951,
+    "b": 52519
+   },
+   {
+    "key": "9518a6089540f36f0ef322dca4c84382",
+    "query_id": 55951,
+    "candidate_id": 7436,
+    "a": 55951,
+    "b": 7436
+   },
+   {
+    "key": "65894738d51a5d119e5ffb43c3b83a34",
+    "query_id": 55951,
+    "candidate_id": 8259,
+    "a": 55951,
+    "b": 8259
+   },
+   {
+    "key": "24ddf61eae1b047651f8a457e45f7bfb",
+    "query_id": 55951,
+    "candidate_id": 9068,
+    "a": 55951,
+    "b": 9068
+   },
+   {
+    "key": "7ea814b4837ec09eddeb1e2975ecb908",
+    "query_id": 55951,
+    "candidate_id": 9435,
+    "a": 55951,
+    "b": 9435
+   },
+   {
+    "key": "ef7f7d9153a6710e7e57984f4a205961",
+    "query_id": 58440,
+    "candidate_id": 11234,
+    "a": 58440,
+    "b": 11234
+   },
+   {
+    "key": "8dfa2ec7c1175d098d37a42a67606ab2",
+    "query_id": 58440,
+    "candidate_id": 17854,
+    "a": 58440,
+    "b": 17854
+   },
+   {
+    "key": "7e2eaa3edeb08bd2e65546b214ed0cfd",
+    "query_id": 58440,
+    "candidate_id": 27691,
+    "a": 58440,
+    "b": 27691
+   },
+   {
+    "key": "209d387e94e8f3777ce921dfd9068594",
+    "query_id": 58440,
+    "candidate_id": 29674,
+    "a": 58440,
+    "b": 29674
+   },
+   {
+    "key": "2b396180fa8d321b4f0b1e96e8711f70",
+    "query_id": 58440,
+    "candidate_id": 31398,
+    "a": 58440,
+    "b": 31398
+   },
+   {
+    "key": "a1ecc02d09b22436cead357865ac6988",
+    "query_id": 58440,
+    "candidate_id": 34040,
+    "a": 58440,
+    "b": 34040
+   },
+   {
+    "key": "c31f91b725122cc9f4702fc41dd2f816",
+    "query_id": 58440,
+    "candidate_id": 35191,
+    "a": 58440,
+    "b": 35191
+   },
+   {
+    "key": "b2d92061991393242f4bc412613a8cb5",
+    "query_id": 58440,
+    "candidate_id": 38364,
+    "a": 58440,
+    "b": 38364
+   },
+   {
+    "key": "591c8c26b21f69c39edd801dc27f66bf",
+    "query_id": 58440,
+    "candidate_id": 42963,
+    "a": 58440,
+    "b": 42963
+   },
+   {
+    "key": "6805180ad2a6e23fa67bccf8c2a815b7",
+    "query_id": 58440,
+    "candidate_id": 47544,
+    "a": 58440,
+    "b": 47544
+   },
+   {
+    "key": "547850b0c5b5f0763d188bb968d9a9df",
+    "query_id": 58440,
+    "candidate_id": 53533,
+    "a": 58440,
+    "b": 53533
+   },
+   {
+    "key": "0d4f92e9b145c697bfb276e6a5d4cff2",
+    "query_id": 58440,
+    "candidate_id": 8757,
+    "a": 58440,
+    "b": 8757
+   }
+  ],
+  "most": 2.5301,
+  "sent": "2026-12-13T13:59:04+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "batch_6b1ea4aaa8888190b002df916c3a6f48",
+  "provider": "openai",
+  "judge": "sol",
+  "version": "few-shot",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "854811ab3ab12a8e31f0e9ef1acaf74b",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "49bd9efc56a92e55c2388be92b6f5041",
+    "query_id": 10315,
+    "candidate_id": 1460,
+    "a": 10315,
+    "b": 1460
+   },
+   {
+    "key": "c0e59318e5812b4d018af3b5e3b9d457",
+    "query_id": 10315,
+    "candidate_id": 2322,
+    "a": 10315,
+    "b": 2322
+   },
+   {
+    "key": "edafc7fd21a2abf040d8c9020ee79dcf",
+    "query_id": 10315,
+    "candidate_id": 2615,
+    "a": 10315,
+    "b": 2615
+   },
+   {
+    "key": "1869f84a94a894af49e73ccf831d047c",
+    "query_id": 10315,
+    "candidate_id": 40388,
+    "a": 10315,
+    "b": 40388
+   },
+   {
+    "key": "d17f882a63a2e68e853c4cb67662bbe9",
+    "query_id": 10315,
+    "candidate_id": 42807,
+    "a": 10315,
+    "b": 42807
+   },
+   {
+    "key": "c2f62a22214c103c233aaf304862cc7c",
+    "query_id": 10315,
+    "candidate_id": 48714,
+    "a": 10315,
+    "b": 48714
+   },
+   {
+    "key": "51071e976634a938d590d2ceeec0f91d",
+    "query_id": 26350,
+    "candidate_id": 23232,
+    "a": 26350,
+    "b": 23232
+   },
+   {
+    "key": "185d541d223435804db3fc3ad4c50658",
+    "query_id": 26350,
+    "candidate_id": 28382,
+    "a": 26350,
+    "b": 28382
+   },
+   {
+    "key": "1fd5595401c4b1bdcb96f35bebecc41e",
+    "query_id": 26350,
+    "candidate_id": 31330,
+    "a": 26350,
+    "b": 31330
+   },
+   {
+    "key": "e96336b797e7670ed70fde8fe9d5da16",
+    "query_id": 26350,
+    "candidate_id": 38424,
+    "a": 26350,
+    "b": 38424
+   },
+   {
+    "key": "6cc967fa4068fe2ef8409c5bdee00694",
+    "query_id": 26350,
+    "candidate_id": 40115,
+    "a": 26350,
+    "b": 40115
+   },
+   {
+    "key": "14fd481dead1f0c5700a583c5ffa99cd",
+    "query_id": 26350,
+    "candidate_id": 43278,
+    "a": 26350,
+    "b": 43278
+   },
+   {
+    "key": "df59ef67e6780eef2e6124c8ba435da9",
+    "query_id": 26350,
+    "candidate_id": 47416,
+    "a": 26350,
+    "b": 47416
+   },
+   {
+    "key": "b6d34f945c121c16e602682d569107ee",
+    "query_id": 37290,
+    "candidate_id": 12368,
+    "a": 37290,
+    "b": 12368
+   },
+   {
+    "key": "33181eebfd68416d8f103b152cfac5dc",
+    "query_id": 37290,
+    "candidate_id": 30892,
+    "a": 37290,
+    "b": 30892
+   },
+   {
+    "key": "b828f5f9a5ab2f54ab2fa0bc5d98d70d",
+    "query_id": 37290,
+    "candidate_id": 42296,
+    "a": 37290,
+    "b": 42296
+   },
+   {
+    "key": "4bf851358d3ce82adaa4b0a1c90c9e87",
+    "query_id": 37290,
+    "candidate_id": 48504,
+    "a": 37290,
+    "b": 48504
+   },
+   {
+    "key": "0f15bd428e23dd60a6e2165c428269be",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   },
+   {
+    "key": "31edcc915925c7fd097c62801cf7bc83",
+    "query_id": 37290,
+    "candidate_id": 5221,
+    "a": 37290,
+    "b": 5221
+   },
+   {
+    "key": "aadb9ff937628542c9ff0f7c3967333f",
+    "query_id": 37290,
+    "candidate_id": 54768,
+    "a": 37290,
+    "b": 54768
+   },
+   {
+    "key": "5850e06d56ff2f30ec56fc0b15267dd6",
+    "query_id": 37290,
+    "candidate_id": 9078,
+    "a": 37290,
+    "b": 9078
+   },
+   {
+    "key": "97f70827164cc9ef365d40ae3fd1f3dd",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "b4a1c56663691cb58428ebf274e93f12",
+    "query_id": 41724,
+    "candidate_id": 14748,
+    "a": 41724,
+    "b": 14748
+   },
+   {
+    "key": "ca3e30fbc73ba1b097f9d108e4d10578",
+    "query_id": 41724,
+    "candidate_id": 248,
+    "a": 41724,
+    "b": 248
+   },
+   {
+    "key": "3400c6ad80c8a69e3a3f89bdb0a9eefd",
+    "query_id": 41724,
+    "candidate_id": 32352,
+    "a": 41724,
+    "b": 32352
+   },
+   {
+    "key": "bc4ddf10687c4be5143d3b01d118c040",
+    "query_id": 41724,
+    "candidate_id": 39340,
+    "a": 41724,
+    "b": 39340
+   },
+   {
+    "key": "3377ee665d02d1889efd9b12f85d1b2c",
+    "query_id": 41724,
+    "candidate_id": 40355,
+    "a": 41724,
+    "b": 40355
+   },
+   {
+    "key": "68fd054d51132102050e9c9aba8ddb13",
+    "query_id": 41724,
+    "candidate_id": 44486,
+    "a": 41724,
+    "b": 44486
+   },
+   {
+    "key": "a75fcd33c6f1b9ca467789f17d9c3581",
+    "query_id": 41724,
+    "candidate_id": 56572,
+    "a": 41724,
+    "b": 56572
+   },
+   {
+    "key": "96a6ac0f650e133398e260c083fdeec8",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "61bd21d2d1da5fb09eab70d451b3f093",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "e42605214ff7c560d919257b55d2928c",
+    "query_id": 43229,
+    "candidate_id": 17665,
+    "a": 43229,
+    "b": 17665
+   },
+   {
+    "key": "5afe5a0fcd01bd89ca39cba8406ca998",
+    "query_id": 43229,
+    "candidate_id": 20161,
+    "a": 43229,
+    "b": 20161
+   },
+   {
+    "key": "4d0e050987accc0ad1ed7b3f12377277",
+    "query_id": 43229,
+    "candidate_id": 23998,
+    "a": 43229,
+    "b": 23998
+   },
+   {
+    "key": "4575455d7436ea25c8967ae77caee071",
+    "query_id": 43229,
+    "candidate_id": 25065,
+    "a": 43229,
+    "b": 25065
+   },
+   {
+    "key": "2881385fd2a50ec14d747b81b4ebbe2f",
+    "query_id": 43229,
+    "candidate_id": 42672,
+    "a": 43229,
+    "b": 42672
+   },
+   {
+    "key": "7b825939a6be88e46cd58457c4e13014",
+    "query_id": 43229,
+    "candidate_id": 44035,
+    "a": 43229,
+    "b": 44035
+   },
+   {
+    "key": "8289e686fadc031d3ac5d82eadd8e58e",
+    "query_id": 43229,
+    "candidate_id": 44076,
+    "a": 43229,
+    "b": 44076
+   },
+   {
+    "key": "b5a1b7ff93e9c5af0f63f9ced28f30f3",
+    "query_id": 43229,
+    "candidate_id": 47571,
+    "a": 43229,
+    "b": 47571
+   },
+   {
+    "key": "774b280eaf1f2e521bf365386203f2a1",
+    "query_id": 43229,
+    "candidate_id": 52414,
+    "a": 43229,
+    "b": 52414
+   },
+   {
+    "key": "7fc7f5b591d55ec7605a2687088c27c3",
+    "query_id": 43229,
+    "candidate_id": 6636,
+    "a": 43229,
+    "b": 6636
+   },
+   {
+    "key": "6cba12abacc700ff9bd6def8ce27cc75",
+    "query_id": 43229,
+    "candidate_id": 8066,
+    "a": 43229,
+    "b": 8066
+   },
+   {
+    "key": "ed4da900e4aabee8be829bf52443dcec",
+    "query_id": 45508,
+    "candidate_id": 10099,
+    "a": 45508,
+    "b": 10099
+   },
+   {
+    "key": "335fee9b780301c6dfa6bf693d34d7d4",
+    "query_id": 45508,
+    "candidate_id": 10686,
+    "a": 45508,
+    "b": 10686
+   },
+   {
+    "key": "71923597aec1080bf6aad20052af5571",
+    "query_id": 45508,
+    "candidate_id": 13902,
+    "a": 45508,
+    "b": 13902
+   },
+   {
+    "key": "8b75c203f00d608a03b5a7b557312e9b",
+    "query_id": 45508,
+    "candidate_id": 20209,
+    "a": 45508,
+    "b": 20209
+   },
+   {
+    "key": "255a2bc436831d250b80e147c736b503",
+    "query_id": 45508,
+    "candidate_id": 24501,
+    "a": 45508,
+    "b": 24501
+   },
+   {
+    "key": "81cabc2141a4171fa5a322f684511a1c",
+    "query_id": 45508,
+    "candidate_id": 34126,
+    "a": 45508,
+    "b": 34126
+   },
+   {
+    "key": "b5023487d7272b7ac56e6e3eedb6c78f",
+    "query_id": 45508,
+    "candidate_id": 42672,
+    "a": 45508,
+    "b": 42672
+   },
+   {
+    "key": "d095a3f943b6929bcdd931b8b50ddcd1",
+    "query_id": 45508,
+    "candidate_id": 50684,
+    "a": 45508,
+    "b": 50684
+   },
+   {
+    "key": "655e4573b1dff509ce28bb1e24a5c961",
+    "query_id": 45508,
+    "candidate_id": 59166,
+    "a": 45508,
+    "b": 59166
+   },
+   {
+    "key": "61c104e525fc60cf450a9ce537c35f16",
+    "query_id": 45508,
+    "candidate_id": 8066,
+    "a": 45508,
+    "b": 8066
+   },
+   {
+    "key": "4884c9a4110e3701c2432e44d93ed157",
+    "query_id": 48332,
+    "candidate_id": 18224,
+    "a": 48332,
+    "b": 18224
+   },
+   {
+    "key": "280898c30132e498686aea82f789b120",
+    "query_id": 48332,
+    "candidate_id": 22640,
+    "a": 48332,
+    "b": 22640
+   },
+   {
+    "key": "ccee21e9c0b78147a36e3cae13be6593",
+    "query_id": 48332,
+    "candidate_id": 37226,
+    "a": 48332,
+    "b": 37226
+   },
+   {
+    "key": "c1718af21272e7d1324d512e16f1bdaa",
+    "query_id": 48332,
+    "candidate_id": 37238,
+    "a": 48332,
+    "b": 37238
+   },
+   {
+    "key": "006638cf2e4b8156ff4f64c243b6297f",
+    "query_id": 48332,
+    "candidate_id": 46251,
+    "a": 48332,
+    "b": 46251
+   },
+   {
+    "key": "93d73e8dca5424f6dced41575d3981de",
+    "query_id": 48332,
+    "candidate_id": 56662,
+    "a": 48332,
+    "b": 56662
+   },
+   {
+    "key": "1d7007c11530092b3aa2e0c1f10f3233",
+    "query_id": 48332,
+    "candidate_id": 8689,
+    "a": 48332,
+    "b": 8689
+   },
+   {
+    "key": "355cfed43e44f8b434f1bba5ea5bc6bf",
+    "query_id": 55951,
+    "candidate_id": 1781,
+    "a": 55951,
+    "b": 1781
+   },
+   {
+    "key": "d688cc833c6c800ea0dc16273b52e34c",
+    "query_id": 55951,
+    "candidate_id": 23792,
+    "a": 55951,
+    "b": 23792
+   },
+   {
+    "key": "069300e1f6cbfefbd025d2fd63387b21",
+    "query_id": 55951,
+    "candidate_id": 29211,
+    "a": 55951,
+    "b": 29211
+   },
+   {
+    "key": "f5510a94ed791b09c2d94642655c966a",
+    "query_id": 55951,
+    "candidate_id": 33387,
+    "a": 55951,
+    "b": 33387
+   },
+   {
+    "key": "87638ab58193a03031be58d3f45daace",
+    "query_id": 55951,
+    "candidate_id": 35557,
+    "a": 55951,
+    "b": 35557
+   },
+   {
+    "key": "187ee3a62ddfaee92161f0d67d49c0be",
+    "query_id": 55951,
+    "candidate_id": 39319,
+    "a": 55951,
+    "b": 39319
+   },
+   {
+    "key": "d560a1f22b914c5bf8830905384a2773",
+    "query_id": 55951,
+    "candidate_id": 52519,
+    "a": 55951,
+    "b": 52519
+   },
+   {
+    "key": "350a86654dc1be43f42268d021ebc37a",
+    "query_id": 55951,
+    "candidate_id": 7436,
+    "a": 55951,
+    "b": 7436
+   },
+   {
+    "key": "020bccfa9f21f3e7407553f8649c5e0d",
+    "query_id": 55951,
+    "candidate_id": 8259,
+    "a": 55951,
+    "b": 8259
+   },
+   {
+    "key": "08be69b8b43b17cd3229e58e9532ad73",
+    "query_id": 55951,
+    "candidate_id": 9068,
+    "a": 55951,
+    "b": 9068
+   },
+   {
+    "key": "1fecad9d5c3e545efbcaf56922c01f41",
+    "query_id": 55951,
+    "candidate_id": 9435,
+    "a": 55951,
+    "b": 9435
+   },
+   {
+    "key": "2c8deba1f509ec0efe67deb124af1e43",
+    "query_id": 58440,
+    "candidate_id": 11234,
+    "a": 58440,
+    "b": 11234
+   },
+   {
+    "key": "d0c44ec9115f987e7cbb8ffb3e9939cd",
+    "query_id": 58440,
+    "candidate_id": 17854,
+    "a": 58440,
+    "b": 17854
+   },
+   {
+    "key": "77ce3dcca79d1f0089a62b57c2f1ada1",
+    "query_id": 58440,
+    "candidate_id": 27691,
+    "a": 58440,
+    "b": 27691
+   },
+   {
+    "key": "3badb650c666514146235d9dc842b603",
+    "query_id": 58440,
+    "candidate_id": 29674,
+    "a": 58440,
+    "b": 29674
+   },
+   {
+    "key": "1f4081498866687043d355b20d436947",
+    "query_id": 58440,
+    "candidate_id": 31398,
+    "a": 58440,
+    "b": 31398
+   },
+   {
+    "key": "82511243c2d00ccc8841acb1d1cb8ac7",
+    "query_id": 58440,
+    "candidate_id": 34040,
+    "a": 58440,
+    "b": 34040
+   },
+   {
+    "key": "739a71aee110041627e454a90268da5b",
+    "query_id": 58440,
+    "candidate_id": 35191,
+    "a": 58440,
+    "b": 35191
+   },
+   {
+    "key": "0c9cef580db4fd6139933569040c0662",
+    "query_id": 58440,
+    "candidate_id": 38364,
+    "a": 58440,
+    "b": 38364
+   },
+   {
+    "key": "d0bd98c87ede58098c0defc6dbef9c1f",
+    "query_id": 58440,
+    "candidate_id": 42963,
+    "a": 58440,
+    "b": 42963
+   },
+   {
+    "key": "afd9d2928cd00a62881ff7d1c0df8854",
+    "query_id": 58440,
+    "candidate_id": 47544,
+    "a": 58440,
+    "b": 47544
+   },
+   {
+    "key": "2f57a8f98ed204abf9911d989ad95ddc",
+    "query_id": 58440,
+    "candidate_id": 53533,
+    "a": 58440,
+    "b": 53533
+   },
+   {
+    "key": "a07758a5d56a517d9c845f06691c973e",
+    "query_id": 58440,
+    "candidate_id": 8757,
+    "a": 58440,
+    "b": 8757
+   }
+  ],
+  "most": 5.3,
+  "sent": "2026-12-13T13:59:06+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "batch_6b1ea4ac80ec8190881bb83c35f7feb9",
+  "provider": "openai",
+  "judge": "sol",
+  "version": "evidence first",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "3a5b6682bf1387fc43d4bc489b9c13e6",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "de94594e826351502922876c076bccf2",
+    "query_id": 10315,
+    "candidate_id": 1460,
+    "a": 10315,
+    "b": 1460
+   },
+   {
+    "key": "8081c1f13d986dc86bedb41deebe3259",
+    "query_id": 10315,
+    "candidate_id": 2322,
+    "a": 10315,
+    "b": 2322
+   },
+   {
+    "key": "909ad8aa931f8969b4067cda4d7e43f5",
+    "query_id": 10315,
+    "candidate_id": 2615,
+    "a": 10315,
+    "b": 2615
+   },
+   {
+    "key": "a79db89e70f33a50b08c456da04684d5",
+    "query_id": 10315,
+    "candidate_id": 40388,
+    "a": 10315,
+    "b": 40388
+   },
+   {
+    "key": "25f4016e80625adbc1fe84a7f4646188",
+    "query_id": 10315,
+    "candidate_id": 42807,
+    "a": 10315,
+    "b": 42807
+   },
+   {
+    "key": "7de80119eb9789853027386aae0c2468",
+    "query_id": 10315,
+    "candidate_id": 48714,
+    "a": 10315,
+    "b": 48714
+   },
+   {
+    "key": "2921a1dc94a97524d557ed1172d6a1ae",
+    "query_id": 26350,
+    "candidate_id": 23232,
+    "a": 26350,
+    "b": 23232
+   },
+   {
+    "key": "3e1e061122a49f8d82fd6fc04454e49f",
+    "query_id": 26350,
+    "candidate_id": 28382,
+    "a": 26350,
+    "b": 28382
+   },
+   {
+    "key": "41a796e0424e28cfd189f4c4a5eee4c3",
+    "query_id": 26350,
+    "candidate_id": 31330,
+    "a": 26350,
+    "b": 31330
+   },
+   {
+    "key": "79d90edbf57f71bce6e3bb51e22c85fa",
+    "query_id": 26350,
+    "candidate_id": 38424,
+    "a": 26350,
+    "b": 38424
+   },
+   {
+    "key": "540a84bf1a099ed6d063643c09ae40f8",
+    "query_id": 26350,
+    "candidate_id": 40115,
+    "a": 26350,
+    "b": 40115
+   },
+   {
+    "key": "bff31349455589c36900a0df660032e4",
+    "query_id": 26350,
+    "candidate_id": 43278,
+    "a": 26350,
+    "b": 43278
+   },
+   {
+    "key": "d6b6d53b424f54cc759ba02ca9fd4c84",
+    "query_id": 26350,
+    "candidate_id": 47416,
+    "a": 26350,
+    "b": 47416
+   },
+   {
+    "key": "ce75e357552768f265e2db951325470b",
+    "query_id": 37290,
+    "candidate_id": 12368,
+    "a": 37290,
+    "b": 12368
+   },
+   {
+    "key": "f962056a1709155896f4aa4c2915e0c0",
+    "query_id": 37290,
+    "candidate_id": 30892,
+    "a": 37290,
+    "b": 30892
+   },
+   {
+    "key": "4dac60917975a66ae5cc1dd928dbaaaf",
+    "query_id": 37290,
+    "candidate_id": 42296,
+    "a": 37290,
+    "b": 42296
+   },
+   {
+    "key": "7c6103fe59d54d24c20eae0388866a43",
+    "query_id": 37290,
+    "candidate_id": 48504,
+    "a": 37290,
+    "b": 48504
+   },
+   {
+    "key": "921254b2b5eac47ee564e51bf6fc1b57",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   },
+   {
+    "key": "69150fc9f105f2045570e269c41cc78d",
+    "query_id": 37290,
+    "candidate_id": 5221,
+    "a": 37290,
+    "b": 5221
+   },
+   {
+    "key": "df5a697f0dc9353e97deff346205d429",
+    "query_id": 37290,
+    "candidate_id": 54768,
+    "a": 37290,
+    "b": 54768
+   },
+   {
+    "key": "2e07ffd5363c348d8840cbc34d50cc5d",
+    "query_id": 37290,
+    "candidate_id": 9078,
+    "a": 37290,
+    "b": 9078
+   },
+   {
+    "key": "d224d8b4473932aae40a636f726a5203",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "c34a1d1d8b246bf8c2fcb57593f82364",
+    "query_id": 41724,
+    "candidate_id": 14748,
+    "a": 41724,
+    "b": 14748
+   },
+   {
+    "key": "e8c409473786c0ceafcbfb1aea4da8d5",
+    "query_id": 41724,
+    "candidate_id": 248,
+    "a": 41724,
+    "b": 248
+   },
+   {
+    "key": "b7ad3f48d00f1254bb88e11e7d546de9",
+    "query_id": 41724,
+    "candidate_id": 32352,
+    "a": 41724,
+    "b": 32352
+   },
+   {
+    "key": "264258a892fbcd2cef863d83a451a506",
+    "query_id": 41724,
+    "candidate_id": 39340,
+    "a": 41724,
+    "b": 39340
+   },
+   {
+    "key": "240458e1e035fe17c521efd27ada8091",
+    "query_id": 41724,
+    "candidate_id": 40355,
+    "a": 41724,
+    "b": 40355
+   },
+   {
+    "key": "cfd322c132a023b8d7e53ba0ca496570",
+    "query_id": 41724,
+    "candidate_id": 44486,
+    "a": 41724,
+    "b": 44486
+   },
+   {
+    "key": "9e34e35f9c6274d25188235063761f24",
+    "query_id": 41724,
+    "candidate_id": 56572,
+    "a": 41724,
+    "b": 56572
+   },
+   {
+    "key": "edd7591c8c669ec2595e84cd45553ed1",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "ef43f4fdc4198467b162e18c1bb05d04",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "aa8d62de9f00132a69008e030c45bfcb",
+    "query_id": 43229,
+    "candidate_id": 17665,
+    "a": 43229,
+    "b": 17665
+   },
+   {
+    "key": "099f5f23f87531c6d416fa4ec8ba6846",
+    "query_id": 43229,
+    "candidate_id": 20161,
+    "a": 43229,
+    "b": 20161
+   },
+   {
+    "key": "c3e6b1d1d5bdd169c885b12ba81d308e",
+    "query_id": 43229,
+    "candidate_id": 23998,
+    "a": 43229,
+    "b": 23998
+   },
+   {
+    "key": "81744569fde3b9e07fdb3371dbd71dc9",
+    "query_id": 43229,
+    "candidate_id": 25065,
+    "a": 43229,
+    "b": 25065
+   },
+   {
+    "key": "7c95a5692c3790ac245dcbb5f390d7a9",
+    "query_id": 43229,
+    "candidate_id": 42672,
+    "a": 43229,
+    "b": 42672
+   },
+   {
+    "key": "caf7a83bbb888e1f3ce5d629a494af4c",
+    "query_id": 43229,
+    "candidate_id": 44035,
+    "a": 43229,
+    "b": 44035
+   },
+   {
+    "key": "b483854dc15ff5da1848f2f2fb04e438",
+    "query_id": 43229,
+    "candidate_id": 44076,
+    "a": 43229,
+    "b": 44076
+   },
+   {
+    "key": "0f75529780dbfee447f707be2f5bccb5",
+    "query_id": 43229,
+    "candidate_id": 47571,
+    "a": 43229,
+    "b": 47571
+   },
+   {
+    "key": "a452987a1755dc9475def652fff66d94",
+    "query_id": 43229,
+    "candidate_id": 52414,
+    "a": 43229,
+    "b": 52414
+   },
+   {
+    "key": "956bf9495e6dd50f6cfa6797b5dc5797",
+    "query_id": 43229,
+    "candidate_id": 6636,
+    "a": 43229,
+    "b": 6636
+   },
+   {
+    "key": "ae78535c32fb12460e8517e7df7a35b7",
+    "query_id": 43229,
+    "candidate_id": 8066,
+    "a": 43229,
+    "b": 8066
+   },
+   {
+    "key": "143c6d24c9530d325104ec6b2dce4959",
+    "query_id": 45508,
+    "candidate_id": 10099,
+    "a": 45508,
+    "b": 10099
+   },
+   {
+    "key": "995157f86aa53c6e882db22869aa399b",
+    "query_id": 45508,
+    "candidate_id": 10686,
+    "a": 45508,
+    "b": 10686
+   },
+   {
+    "key": "a0e08149be8006feeda7c11edda1c6d9",
+    "query_id": 45508,
+    "candidate_id": 13902,
+    "a": 45508,
+    "b": 13902
+   },
+   {
+    "key": "e84fb210aa3c01fa7a462b87b913b1cb",
+    "query_id": 45508,
+    "candidate_id": 20209,
+    "a": 45508,
+    "b": 20209
+   },
+   {
+    "key": "f598d49dfa89af43487ffe55878f030d",
+    "query_id": 45508,
+    "candidate_id": 24501,
+    "a": 45508,
+    "b": 24501
+   },
+   {
+    "key": "1fa1c8235e7bb3ea1b3ee96a7fd43352",
+    "query_id": 45508,
+    "candidate_id": 34126,
+    "a": 45508,
+    "b": 34126
+   },
+   {
+    "key": "73e53650dfa8781f98dee6f0eb4e5cae",
+    "query_id": 45508,
+    "candidate_id": 42672,
+    "a": 45508,
+    "b": 42672
+   },
+   {
+    "key": "4e6b371fc20618bdcfb7bf1b263571bf",
+    "query_id": 45508,
+    "candidate_id": 50684,
+    "a": 45508,
+    "b": 50684
+   },
+   {
+    "key": "42b0f2260f3180f5c482947a645e01fa",
+    "query_id": 45508,
+    "candidate_id": 59166,
+    "a": 45508,
+    "b": 59166
+   },
+   {
+    "key": "9929ebdaf194c2904d442d561125cf9e",
+    "query_id": 45508,
+    "candidate_id": 8066,
+    "a": 45508,
+    "b": 8066
+   },
+   {
+    "key": "0fc72198abfafcdec09fcb7f16b18f27",
+    "query_id": 48332,
+    "candidate_id": 18224,
+    "a": 48332,
+    "b": 18224
+   },
+   {
+    "key": "f5a10a5d52f6f2736f3cbcd4588d65f9",
+    "query_id": 48332,
+    "candidate_id": 22640,
+    "a": 48332,
+    "b": 22640
+   },
+   {
+    "key": "0ad24ee0c4830538e306cb99dac0e5ad",
+    "query_id": 48332,
+    "candidate_id": 37226,
+    "a": 48332,
+    "b": 37226
+   },
+   {
+    "key": "b99ab0bbb4e000599d72d293af427c20",
+    "query_id": 48332,
+    "candidate_id": 37238,
+    "a": 48332,
+    "b": 37238
+   },
+   {
+    "key": "2da9114769e550df2c2bde4bf5bfdb83",
+    "query_id": 48332,
+    "candidate_id": 46251,
+    "a": 48332,
+    "b": 46251
+   },
+   {
+    "key": "7e4c8ccf235c5b273292c0c79e2176fe",
+    "query_id": 48332,
+    "candidate_id": 56662,
+    "a": 48332,
+    "b": 56662
+   },
+   {
+    "key": "9cf53604833b0b90d5af800d05848c8a",
+    "query_id": 48332,
+    "candidate_id": 8689,
+    "a": 48332,
+    "b": 8689
+   },
+   {
+    "key": "72014ebade016d14c7547ef324d3f891",
+    "query_id": 55951,
+    "candidate_id": 1781,
+    "a": 55951,
+    "b": 1781
+   },
+   {
+    "key": "e1a5b816bd4db0e7462a05c422ccee0f",
+    "query_id": 55951,
+    "candidate_id": 23792,
+    "a": 55951,
+    "b": 23792
+   },
+   {
+    "key": "e82d03ae0121d3b12515481a6811a597",
+    "query_id": 55951,
+    "candidate_id": 29211,
+    "a": 55951,
+    "b": 29211
+   },
+   {
+    "key": "ffad8c1f251f37e0886ac854c5370f99",
+    "query_id": 55951,
+    "candidate_id": 33387,
+    "a": 55951,
+    "b": 33387
+   },
+   {
+    "key": "6f0ce06642c74546cd52bf8f3fac8ada",
+    "query_id": 55951,
+    "candidate_id": 35557,
+    "a": 55951,
+    "b": 35557
+   },
+   {
+    "key": "9d40d5b96eb77509a5e99ef7e9690f3a",
+    "query_id": 55951,
+    "candidate_id": 39319,
+    "a": 55951,
+    "b": 39319
+   },
+   {
+    "key": "28263d64f5df135ad33ebd435c80864e",
+    "query_id": 55951,
+    "candidate_id": 52519,
+    "a": 55951,
+    "b": 52519
+   },
+   {
+    "key": "fccde5a3b7d22ca9cd70457cf70538fb",
+    "query_id": 55951,
+    "candidate_id": 7436,
+    "a": 55951,
+    "b": 7436
+   },
+   {
+    "key": "3f3f67bfac4fe6dcccd1da0ea731ef59",
+    "query_id": 55951,
+    "candidate_id": 8259,
+    "a": 55951,
+    "b": 8259
+   },
+   {
+    "key": "596f96ec5b7dc1e4755860e32fcf8848",
+    "query_id": 55951,
+    "candidate_id": 9068,
+    "a": 55951,
+    "b": 9068
+   },
+   {
+    "key": "4e4c16c6fab3b7f48b68d3b50378de28",
+    "query_id": 55951,
+    "candidate_id": 9435,
+    "a": 55951,
+    "b": 9435
+   },
+   {
+    "key": "1f7b122325df27b406119f5102f7bd6e",
+    "query_id": 58440,
+    "candidate_id": 11234,
+    "a": 58440,
+    "b": 11234
+   },
+   {
+    "key": "da53e0cab89e93cbcd320911665fb72f",
+    "query_id": 58440,
+    "candidate_id": 17854,
+    "a": 58440,
+    "b": 17854
+   },
+   {
+    "key": "77ca469eb8a0478662dc14b440055813",
+    "query_id": 58440,
+    "candidate_id": 27691,
+    "a": 58440,
+    "b": 27691
+   },
+   {
+    "key": "2644ef178f094b1ea40e58fb61b3a3f4",
+    "query_id": 58440,
+    "candidate_id": 29674,
+    "a": 58440,
+    "b": 29674
+   },
+   {
+    "key": "26e84228240399d8746542a09b64c155",
+    "query_id": 58440,
+    "candidate_id": 31398,
+    "a": 58440,
+    "b": 31398
+   },
+   {
+    "key": "1179d6aa5a1ff63f83e577f25358f093",
+    "query_id": 58440,
+    "candidate_id": 34040,
+    "a": 58440,
+    "b": 34040
+   },
+   {
+    "key": "b48f2158bf7b17d4967c49c6b5b3d5d7",
+    "query_id": 58440,
+    "candidate_id": 35191,
+    "a": 58440,
+    "b": 35191
+   },
+   {
+    "key": "4e73ae12d7b33b86ff9ac8680ce00ac1",
+    "query_id": 58440,
+    "candidate_id": 38364,
+    "a": 58440,
+    "b": 38364
+   },
+   {
+    "key": "6af38b134d3d0673afd7791457789346",
+    "query_id": 58440,
+    "candidate_id": 42963,
+    "a": 58440,
+    "b": 42963
+   },
+   {
+    "key": "774bee9970336dc1b87d03cd719931bc",
+    "query_id": 58440,
+    "candidate_id": 47544,
+    "a": 58440,
+    "b": 47544
+   },
+   {
+    "key": "e43532321b07abac2f413cf1b2299ea2",
+    "query_id": 58440,
+    "candidate_id": 53533,
+    "a": 58440,
+    "b": 53533
+   },
+   {
+    "key": "4564b70602ee2cec96829b9ce36edcb9",
+    "query_id": 58440,
+    "candidate_id": 8757,
+    "a": 58440,
+    "b": 8757
+   }
+  ],
+  "most": 5.3268,
+  "sent": "2026-12-13T13:59:08+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_018fM1Qeq9ictEpdq8bVwXdM",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "zero-shot",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "8cd0312aa87b0e582625542df0924be6",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "61b7c2c00e6ca8663b9d3120efa202a1",
+    "query_id": 10315,
+    "candidate_id": 1460,
+    "a": 10315,
+    "b": 1460
+   },
+   {
+    "key": "a224da937eeddd6aab8cb861dfeaf287",
+    "query_id": 10315,
+    "candidate_id": 2322,
+    "a": 10315,
+    "b": 2322
+   },
+   {
+    "key": "bf9e71f24a906615cf6017e9fafb7911",
+    "query_id": 10315,
+    "candidate_id": 2615,
+    "a": 10315,
+    "b": 2615
+   },
+   {
+    "key": "ac48c6d5d76f76cd27ecbcd4337afde8",
+    "query_id": 10315,
+    "candidate_id": 40388,
+    "a": 10315,
+    "b": 40388
+   },
+   {
+    "key": "d129f0729bbdbeed1b7d548e04574479",
+    "query_id": 10315,
+    "candidate_id": 42807,
+    "a": 10315,
+    "b": 42807
+   },
+   {
+    "key": "324add09976c82314bcb2a1124930ce3",
+    "query_id": 10315,
+    "candidate_id": 48714,
+    "a": 10315,
+    "b": 48714
+   },
+   {
+    "key": "88cca9fb2f3da19e4f420f564bd98ef9",
+    "query_id": 26350,
+    "candidate_id": 23232,
+    "a": 26350,
+    "b": 23232
+   },
+   {
+    "key": "57b5057c686dd63417f95c72c82401f0",
+    "query_id": 26350,
+    "candidate_id": 28382,
+    "a": 26350,
+    "b": 28382
+   },
+   {
+    "key": "f1164e17a2bb0f995f8ff7e294bc10d0",
+    "query_id": 26350,
+    "candidate_id": 31330,
+    "a": 26350,
+    "b": 31330
+   },
+   {
+    "key": "70050360d8f1d10b609a096c33699e8a",
+    "query_id": 26350,
+    "candidate_id": 38424,
+    "a": 26350,
+    "b": 38424
+   },
+   {
+    "key": "61c23549abd1ce55369c0bcf929bfe9d",
+    "query_id": 26350,
+    "candidate_id": 40115,
+    "a": 26350,
+    "b": 40115
+   },
+   {
+    "key": "782c7a057ed98a60ea8bc477663105af",
+    "query_id": 26350,
+    "candidate_id": 43278,
+    "a": 26350,
+    "b": 43278
+   },
+   {
+    "key": "fde0af7e52eaefef862efb956b9f82b4",
+    "query_id": 26350,
+    "candidate_id": 47416,
+    "a": 26350,
+    "b": 47416
+   },
+   {
+    "key": "00d27295feae6e185371709a98e49d43",
+    "query_id": 37290,
+    "candidate_id": 12368,
+    "a": 37290,
+    "b": 12368
+   },
+   {
+    "key": "014406dd036fea88567bc8488252e1bd",
+    "query_id": 37290,
+    "candidate_id": 30892,
+    "a": 37290,
+    "b": 30892
+   },
+   {
+    "key": "59b71c163b36ecb745cc738b19d6288f",
+    "query_id": 37290,
+    "candidate_id": 42296,
+    "a": 37290,
+    "b": 42296
+   },
+   {
+    "key": "16aa19fc7ae62ae84d0f1ee06d3bd67a",
+    "query_id": 37290,
+    "candidate_id": 48504,
+    "a": 37290,
+    "b": 48504
+   },
+   {
+    "key": "801db9b752cee6ebfbc7667a0428f1b0",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   },
+   {
+    "key": "8e6d75e1b6061706a8257a1db990c98d",
+    "query_id": 37290,
+    "candidate_id": 5221,
+    "a": 37290,
+    "b": 5221
+   },
+   {
+    "key": "1a639e173c00d0296579d13968111490",
+    "query_id": 37290,
+    "candidate_id": 54768,
+    "a": 37290,
+    "b": 54768
+   },
+   {
+    "key": "7853c3c658b5d844d0ed98856478898d",
+    "query_id": 37290,
+    "candidate_id": 9078,
+    "a": 37290,
+    "b": 9078
+   },
+   {
+    "key": "6dbd60aa07c6e1d6e185fc05b230c954",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "8dc8bf6e78b8f93c9fb287eda18ef8b4",
+    "query_id": 41724,
+    "candidate_id": 14748,
+    "a": 41724,
+    "b": 14748
+   },
+   {
+    "key": "231bd06004313c5d74cfbf33d5ece46c",
+    "query_id": 41724,
+    "candidate_id": 248,
+    "a": 41724,
+    "b": 248
+   },
+   {
+    "key": "938c4b1842fb79587b88459b84e84459",
+    "query_id": 41724,
+    "candidate_id": 32352,
+    "a": 41724,
+    "b": 32352
+   },
+   {
+    "key": "5654e4f3db1140299e1e11dd929b1fd7",
+    "query_id": 41724,
+    "candidate_id": 39340,
+    "a": 41724,
+    "b": 39340
+   },
+   {
+    "key": "b66cbab134f5d9609daffcb121e62245",
+    "query_id": 41724,
+    "candidate_id": 40355,
+    "a": 41724,
+    "b": 40355
+   },
+   {
+    "key": "571c3d2ed32bdaccac3c384c33bcecb5",
+    "query_id": 41724,
+    "candidate_id": 44486,
+    "a": 41724,
+    "b": 44486
+   },
+   {
+    "key": "52c18e351ef0872ef0349ab40d166994",
+    "query_id": 41724,
+    "candidate_id": 56572,
+    "a": 41724,
+    "b": 56572
+   },
+   {
+    "key": "a9aae336f0fe86e24cdc01bf15df3c06",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "d5cebdfc6a904d031f8a55e38a1afe55",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "f85b6376c2ed1b433f3ae23ac225ac0c",
+    "query_id": 43229,
+    "candidate_id": 17665,
+    "a": 43229,
+    "b": 17665
+   },
+   {
+    "key": "9a63afd87a4d73df29dddaf39a0b2618",
+    "query_id": 43229,
+    "candidate_id": 20161,
+    "a": 43229,
+    "b": 20161
+   },
+   {
+    "key": "54fff9d5fe142528a99b2a8ec2c4f037",
+    "query_id": 43229,
+    "candidate_id": 23998,
+    "a": 43229,
+    "b": 23998
+   },
+   {
+    "key": "f2473aaccd8f099a39a224d39848d966",
+    "query_id": 43229,
+    "candidate_id": 25065,
+    "a": 43229,
+    "b": 25065
+   },
+   {
+    "key": "f3c9ab98b5f0e3daf03bc56c32094ec5",
+    "query_id": 43229,
+    "candidate_id": 42672,
+    "a": 43229,
+    "b": 42672
+   },
+   {
+    "key": "b672cb9b337289a4fe3140eb761d041b",
+    "query_id": 43229,
+    "candidate_id": 44035,
+    "a": 43229,
+    "b": 44035
+   },
+   {
+    "key": "3ca03a68a6b80610ec4f360092af3c28",
+    "query_id": 43229,
+    "candidate_id": 44076,
+    "a": 43229,
+    "b": 44076
+   },
+   {
+    "key": "bf065ef69805e3021253426af791d9e3",
+    "query_id": 43229,
+    "candidate_id": 47571,
+    "a": 43229,
+    "b": 47571
+   },
+   {
+    "key": "f492df1e48a6860e8ce64c49fb15e103",
+    "query_id": 43229,
+    "candidate_id": 52414,
+    "a": 43229,
+    "b": 52414
+   },
+   {
+    "key": "a716c1dcdaf0aec7b984fbf86aaa90cb",
+    "query_id": 43229,
+    "candidate_id": 6636,
+    "a": 43229,
+    "b": 6636
+   },
+   {
+    "key": "3ce426cbecdf0a2eb59469761e3f3ecf",
+    "query_id": 43229,
+    "candidate_id": 8066,
+    "a": 43229,
+    "b": 8066
+   },
+   {
+    "key": "962f6c5ed230d38eff3fb76616d4efd3",
+    "query_id": 45508,
+    "candidate_id": 10099,
+    "a": 45508,
+    "b": 10099
+   },
+   {
+    "key": "6d2ae17864d9d761a4a27b54629d2d2a",
+    "query_id": 45508,
+    "candidate_id": 10686,
+    "a": 45508,
+    "b": 10686
+   },
+   {
+    "key": "4e879cf1424f787ea2437afbd77bce00",
+    "query_id": 45508,
+    "candidate_id": 13902,
+    "a": 45508,
+    "b": 13902
+   },
+   {
+    "key": "ffb708c73d411a78a879041fe9435986",
+    "query_id": 45508,
+    "candidate_id": 20209,
+    "a": 45508,
+    "b": 20209
+   },
+   {
+    "key": "965ad716940cdbff6a6e038e9ea3ca81",
+    "query_id": 45508,
+    "candidate_id": 24501,
+    "a": 45508,
+    "b": 24501
+   },
+   {
+    "key": "fcaf30cf2ab4c9e23a8d17e5b019af08",
+    "query_id": 45508,
+    "candidate_id": 34126,
+    "a": 45508,
+    "b": 34126
+   },
+   {
+    "key": "5ae930a69a74deb46e70d99b1a5dd0ab",
+    "query_id": 45508,
+    "candidate_id": 42672,
+    "a": 45508,
+    "b": 42672
+   },
+   {
+    "key": "67dce91098e4d5ae09e5e1f6a760b23a",
+    "query_id": 45508,
+    "candidate_id": 50684,
+    "a": 45508,
+    "b": 50684
+   },
+   {
+    "key": "ffd7f3e1a00ad16440c7cad84a9723fb",
+    "query_id": 45508,
+    "candidate_id": 59166,
+    "a": 45508,
+    "b": 59166
+   },
+   {
+    "key": "437ae39e34c114272e7216da31d0ba99",
+    "query_id": 45508,
+    "candidate_id": 8066,
+    "a": 45508,
+    "b": 8066
+   },
+   {
+    "key": "c6a172dfe867fee19cb0d7cf53f00e96",
+    "query_id": 48332,
+    "candidate_id": 18224,
+    "a": 48332,
+    "b": 18224
+   },
+   {
+    "key": "8f0c653daececc01d4eb308c6ba58638",
+    "query_id": 48332,
+    "candidate_id": 22640,
+    "a": 48332,
+    "b": 22640
+   },
+   {
+    "key": "10b035ff3c22302351625c4fd9bcb49d",
+    "query_id": 48332,
+    "candidate_id": 37226,
+    "a": 48332,
+    "b": 37226
+   },
+   {
+    "key": "81ac82c0dbcbf0ce14c4f10ec6574b61",
+    "query_id": 48332,
+    "candidate_id": 37238,
+    "a": 48332,
+    "b": 37238
+   },
+   {
+    "key": "243149fadb477a3234fbbf43f84ac1d9",
+    "query_id": 48332,
+    "candidate_id": 46251,
+    "a": 48332,
+    "b": 46251
+   },
+   {
+    "key": "fcd2f4aa3bfbcab1938830dc6e3587ae",
+    "query_id": 48332,
+    "candidate_id": 56662,
+    "a": 48332,
+    "b": 56662
+   },
+   {
+    "key": "b4c351070ad3c148a957704078a08fee",
+    "query_id": 48332,
+    "candidate_id": 8689,
+    "a": 48332,
+    "b": 8689
+   },
+   {
+    "key": "546e87bf60dd8d6ccd47b3f06b8a79fc",
+    "query_id": 55951,
+    "candidate_id": 1781,
+    "a": 55951,
+    "b": 1781
+   },
+   {
+    "key": "3bdac77bcb077a184bc46f92b33cc030",
+    "query_id": 55951,
+    "candidate_id": 23792,
+    "a": 55951,
+    "b": 23792
+   },
+   {
+    "key": "6875ea0ad5988c4904fb5455f3936a27",
+    "query_id": 55951,
+    "candidate_id": 29211,
+    "a": 55951,
+    "b": 29211
+   },
+   {
+    "key": "3553f180c1f0a537220c1640ba58ec8b",
+    "query_id": 55951,
+    "candidate_id": 33387,
+    "a": 55951,
+    "b": 33387
+   },
+   {
+    "key": "5371083e8cf293e91e1257f0e537d24d",
+    "query_id": 55951,
+    "candidate_id": 35557,
+    "a": 55951,
+    "b": 35557
+   },
+   {
+    "key": "309af1fff36f5c54306b3dbf890ca8e7",
+    "query_id": 55951,
+    "candidate_id": 39319,
+    "a": 55951,
+    "b": 39319
+   },
+   {
+    "key": "1ef396035822b9996b11e3f7f31df01b",
+    "query_id": 55951,
+    "candidate_id": 52519,
+    "a": 55951,
+    "b": 52519
+   },
+   {
+    "key": "b924ff2732633c33b81ad7eaa512915f",
+    "query_id": 55951,
+    "candidate_id": 7436,
+    "a": 55951,
+    "b": 7436
+   },
+   {
+    "key": "384b90e8b56788e61e472e71331e19d1",
+    "query_id": 55951,
+    "candidate_id": 8259,
+    "a": 55951,
+    "b": 8259
+   },
+   {
+    "key": "2bb075f5c329e83e9e36e03d8376a04d",
+    "query_id": 55951,
+    "candidate_id": 9068,
+    "a": 55951,
+    "b": 9068
+   },
+   {
+    "key": "bcd23b73747aecd9fa64a671a987b55d",
+    "query_id": 55951,
+    "candidate_id": 9435,
+    "a": 55951,
+    "b": 9435
+   },
+   {
+    "key": "01a1df4fa6fee9ae168b6226d1371d0d",
+    "query_id": 58440,
+    "candidate_id": 11234,
+    "a": 58440,
+    "b": 11234
+   },
+   {
+    "key": "83dec903589d1b3fe9138eeb102477eb",
+    "query_id": 58440,
+    "candidate_id": 17854,
+    "a": 58440,
+    "b": 17854
+   },
+   {
+    "key": "2a29fe7cdbefb822161be9e6d3e32789",
+    "query_id": 58440,
+    "candidate_id": 27691,
+    "a": 58440,
+    "b": 27691
+   },
+   {
+    "key": "1b5025fe5dbcfd77f99143244adcb142",
+    "query_id": 58440,
+    "candidate_id": 29674,
+    "a": 58440,
+    "b": 29674
+   },
+   {
+    "key": "b15c608e9c04bccb2e1badf8796cdb78",
+    "query_id": 58440,
+    "candidate_id": 31398,
+    "a": 58440,
+    "b": 31398
+   },
+   {
+    "key": "07df08a066d2ba720edd047303e04ba2",
+    "query_id": 58440,
+    "candidate_id": 34040,
+    "a": 58440,
+    "b": 34040
+   },
+   {
+    "key": "ab6a5cda71351c8928f982c236f4d4a7",
+    "query_id": 58440,
+    "candidate_id": 35191,
+    "a": 58440,
+    "b": 35191
+   },
+   {
+    "key": "1572cb37889e04bf1fcccdbf8b6acda9",
+    "query_id": 58440,
+    "candidate_id": 38364,
+    "a": 58440,
+    "b": 38364
+   },
+   {
+    "key": "6cf7b55987b169668b8509f777d33c46",
+    "query_id": 58440,
+    "candidate_id": 42963,
+    "a": 58440,
+    "b": 42963
+   },
+   {
+    "key": "abd6c843b8c642b4c5dad958ec52e07e",
+    "query_id": 58440,
+    "candidate_id": 47544,
+    "a": 58440,
+    "b": 47544
+   },
+   {
+    "key": "6ffa46aaa3e719a22fb68f3740a74d9b",
+    "query_id": 58440,
+    "candidate_id": 53533,
+    "a": 58440,
+    "b": 53533
+   },
+   {
+    "key": "fdb0f0635f8a5a8028d8509b440da279",
+    "query_id": 58440,
+    "candidate_id": 8757,
+    "a": 58440,
+    "b": 8757
+   }
+  ],
+  "most": 5.0602,
+  "sent": "2026-12-13T13:59:10+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_01MigFohdE4a3VV71icTwUo3",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "few-shot",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "a01f81ed3978b712a213dc617754be99",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "f196b735e52dce8564dffb6078ea5313",
+    "query_id": 10315,
+    "candidate_id": 1460,
+    "a": 10315,
+    "b": 1460
+   },
+   {
+    "key": "241922fb617a354dfc80a57ccaddde20",
+    "query_id": 10315,
+    "candidate_id": 2322,
+    "a": 10315,
+    "b": 2322
+   },
+   {
+    "key": "c970a9f6f0762857cb79324476d09a0b",
+    "query_id": 10315,
+    "candidate_id": 2615,
+    "a": 10315,
+    "b": 2615
+   },
+   {
+    "key": "f3a8e2c14e7737a2f41f066a48b4eb38",
+    "query_id": 10315,
+    "candidate_id": 40388,
+    "a": 10315,
+    "b": 40388
+   },
+   {
+    "key": "0f53a9b551eaed7e158884a633f9c567",
+    "query_id": 10315,
+    "candidate_id": 42807,
+    "a": 10315,
+    "b": 42807
+   },
+   {
+    "key": "f05d06d1271ef6b8f94aa44c8fb29937",
+    "query_id": 10315,
+    "candidate_id": 48714,
+    "a": 10315,
+    "b": 48714
+   },
+   {
+    "key": "d1f54fe886d085aae8e1bf90eb1907b4",
+    "query_id": 26350,
+    "candidate_id": 23232,
+    "a": 26350,
+    "b": 23232
+   },
+   {
+    "key": "eda759081a800029002986ab9f6c50c4",
+    "query_id": 26350,
+    "candidate_id": 28382,
+    "a": 26350,
+    "b": 28382
+   },
+   {
+    "key": "cb079f7847133719a197e9939979c501",
+    "query_id": 26350,
+    "candidate_id": 31330,
+    "a": 26350,
+    "b": 31330
+   },
+   {
+    "key": "a999fe68d175e6997632ddd9be56ed21",
+    "query_id": 26350,
+    "candidate_id": 38424,
+    "a": 26350,
+    "b": 38424
+   },
+   {
+    "key": "0860e19b79527ff1952dbcf153856475",
+    "query_id": 26350,
+    "candidate_id": 40115,
+    "a": 26350,
+    "b": 40115
+   },
+   {
+    "key": "9eff98c17ca95257df07f9197a0d9f91",
+    "query_id": 26350,
+    "candidate_id": 43278,
+    "a": 26350,
+    "b": 43278
+   },
+   {
+    "key": "fc46d4e7080addb780823cbd7fb8565d",
+    "query_id": 26350,
+    "candidate_id": 47416,
+    "a": 26350,
+    "b": 47416
+   },
+   {
+    "key": "9bae9e29999b260bf0623a46995a07c3",
+    "query_id": 37290,
+    "candidate_id": 12368,
+    "a": 37290,
+    "b": 12368
+   },
+   {
+    "key": "50de5f0f7d1b315bab08dd41e47df5de",
+    "query_id": 37290,
+    "candidate_id": 30892,
+    "a": 37290,
+    "b": 30892
+   },
+   {
+    "key": "0ce1ae7c4ea082ab63960e16c8e5cda3",
+    "query_id": 37290,
+    "candidate_id": 42296,
+    "a": 37290,
+    "b": 42296
+   },
+   {
+    "key": "b8fb2dd3cce9c242dba890e23b7fd716",
+    "query_id": 37290,
+    "candidate_id": 48504,
+    "a": 37290,
+    "b": 48504
+   },
+   {
+    "key": "d3326bc16301aaae8712e43a7bc6824c",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   },
+   {
+    "key": "93e3edc662c9df3b638f17c646d514c4",
+    "query_id": 37290,
+    "candidate_id": 5221,
+    "a": 37290,
+    "b": 5221
+   },
+   {
+    "key": "5fe4889b202e6c0710c65dc690e6e962",
+    "query_id": 37290,
+    "candidate_id": 54768,
+    "a": 37290,
+    "b": 54768
+   },
+   {
+    "key": "eac71b2e93bde5e9f36b1223d0040ab5",
+    "query_id": 37290,
+    "candidate_id": 9078,
+    "a": 37290,
+    "b": 9078
+   },
+   {
+    "key": "78eec68101fff4378292889b8eb8e628",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "225e9b29e572def9cabb3f0200c0a1ef",
+    "query_id": 41724,
+    "candidate_id": 14748,
+    "a": 41724,
+    "b": 14748
+   },
+   {
+    "key": "338ed680cb1d46d21a9de8aa71094058",
+    "query_id": 41724,
+    "candidate_id": 248,
+    "a": 41724,
+    "b": 248
+   },
+   {
+    "key": "4e3f6a367cd645fb77c35633a16940c8",
+    "query_id": 41724,
+    "candidate_id": 32352,
+    "a": 41724,
+    "b": 32352
+   },
+   {
+    "key": "a80e5fe70607c9280141ddaac2296caf",
+    "query_id": 41724,
+    "candidate_id": 39340,
+    "a": 41724,
+    "b": 39340
+   },
+   {
+    "key": "2eb85037c705d2e9bbaded1c3605a295",
+    "query_id": 41724,
+    "candidate_id": 40355,
+    "a": 41724,
+    "b": 40355
+   },
+   {
+    "key": "5f8b7cab81386f2b0ced7fcb14193de4",
+    "query_id": 41724,
+    "candidate_id": 44486,
+    "a": 41724,
+    "b": 44486
+   },
+   {
+    "key": "1b75cf3caa2e13c3b8f14591bf86e22e",
+    "query_id": 41724,
+    "candidate_id": 56572,
+    "a": 41724,
+    "b": 56572
+   },
+   {
+    "key": "dfa4787aef3e45ab0ac2e5e816b9f4bc",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "3faa9616144d37b471be29ba7c63bf6d",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "0d93c230662e9943960efb4eb0fbc9d4",
+    "query_id": 43229,
+    "candidate_id": 17665,
+    "a": 43229,
+    "b": 17665
+   },
+   {
+    "key": "359f744aad666c88078191f8ce2991a9",
+    "query_id": 43229,
+    "candidate_id": 20161,
+    "a": 43229,
+    "b": 20161
+   },
+   {
+    "key": "39b8967b13ac25988253415d2afba5ad",
+    "query_id": 43229,
+    "candidate_id": 23998,
+    "a": 43229,
+    "b": 23998
+   },
+   {
+    "key": "7dfd7d5b8d45c5d528dba78ffdd3e396",
+    "query_id": 43229,
+    "candidate_id": 25065,
+    "a": 43229,
+    "b": 25065
+   },
+   {
+    "key": "938067fa3b874c1cca41982df75c2934",
+    "query_id": 43229,
+    "candidate_id": 42672,
+    "a": 43229,
+    "b": 42672
+   },
+   {
+    "key": "22b73c66fef506836cf2dac991c5532f",
+    "query_id": 43229,
+    "candidate_id": 44035,
+    "a": 43229,
+    "b": 44035
+   },
+   {
+    "key": "2d194cba5bd17e0fab251de912e8ab24",
+    "query_id": 43229,
+    "candidate_id": 44076,
+    "a": 43229,
+    "b": 44076
+   },
+   {
+    "key": "d3abfde5f6d802a347614eb89e3cb1c7",
+    "query_id": 43229,
+    "candidate_id": 47571,
+    "a": 43229,
+    "b": 47571
+   },
+   {
+    "key": "ba5cb96ae70b55da6ae5316556cdb3fd",
+    "query_id": 43229,
+    "candidate_id": 52414,
+    "a": 43229,
+    "b": 52414
+   },
+   {
+    "key": "0142ce20469fcbd5ab880a152b4db7f3",
+    "query_id": 43229,
+    "candidate_id": 6636,
+    "a": 43229,
+    "b": 6636
+   },
+   {
+    "key": "2d007e1164561f413bd7aa356c39bdc9",
+    "query_id": 43229,
+    "candidate_id": 8066,
+    "a": 43229,
+    "b": 8066
+   },
+   {
+    "key": "2de6692c892909e6af878488a6607551",
+    "query_id": 45508,
+    "candidate_id": 10099,
+    "a": 45508,
+    "b": 10099
+   },
+   {
+    "key": "df5ad47ae71a48c31aa33fd4cac5b9db",
+    "query_id": 45508,
+    "candidate_id": 10686,
+    "a": 45508,
+    "b": 10686
+   },
+   {
+    "key": "75917e8e89876041bc050e44fa7dff47",
+    "query_id": 45508,
+    "candidate_id": 13902,
+    "a": 45508,
+    "b": 13902
+   },
+   {
+    "key": "6c22ade22ac208587d1afed1800fe131",
+    "query_id": 45508,
+    "candidate_id": 20209,
+    "a": 45508,
+    "b": 20209
+   },
+   {
+    "key": "12bdfcbfa3fce98a6b0fbd9b9838243e",
+    "query_id": 45508,
+    "candidate_id": 24501,
+    "a": 45508,
+    "b": 24501
+   },
+   {
+    "key": "25c0b6bf28369c194ef109c1ca2933db",
+    "query_id": 45508,
+    "candidate_id": 34126,
+    "a": 45508,
+    "b": 34126
+   },
+   {
+    "key": "9ea6b4a1f683e26eb73cdccff2a418f7",
+    "query_id": 45508,
+    "candidate_id": 42672,
+    "a": 45508,
+    "b": 42672
+   },
+   {
+    "key": "8602c187f0815a0a9665d85196142b9d",
+    "query_id": 45508,
+    "candidate_id": 50684,
+    "a": 45508,
+    "b": 50684
+   },
+   {
+    "key": "cdcb4f01ec5fc4b353ed4044ceab8f01",
+    "query_id": 45508,
+    "candidate_id": 59166,
+    "a": 45508,
+    "b": 59166
+   },
+   {
+    "key": "50f5fd98e5d84d82b2cbb56d33c93e43",
+    "query_id": 45508,
+    "candidate_id": 8066,
+    "a": 45508,
+    "b": 8066
+   },
+   {
+    "key": "b4d9b322256ca2baa6e46770ab525c87",
+    "query_id": 48332,
+    "candidate_id": 18224,
+    "a": 48332,
+    "b": 18224
+   },
+   {
+    "key": "624333a873ed31038fd4d350c53b97c1",
+    "query_id": 48332,
+    "candidate_id": 22640,
+    "a": 48332,
+    "b": 22640
+   },
+   {
+    "key": "4793eb726e2bb8bc00a6fb71196d11b9",
+    "query_id": 48332,
+    "candidate_id": 37226,
+    "a": 48332,
+    "b": 37226
+   },
+   {
+    "key": "67e1e712be09db3b71d5fe91636a0620",
+    "query_id": 48332,
+    "candidate_id": 37238,
+    "a": 48332,
+    "b": 37238
+   },
+   {
+    "key": "e0ae328ed2222663ee4070e38213a3bc",
+    "query_id": 48332,
+    "candidate_id": 46251,
+    "a": 48332,
+    "b": 46251
+   },
+   {
+    "key": "497ddf86f9bf72511f7fa04d9177b003",
+    "query_id": 48332,
+    "candidate_id": 56662,
+    "a": 48332,
+    "b": 56662
+   },
+   {
+    "key": "d97c9476af948bb1df145d478f8e9124",
+    "query_id": 48332,
+    "candidate_id": 8689,
+    "a": 48332,
+    "b": 8689
+   },
+   {
+    "key": "4e5d87c8b1d0001ac35ff3fa52a84e0c",
+    "query_id": 55951,
+    "candidate_id": 1781,
+    "a": 55951,
+    "b": 1781
+   },
+   {
+    "key": "18fa773d241daea6626fa04aaac6a26d",
+    "query_id": 55951,
+    "candidate_id": 23792,
+    "a": 55951,
+    "b": 23792
+   },
+   {
+    "key": "a45dae34d5892258c8e8f5eb2b56ce4e",
+    "query_id": 55951,
+    "candidate_id": 29211,
+    "a": 55951,
+    "b": 29211
+   },
+   {
+    "key": "6839a2887d99a4b64643194981e3b0c2",
+    "query_id": 55951,
+    "candidate_id": 33387,
+    "a": 55951,
+    "b": 33387
+   },
+   {
+    "key": "67c31d49661d8f077fe9d321bfc78e17",
+    "query_id": 55951,
+    "candidate_id": 35557,
+    "a": 55951,
+    "b": 35557
+   },
+   {
+    "key": "3593f769cef182e0e796afe79dcbadeb",
+    "query_id": 55951,
+    "candidate_id": 39319,
+    "a": 55951,
+    "b": 39319
+   },
+   {
+    "key": "094a8fef8b5194dccf4e050b7a583aff",
+    "query_id": 55951,
+    "candidate_id": 52519,
+    "a": 55951,
+    "b": 52519
+   },
+   {
+    "key": "fc66b3ae5d0f40766b2ed8602ce6096f",
+    "query_id": 55951,
+    "candidate_id": 7436,
+    "a": 55951,
+    "b": 7436
+   },
+   {
+    "key": "8a6e4dbe5bee12dc59d5d7c17bdb580c",
+    "query_id": 55951,
+    "candidate_id": 8259,
+    "a": 55951,
+    "b": 8259
+   },
+   {
+    "key": "6b60c8f65acd56c0d80f40222da85504",
+    "query_id": 55951,
+    "candidate_id": 9068,
+    "a": 55951,
+    "b": 9068
+   },
+   {
+    "key": "707a1b513107e05cab573a72032397c0",
+    "query_id": 55951,
+    "candidate_id": 9435,
+    "a": 55951,
+    "b": 9435
+   },
+   {
+    "key": "b88441e56e92722d3e967af0a041e1cb",
+    "query_id": 58440,
+    "candidate_id": 11234,
+    "a": 58440,
+    "b": 11234
+   },
+   {
+    "key": "b0fe2fca7b9c681277c0e02966cd7697",
+    "query_id": 58440,
+    "candidate_id": 17854,
+    "a": 58440,
+    "b": 17854
+   },
+   {
+    "key": "a15a8b866f8346c64738b38c3bc12689",
+    "query_id": 58440,
+    "candidate_id": 27691,
+    "a": 58440,
+    "b": 27691
+   },
+   {
+    "key": "a3088ad487704d7319895c553058a978",
+    "query_id": 58440,
+    "candidate_id": 29674,
+    "a": 58440,
+    "b": 29674
+   },
+   {
+    "key": "7c72e35e207e3c9bf877075c04680cdb",
+    "query_id": 58440,
+    "candidate_id": 31398,
+    "a": 58440,
+    "b": 31398
+   },
+   {
+    "key": "b7d3df4d76ed7ae19de4240c4a97565b",
+    "query_id": 58440,
+    "candidate_id": 34040,
+    "a": 58440,
+    "b": 34040
+   },
+   {
+    "key": "2ed65e53ff456334fa884fbca38c1bbe",
+    "query_id": 58440,
+    "candidate_id": 35191,
+    "a": 58440,
+    "b": 35191
+   },
+   {
+    "key": "3440572cac0a2de537679c2e08880dbe",
+    "query_id": 58440,
+    "candidate_id": 38364,
+    "a": 58440,
+    "b": 38364
+   },
+   {
+    "key": "892d3c93192ab8eb11817756b24ecb4a",
+    "query_id": 58440,
+    "candidate_id": 42963,
+    "a": 58440,
+    "b": 42963
+   },
+   {
+    "key": "5bc54eb786cd95291202e3b2479263e4",
+    "query_id": 58440,
+    "candidate_id": 47544,
+    "a": 58440,
+    "b": 47544
+   },
+   {
+    "key": "081cde4701f563ebc85440ff38960bf2",
+    "query_id": 58440,
+    "candidate_id": 53533,
+    "a": 58440,
+    "b": 53533
+   },
+   {
+    "key": "2923e4066d2f4ce17d4b52a36dc193c6",
+    "query_id": 58440,
+    "candidate_id": 8757,
+    "a": 58440,
+    "b": 8757
+   }
+  ],
+  "most": 10.6001,
+  "sent": "2026-12-13T13:59:11+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_011TSsJHHzygeULZf4Cn3qFq",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "evidence first",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "1deae36ea6f8e4ee504558857ce6a6df",
+    "query_id": 10315,
+    "candidate_id": 1328,
+    "a": 10315,
+    "b": 1328
+   },
+   {
+    "key": "8a439828534b330b667fca242d4e9394",
+    "query_id": 10315,
+    "candidate_id": 1460,
+    "a": 10315,
+    "b": 1460
+   },
+   {
+    "key": "287a0d82dd7398666b02411e2958056e",
+    "query_id": 10315,
+    "candidate_id": 2322,
+    "a": 10315,
+    "b": 2322
+   },
+   {
+    "key": "031b8ad07cb9694a1a1f94cf8ec1b948",
+    "query_id": 10315,
+    "candidate_id": 2615,
+    "a": 10315,
+    "b": 2615
+   },
+   {
+    "key": "99329f878e52415568275db9bc69fbca",
+    "query_id": 10315,
+    "candidate_id": 40388,
+    "a": 10315,
+    "b": 40388
+   },
+   {
+    "key": "f83c6700ea16cbab5dc13928e576663a",
+    "query_id": 10315,
+    "candidate_id": 42807,
+    "a": 10315,
+    "b": 42807
+   },
+   {
+    "key": "71b6927cc1aa93c6c48769e3ecca7ddf",
+    "query_id": 10315,
+    "candidate_id": 48714,
+    "a": 10315,
+    "b": 48714
+   },
+   {
+    "key": "838bc378f001db1c05d8f5c21b0fc271",
+    "query_id": 26350,
+    "candidate_id": 23232,
+    "a": 26350,
+    "b": 23232
+   }
+  ],
+  "most": 0.9952,
+  "sent": "2026-12-13T13:59:13+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_01NBtV7PXHWYXDTykWwTRM6L",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "evidence first",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "7b5953c4ddaf5772ea45f0eb3e88ab44",
+    "query_id": 26350,
+    "candidate_id": 28382,
+    "a": 26350,
+    "b": 28382
+   },
+   {
+    "key": "faedb8cb7c2a141e2f1e849dfe4d0496",
+    "query_id": 26350,
+    "candidate_id": 31330,
+    "a": 26350,
+    "b": 31330
+   },
+   {
+    "key": "d83a7bebef6d7581bb9b3d9c41a22c48",
+    "query_id": 26350,
+    "candidate_id": 38424,
+    "a": 26350,
+    "b": 38424
+   },
+   {
+    "key": "9923228d984bfa22e2ceeaaab67843f7",
+    "query_id": 26350,
+    "candidate_id": 40115,
+    "a": 26350,
+    "b": 40115
+   },
+   {
+    "key": "4ed6218d018964853acb39b43067f65f",
+    "query_id": 26350,
+    "candidate_id": 43278,
+    "a": 26350,
+    "b": 43278
+   },
+   {
+    "key": "c19733fe5961e33011f0f7bf88e2feaf",
+    "query_id": 26350,
+    "candidate_id": 47416,
+    "a": 26350,
+    "b": 47416
+   },
+   {
+    "key": "ffd0fd4b5a6bbdff75891cae5da1be53",
+    "query_id": 37290,
+    "candidate_id": 12368,
+    "a": 37290,
+    "b": 12368
+   },
+   {
+    "key": "1a24e0222325ef390b115c05a3cd549e",
+    "query_id": 37290,
+    "candidate_id": 30892,
+    "a": 37290,
+    "b": 30892
+   },
+   {
+    "key": "c8dde560046e1f441d1af36fa5df7157",
+    "query_id": 37290,
+    "candidate_id": 42296,
+    "a": 37290,
+    "b": 42296
+   },
+   {
+    "key": "aaa1b4eec1b3a34b5b16dd0885eab4e6",
+    "query_id": 37290,
+    "candidate_id": 48504,
+    "a": 37290,
+    "b": 48504
+   },
+   {
+    "key": "0e1e3004fcbf986acf3f29d4f1c8a25d",
+    "query_id": 37290,
+    "candidate_id": 50850,
+    "a": 37290,
+    "b": 50850
+   },
+   {
+    "key": "3dcce632ad84e78d23190284df772024",
+    "query_id": 37290,
+    "candidate_id": 5221,
+    "a": 37290,
+    "b": 5221
+   },
+   {
+    "key": "3899b1d0caa548d2b1a70915bd5bdd34",
+    "query_id": 37290,
+    "candidate_id": 54768,
+    "a": 37290,
+    "b": 54768
+   },
+   {
+    "key": "9ab3acde36143871201b94979d016cbc",
+    "query_id": 37290,
+    "candidate_id": 9078,
+    "a": 37290,
+    "b": 9078
+   },
+   {
+    "key": "3949b9a6d54f3ba54aed4a07d9610b54",
+    "query_id": 41724,
+    "candidate_id": 14330,
+    "a": 41724,
+    "b": 14330
+   },
+   {
+    "key": "9e6e143096c806354abae9003abac2fb",
+    "query_id": 41724,
+    "candidate_id": 14748,
+    "a": 41724,
+    "b": 14748
+   },
+   {
+    "key": "e406908b1f3a6abd0960605b1e38a2bd",
+    "query_id": 41724,
+    "candidate_id": 248,
+    "a": 41724,
+    "b": 248
+   },
+   {
+    "key": "634e6e689ee7c7b6a9c0ee4dc6fd007b",
+    "query_id": 41724,
+    "candidate_id": 32352,
+    "a": 41724,
+    "b": 32352
+   },
+   {
+    "key": "ff4adaa7b0d0f069e3857931a7ea8e6d",
+    "query_id": 41724,
+    "candidate_id": 39340,
+    "a": 41724,
+    "b": 39340
+   },
+   {
+    "key": "f386e74769b89c1c040a023d2069445e",
+    "query_id": 41724,
+    "candidate_id": 40355,
+    "a": 41724,
+    "b": 40355
+   },
+   {
+    "key": "b54550488e59a2422cefd4fb1a3e2e1b",
+    "query_id": 41724,
+    "candidate_id": 44486,
+    "a": 41724,
+    "b": 44486
+   },
+   {
+    "key": "9619726ea22bbea2bbcd8943be3b6a60",
+    "query_id": 41724,
+    "candidate_id": 56572,
+    "a": 41724,
+    "b": 56572
+   },
+   {
+    "key": "78148827af4b0241ac749adaa0b6a046",
+    "query_id": 41724,
+    "candidate_id": 57693,
+    "a": 41724,
+    "b": 57693
+   },
+   {
+    "key": "770691cd06d3a195688b9feb768f88cc",
+    "query_id": 43229,
+    "candidate_id": 1098,
+    "a": 43229,
+    "b": 1098
+   },
+   {
+    "key": "c14b70a73aed182aaa01f88ca24cb768",
+    "query_id": 43229,
+    "candidate_id": 17665,
+    "a": 43229,
+    "b": 17665
+   },
+   {
+    "key": "bd945c57dee49ba7f7805dbc98667149",
+    "query_id": 43229,
+    "candidate_id": 20161,
+    "a": 43229,
+    "b": 20161
+   },
+   {
+    "key": "0339498546b0a45d2e51ad367211d5bf",
+    "query_id": 43229,
+    "candidate_id": 23998,
+    "a": 43229,
+    "b": 23998
+   },
+   {
+    "key": "e11447e7335e9b7a3b03276a4f26699c",
+    "query_id": 43229,
+    "candidate_id": 25065,
+    "a": 43229,
+    "b": 25065
+   },
+   {
+    "key": "633c93a659935d756f316c941c9a05d7",
+    "query_id": 43229,
+    "candidate_id": 42672,
+    "a": 43229,
+    "b": 42672
+   },
+   {
+    "key": "f952892889ef41e1ac1a67fe52505960",
+    "query_id": 43229,
+    "candidate_id": 44035,
+    "a": 43229,
+    "b": 44035
+   },
+   {
+    "key": "0febc2676cca7a3f913496ae926ec1cf",
+    "query_id": 43229,
+    "candidate_id": 44076,
+    "a": 43229,
+    "b": 44076
+   },
+   {
+    "key": "c0b4e43df3fdd93c21f7192382b42b00",
+    "query_id": 43229,
+    "candidate_id": 47571,
+    "a": 43229,
+    "b": 47571
+   },
+   {
+    "key": "27845f307431148df0707055b3fac310",
+    "query_id": 43229,
+    "candidate_id": 52414,
+    "a": 43229,
+    "b": 52414
+   },
+   {
+    "key": "1c44fecd8d0e2337e1d9fc98112e49c1",
+    "query_id": 43229,
+    "candidate_id": 6636,
+    "a": 43229,
+    "b": 6636
+   },
+   {
+    "key": "cea1348a3b8ba880ce004fb22cced53e",
+    "query_id": 43229,
+    "candidate_id": 8066,
+    "a": 43229,
+    "b": 8066
+   },
+   {
+    "key": "b618273888e0fd61fe229e9615e5c0c3",
+    "query_id": 45508,
+    "candidate_id": 10099,
+    "a": 45508,
+    "b": 10099
+   },
+   {
+    "key": "f4795d62e2b6f8650a2467ae06286246",
+    "query_id": 45508,
+    "candidate_id": 10686,
+    "a": 45508,
+    "b": 10686
+   },
+   {
+    "key": "1b2bb4443251ab73d222e3d18c94dcb7",
+    "query_id": 45508,
+    "candidate_id": 13902,
+    "a": 45508,
+    "b": 13902
+   },
+   {
+    "key": "1ec31502e32a097e62781b178922a85d",
+    "query_id": 45508,
+    "candidate_id": 20209,
+    "a": 45508,
+    "b": 20209
+   },
+   {
+    "key": "d5ede06d3c9c9038c04605a7dcf396e8",
+    "query_id": 45508,
+    "candidate_id": 24501,
+    "a": 45508,
+    "b": 24501
+   },
+   {
+    "key": "4e18fea73ea44331842d4f72c27ba03d",
+    "query_id": 45508,
+    "candidate_id": 34126,
+    "a": 45508,
+    "b": 34126
+   },
+   {
+    "key": "3d2d563376c034a897aee3a1c32a8155",
+    "query_id": 45508,
+    "candidate_id": 42672,
+    "a": 45508,
+    "b": 42672
+   },
+   {
+    "key": "0aa3a47ac3146b0b19bcb7635d4aca16",
+    "query_id": 45508,
+    "candidate_id": 50684,
+    "a": 45508,
+    "b": 50684
+   },
+   {
+    "key": "712957520fd7123c05b7f632a13fa18e",
+    "query_id": 45508,
+    "candidate_id": 59166,
+    "a": 45508,
+    "b": 59166
+   },
+   {
+    "key": "c8a4a3732070d5ab4147ced9db1da3b4",
+    "query_id": 45508,
+    "candidate_id": 8066,
+    "a": 45508,
+    "b": 8066
+   },
+   {
+    "key": "003f4914ec150b8b662f331ce701b199",
+    "query_id": 48332,
+    "candidate_id": 18224,
+    "a": 48332,
+    "b": 18224
+   },
+   {
+    "key": "81d0d3084aefb920ac962e1bdf88912d",
+    "query_id": 48332,
+    "candidate_id": 22640,
+    "a": 48332,
+    "b": 22640
+   },
+   {
+    "key": "7e74c7f43817aa3deab8f13aeed2e93d",
+    "query_id": 48332,
+    "candidate_id": 37226,
+    "a": 48332,
+    "b": 37226
+   },
+   {
+    "key": "060d4763c46a005ff06c8193113e907b",
+    "query_id": 48332,
+    "candidate_id": 37238,
+    "a": 48332,
+    "b": 37238
+   },
+   {
+    "key": "94924360b74b9c95b2d8e4b591529c36",
+    "query_id": 48332,
+    "candidate_id": 46251,
+    "a": 48332,
+    "b": 46251
+   },
+   {
+    "key": "b9ca4c681a7e9bc475a87b32820a53cb",
+    "query_id": 48332,
+    "candidate_id": 56662,
+    "a": 48332,
+    "b": 56662
+   },
+   {
+    "key": "94e2309d2f59e5d43cbacf30bda5ccd2",
+    "query_id": 48332,
+    "candidate_id": 8689,
+    "a": 48332,
+    "b": 8689
+   },
+   {
+    "key": "4bf6b8f528c9df4273143f4de30fd6b0",
+    "query_id": 55951,
+    "candidate_id": 1781,
+    "a": 55951,
+    "b": 1781
+   },
+   {
+    "key": "6668eed86275b5c8e43cf22af9904d0d",
+    "query_id": 55951,
+    "candidate_id": 23792,
+    "a": 55951,
+    "b": 23792
+   },
+   {
+    "key": "df44f2558855d0a196eb9317125f4423",
+    "query_id": 55951,
+    "candidate_id": 29211,
+    "a": 55951,
+    "b": 29211
+   },
+   {
+    "key": "9b2a95e71396ee36b2690f71a6fd05e5",
+    "query_id": 55951,
+    "candidate_id": 33387,
+    "a": 55951,
+    "b": 33387
+   },
+   {
+    "key": "caa3e532bf76f9013e45c667a6f54456",
+    "query_id": 55951,
+    "candidate_id": 35557,
+    "a": 55951,
+    "b": 35557
+   },
+   {
+    "key": "7570e1ed6983161e8166893e474cf248",
+    "query_id": 55951,
+    "candidate_id": 39319,
+    "a": 55951,
+    "b": 39319
+   },
+   {
+    "key": "bfcfaca374dad2ce0592273acc566227",
+    "query_id": 55951,
+    "candidate_id": 52519,
+    "a": 55951,
+    "b": 52519
+   },
+   {
+    "key": "4c3694bbc6da8d9c5627b885f0e6428c",
+    "query_id": 55951,
+    "candidate_id": 7436,
+    "a": 55951,
+    "b": 7436
+   },
+   {
+    "key": "44cdde2f704bbe7e08bf121c5fa519cf",
+    "query_id": 55951,
+    "candidate_id": 8259,
+    "a": 55951,
+    "b": 8259
+   },
+   {
+    "key": "5053e5347f80fd16ce5352287912136e",
+    "query_id": 55951,
+    "candidate_id": 9068,
+    "a": 55951,
+    "b": 9068
+   },
+   {
+    "key": "7c06221e6dc17eadf4b9599a41711234",
+    "query_id": 55951,
+    "candidate_id": 9435,
+    "a": 55951,
+    "b": 9435
+   },
+   {
+    "key": "702e2c33dfab0e58427e30c5d85b0a6a",
+    "query_id": 58440,
+    "candidate_id": 11234,
+    "a": 58440,
+    "b": 11234
+   },
+   {
+    "key": "89cbce9313e23cd6e787a1929142d6c3",
+    "query_id": 58440,
+    "candidate_id": 17854,
+    "a": 58440,
+    "b": 17854
+   },
+   {
+    "key": "f7cf9499ac1d24fd2368db980da3a0eb",
+    "query_id": 58440,
+    "candidate_id": 27691,
+    "a": 58440,
+    "b": 27691
+   },
+   {
+    "key": "83958fd54a64bb11b6b2df9525943e7e",
+    "query_id": 58440,
+    "candidate_id": 29674,
+    "a": 58440,
+    "b": 29674
+   },
+   {
+    "key": "2926c967a3592ee91310e73bfde9b752",
+    "query_id": 58440,
+    "candidate_id": 31398,
+    "a": 58440,
+    "b": 31398
+   },
+   {
+    "key": "bfbd80c23f79d18c025fedbbae9775c9",
+    "query_id": 58440,
+    "candidate_id": 34040,
+    "a": 58440,
+    "b": 34040
+   },
+   {
+    "key": "505c2a799257be1b5198e7baca6c5501",
+    "query_id": 58440,
+    "candidate_id": 35191,
+    "a": 58440,
+    "b": 35191
+   },
+   {
+    "key": "4d352495fcf150f5a0746dd01cc5bfed",
+    "query_id": 58440,
+    "candidate_id": 38364,
+    "a": 58440,
+    "b": 38364
+   },
+   {
+    "key": "78e8220b3ef831fcb4e4dd5d75a3c5a1",
+    "query_id": 58440,
+    "candidate_id": 42963,
+    "a": 58440,
+    "b": 42963
+   },
+   {
+    "key": "eb19c1bbfade3856cd42018aa5530699",
+    "query_id": 58440,
+    "candidate_id": 47544,
+    "a": 58440,
+    "b": 47544
+   },
+   {
+    "key": "fa81fc15b58efb9dba908e3188922c36",
+    "query_id": 58440,
+    "candidate_id": 53533,
+    "a": 58440,
+    "b": 53533
+   },
+   {
+    "key": "eb7289d7988532bb054d0b2b1a5d722b",
+    "query_id": 58440,
+    "candidate_id": 8757,
+    "a": 58440,
+    "b": 8757
+   }
+  ],
+  "most": 9.6584,
+  "sent": "2026-12-13T14:19:16+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_016Aqf89s9VUveTbUgE2VQAu",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "few-shot",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "ce59f49febf82f0f0d803100fdef204b",
+    "query_id": 120,
+    "candidate_id": 13495,
+    "a": 120,
+    "b": 13495
+   },
+   {
+    "key": "b8871f40292a3304e5d29be1c8ddacfe",
+    "query_id": 120,
+    "candidate_id": 22017,
+    "a": 120,
+    "b": 22017
+   },
+   {
+    "key": "91d5c0e58042959eb950b464ba3008b8",
+    "query_id": 120,
+    "candidate_id": 32372,
+    "a": 120,
+    "b": 32372
+   },
+   {
+    "key": "cb0c5bc2b6b0d06590ec86204ec9e9ce",
+    "query_id": 120,
+    "candidate_id": 47299,
+    "a": 120,
+    "b": 47299
+   },
+   {
+    "key": "79bd99d18ee1a30694868cc3d6bc488c",
+    "query_id": 120,
+    "candidate_id": 47331,
+    "a": 120,
+    "b": 47331
+   },
+   {
+    "key": "1fd844154049d37b7956515dc3ac9690",
+    "query_id": 120,
+    "candidate_id": 476,
+    "a": 120,
+    "b": 476
+   },
+   {
+    "key": "82bd1013ef498ba38817d13b9dfc4ccd",
+    "query_id": 120,
+    "candidate_id": 54211,
+    "a": 120,
+    "b": 54211
+   },
+   {
+    "key": "ad6ef2f1510460bac0977edd88e42a17",
+    "query_id": 120,
+    "candidate_id": 58602,
+    "a": 120,
+    "b": 58602
+   },
+   {
+    "key": "e4891a0fe76de1c87248408bc096ecce",
+    "query_id": 16142,
+    "candidate_id": 12393,
+    "a": 16142,
+    "b": 12393
+   },
+   {
+    "key": "b8ed363b7a8f8923c4d07758783ffe25",
+    "query_id": 16142,
+    "candidate_id": 20097,
+    "a": 16142,
+    "b": 20097
+   },
+   {
+    "key": "36510badf8d55f9aa655070f98470d62",
+    "query_id": 16142,
+    "candidate_id": 29169,
+    "a": 16142,
+    "b": 29169
+   },
+   {
+    "key": "1c81f4407d4bef77890247c56c42545f",
+    "query_id": 16142,
+    "candidate_id": 32726,
+    "a": 16142,
+    "b": 32726
+   },
+   {
+    "key": "e011fffb713d153329adf3d14b7f07a6",
+    "query_id": 16142,
+    "candidate_id": 38195,
+    "a": 16142,
+    "b": 38195
+   },
+   {
+    "key": "0d282d87a1cc4bb3cbc387c4e51d0316",
+    "query_id": 16142,
+    "candidate_id": 54454,
+    "a": 16142,
+    "b": 54454
+   },
+   {
+    "key": "5465909b9bcc1b2b93e111b1bcd9e72d",
+    "query_id": 16142,
+    "candidate_id": 8292,
+    "a": 16142,
+    "b": 8292
+   },
+   {
+    "key": "1d37def42b77a9247ef7adb6552805a1",
+    "query_id": 18137,
+    "candidate_id": 1157,
+    "a": 18137,
+    "b": 1157
+   },
+   {
+    "key": "306849afa493ccd959f736a44661f550",
+    "query_id": 18137,
+    "candidate_id": 20790,
+    "a": 18137,
+    "b": 20790
+   },
+   {
+    "key": "a569a57e07aa54250b4fc28d66447685",
+    "query_id": 18137,
+    "candidate_id": 3373,
+    "a": 18137,
+    "b": 3373
+   },
+   {
+    "key": "3e88028bd67ff13497a8b4e291771201",
+    "query_id": 18137,
+    "candidate_id": 39860,
+    "a": 18137,
+    "b": 39860
+   },
+   {
+    "key": "f80bbc682cdce861932c447fe79fa18f",
+    "query_id": 18137,
+    "candidate_id": 40565,
+    "a": 18137,
+    "b": 40565
+   },
+   {
+    "key": "f796f5fb4c7f8e86e86aefc4340f363a",
+    "query_id": 18137,
+    "candidate_id": 42378,
+    "a": 18137,
+    "b": 42378
+   },
+   {
+    "key": "cb8ad0fb0a95ee24e7b813a0bcf8b61d",
+    "query_id": 18137,
+    "candidate_id": 43971,
+    "a": 18137,
+    "b": 43971
+   },
+   {
+    "key": "9b9fab0ef340cd72c85583bf161bc51e",
+    "query_id": 18137,
+    "candidate_id": 44274,
+    "a": 18137,
+    "b": 44274
+   },
+   {
+    "key": "a2377f1443cafd0d5f64233629b21676",
+    "query_id": 18137,
+    "candidate_id": 49072,
+    "a": 18137,
+    "b": 49072
+   },
+   {
+    "key": "461c2eff53376ec606f23b24f5dad9dd",
+    "query_id": 18137,
+    "candidate_id": 8030,
+    "a": 18137,
+    "b": 8030
+   },
+   {
+    "key": "62149dce6319406877b2de233dd2e77e",
+    "query_id": 18697,
+    "candidate_id": 15044,
+    "a": 18697,
+    "b": 15044
+   },
+   {
+    "key": "3f533e3eee3b0225bce56c90ded49a54",
+    "query_id": 18697,
+    "candidate_id": 1755,
+    "a": 18697,
+    "b": 1755
+   },
+   {
+    "key": "24808a3c914606c04c5592510774506f",
+    "query_id": 18697,
+    "candidate_id": 30758,
+    "a": 18697,
+    "b": 30758
+   },
+   {
+    "key": "ccfef9667fb659b0ca30eb34d44a97c9",
+    "query_id": 18697,
+    "candidate_id": 37750,
+    "a": 18697,
+    "b": 37750
+   },
+   {
+    "key": "af158fc57d2a330dcb52582499ade611",
+    "query_id": 18697,
+    "candidate_id": 38194,
+    "a": 18697,
+    "b": 38194
+   },
+   {
+    "key": "a5208c87a95c3e6f4aedebc6d6d0cbfc",
+    "query_id": 18697,
+    "candidate_id": 43971,
+    "a": 18697,
+    "b": 43971
+   },
+   {
+    "key": "a90bdcdfa4e11d824279e800f940fbec",
+    "query_id": 18697,
+    "candidate_id": 46002,
+    "a": 18697,
+    "b": 46002
+   },
+   {
+    "key": "7b0a8934f00b1f3c009a02c8eeb5f93a",
+    "query_id": 20893,
+    "candidate_id": 15359,
+    "a": 20893,
+    "b": 15359
+   },
+   {
+    "key": "4872928f176e66babec78d48fef900e5",
+    "query_id": 20893,
+    "candidate_id": 21593,
+    "a": 20893,
+    "b": 21593
+   },
+   {
+    "key": "3db23f7e6f8da44c608b60647f4786f6",
+    "query_id": 20893,
+    "candidate_id": 27100,
+    "a": 20893,
+    "b": 27100
+   },
+   {
+    "key": "8c9ec30223b99c99eb5a9da41c1cbb27",
+    "query_id": 20893,
+    "candidate_id": 32989,
+    "a": 20893,
+    "b": 32989
+   },
+   {
+    "key": "68c416548d52f1163c64de73cdc4611e",
+    "query_id": 20893,
+    "candidate_id": 39393,
+    "a": 20893,
+    "b": 39393
+   },
+   {
+    "key": "b702360de06a47e74c55d222f702d323",
+    "query_id": 20893,
+    "candidate_id": 42072,
+    "a": 20893,
+    "b": 42072
+   },
+   {
+    "key": "e9101f2b5a8efb41c9bb9a312aadd1d6",
+    "query_id": 20893,
+    "candidate_id": 43146,
+    "a": 20893,
+    "b": 43146
+   },
+   {
+    "key": "cccbf3db50e38125d2187a3801e055e7",
+    "query_id": 20893,
+    "candidate_id": 43971,
+    "a": 20893,
+    "b": 43971
+   },
+   {
+    "key": "8e8a551fbd577635748df7673830d351",
+    "query_id": 20893,
+    "candidate_id": 43997,
+    "a": 20893,
+    "b": 43997
+   },
+   {
+    "key": "c4414504abdc4b8d1c2b69959ad2eabd",
+    "query_id": 20893,
+    "candidate_id": 45245,
+    "a": 20893,
+    "b": 45245
+   },
+   {
+    "key": "2e4ef84132aa0006da7744e6f0047617",
+    "query_id": 20893,
+    "candidate_id": 8827,
+    "a": 20893,
+    "b": 8827
+   },
+   {
+    "key": "a4e4a4b046a22d30edf229b2e43a19cb",
+    "query_id": 24876,
+    "candidate_id": 16447,
+    "a": 24876,
+    "b": 16447
+   },
+   {
+    "key": "41e72895734e21942d2713f3900b96ad",
+    "query_id": 24876,
+    "candidate_id": 19683,
+    "a": 24876,
+    "b": 19683
+   },
+   {
+    "key": "4e0ddd3e79aba4cfeb9125c3216869fe",
+    "query_id": 24876,
+    "candidate_id": 222,
+    "a": 24876,
+    "b": 222
+   },
+   {
+    "key": "fbb05d659172d83770a6e4947e9206dd",
+    "query_id": 24876,
+    "candidate_id": 30435,
+    "a": 24876,
+    "b": 30435
+   },
+   {
+    "key": "a4644f555c3c4ad66fb4cdb73323330f",
+    "query_id": 24876,
+    "candidate_id": 32148,
+    "a": 24876,
+    "b": 32148
+   },
+   {
+    "key": "5e1f9ebf0863641a26f0678dc803b027",
+    "query_id": 24876,
+    "candidate_id": 39315,
+    "a": 24876,
+    "b": 39315
+   },
+   {
+    "key": "207fd3155b126b383c80ea1fea094171",
+    "query_id": 24876,
+    "candidate_id": 42990,
+    "a": 24876,
+    "b": 42990
+   },
+   {
+    "key": "1d17de8bbf01af6d97559bec58c8220a",
+    "query_id": 24876,
+    "candidate_id": 43929,
+    "a": 24876,
+    "b": 43929
+   },
+   {
+    "key": "7a19a47b4e1806edf6c8faf0e9532811",
+    "query_id": 24876,
+    "candidate_id": 43966,
+    "a": 24876,
+    "b": 43966
+   },
+   {
+    "key": "1878cda555128134002c12fadcb0feb5",
+    "query_id": 24876,
+    "candidate_id": 7308,
+    "a": 24876,
+    "b": 7308
+   },
+   {
+    "key": "c761d3b5c2198b555cb62274c33b607f",
+    "query_id": 24876,
+    "candidate_id": 9223,
+    "a": 24876,
+    "b": 9223
+   },
+   {
+    "key": "da44472dbf2e5685da3ad05f3c34f872",
+    "query_id": 41241,
+    "candidate_id": 10050,
+    "a": 41241,
+    "b": 10050
+   },
+   {
+    "key": "e1a672bd98769b7ab59a73ccfbf73ea7",
+    "query_id": 41241,
+    "candidate_id": 15196,
+    "a": 41241,
+    "b": 15196
+   },
+   {
+    "key": "9835ef0ffa4335117b66542362b3cd5c",
+    "query_id": 41241,
+    "candidate_id": 16480,
+    "a": 41241,
+    "b": 16480
+   },
+   {
+    "key": "8af9cc4d935d81a3d5e34bee7c1595cf",
+    "query_id": 41241,
+    "candidate_id": 40388,
+    "a": 41241,
+    "b": 40388
+   },
+   {
+    "key": "e767def52b0c953066fb97df0e03779b",
+    "query_id": 41241,
+    "candidate_id": 48078,
+    "a": 41241,
+    "b": 48078
+   },
+   {
+    "key": "0a9acb182ca8eecc7da8536017752b18",
+    "query_id": 41241,
+    "candidate_id": 54866,
+    "a": 41241,
+    "b": 54866
+   },
+   {
+    "key": "68dccb1196b4d80b992746bd9571adbe",
+    "query_id": 41241,
+    "candidate_id": 7660,
+    "a": 41241,
+    "b": 7660
+   },
+   {
+    "key": "5e60ed87ad50b3269a5fd29ff02f29fc",
+    "query_id": 46626,
+    "candidate_id": 12684,
+    "a": 46626,
+    "b": 12684
+   },
+   {
+    "key": "f630b842d90633299444aa28783d1c1f",
+    "query_id": 46626,
+    "candidate_id": 1652,
+    "a": 46626,
+    "b": 1652
+   },
+   {
+    "key": "a84b309c3e4cd84a54378890d9f96cfc",
+    "query_id": 46626,
+    "candidate_id": 16966,
+    "a": 46626,
+    "b": 16966
+   },
+   {
+    "key": "0414dc7c0140fed2241f9588b1e8812b",
+    "query_id": 46626,
+    "candidate_id": 19040,
+    "a": 46626,
+    "b": 19040
+   },
+   {
+    "key": "b02c0d217cf54229beb00a3479179d86",
+    "query_id": 46626,
+    "candidate_id": 25733,
+    "a": 46626,
+    "b": 25733
+   },
+   {
+    "key": "8cc18f93bad512b83e3ac68b25481122",
+    "query_id": 46626,
+    "candidate_id": 3275,
+    "a": 46626,
+    "b": 3275
+   },
+   {
+    "key": "35c08f977d2a675cc9b564126646cce9",
+    "query_id": 46626,
+    "candidate_id": 51447,
+    "a": 46626,
+    "b": 51447
+   },
+   {
+    "key": "b48de4ded056f229fc0cd0e967711cc4",
+    "query_id": 46626,
+    "candidate_id": 55457,
+    "a": 46626,
+    "b": 55457
+   },
+   {
+    "key": "ab2a52a39a9e77343b6ef998229784ed",
+    "query_id": 46626,
+    "candidate_id": 57550,
+    "a": 46626,
+    "b": 57550
+   },
+   {
+    "key": "3148f93ecbd49f311f19b151db921553",
+    "query_id": 46626,
+    "candidate_id": 58660,
+    "a": 46626,
+    "b": 58660
+   },
+   {
+    "key": "dbc7596b71be3a6628b79df26292eea2",
+    "query_id": 46626,
+    "candidate_id": 8757,
+    "a": 46626,
+    "b": 8757
+   },
+   {
+    "key": "d6620ad878c08415106b198b5571d26b",
+    "query_id": 50429,
+    "candidate_id": 30597,
+    "a": 50429,
+    "b": 30597
+   },
+   {
+    "key": "3663df39e51da79955e1d0eb66ec40bc",
+    "query_id": 50429,
+    "candidate_id": 45769,
+    "a": 50429,
+    "b": 45769
+   },
+   {
+    "key": "ee0887164c18c373ed47395f96ac7ed0",
+    "query_id": 50429,
+    "candidate_id": 48056,
+    "a": 50429,
+    "b": 48056
+   },
+   {
+    "key": "79648335d48c0992f8e45a33070b5efe",
+    "query_id": 50429,
+    "candidate_id": 4819,
+    "a": 50429,
+    "b": 4819
+   },
+   {
+    "key": "e06c5bb31101e8fa2b573cb14b8aeae2",
+    "query_id": 50429,
+    "candidate_id": 52045,
+    "a": 50429,
+    "b": 52045
+   },
+   {
+    "key": "31a487de88fdba1cd06476e7c63bf3aa",
+    "query_id": 50429,
+    "candidate_id": 7204,
+    "a": 50429,
+    "b": 7204
+   },
+   {
+    "key": "8e07fd2748c206be11133e06caf3d5ae",
+    "query_id": 50429,
+    "candidate_id": 8730,
+    "a": 50429,
+    "b": 8730
+   },
+   {
+    "key": "171d9bc27203a6b6328a2bead7edf87e",
+    "query_id": 50429,
+    "candidate_id": 8962,
+    "a": 50429,
+    "b": 8962
+   },
+   {
+    "key": "29b1dd382357608826a8d317cb409aea",
+    "query_id": 51064,
+    "candidate_id": 27575,
+    "a": 51064,
+    "b": 27575
+   },
+   {
+    "key": "e9e1b5d5b41845a69799ddfe6c7448f9",
+    "query_id": 51064,
+    "candidate_id": 31780,
+    "a": 51064,
+    "b": 31780
+   },
+   {
+    "key": "f3f271112980cee1960bd99e3583ca98",
+    "query_id": 51064,
+    "candidate_id": 4677,
+    "a": 51064,
+    "b": 4677
+   },
+   {
+    "key": "e87bf73eb0848db1de6ebd049f92b964",
+    "query_id": 51064,
+    "candidate_id": 54602,
+    "a": 51064,
+    "b": 54602
+   },
+   {
+    "key": "b578a2dace1f4cc8c378d65ad75fa324",
+    "query_id": 51064,
+    "candidate_id": 56874,
+    "a": 51064,
+    "b": 56874
+   },
+   {
+    "key": "4ac90ab1a98a0b5ffbd8aa4cf416e823",
+    "query_id": 51064,
+    "candidate_id": 57532,
+    "a": 51064,
+    "b": 57532
+   },
+   {
+    "key": "02b18b2dba493726b7151298852a53be",
+    "query_id": 51064,
+    "candidate_id": 9715,
+    "a": 51064,
+    "b": 9715
+   },
+   {
+    "key": "e4bd079715f0cd0ba625f85061285c32",
+    "query_id": 54438,
+    "candidate_id": 14403,
+    "a": 54438,
+    "b": 14403
+   },
+   {
+    "key": "71ed5db173146381e7cb676d09b26750",
+    "query_id": 54438,
+    "candidate_id": 16199,
+    "a": 54438,
+    "b": 16199
+   },
+   {
+    "key": "359fc659136018c4039e52decb869f62",
+    "query_id": 54438,
+    "candidate_id": 19421,
+    "a": 54438,
+    "b": 19421
+   },
+   {
+    "key": "7605767d3f396b34dac4e38b7a69ea7a",
+    "query_id": 54438,
+    "candidate_id": 23383,
+    "a": 54438,
+    "b": 23383
+   },
+   {
+    "key": "9616a8edfa9185fa636f1e6971add51d",
+    "query_id": 54438,
+    "candidate_id": 24640,
+    "a": 54438,
+    "b": 24640
+   },
+   {
+    "key": "ddcef3b425dcd6b47c57d4c0c33c5147",
+    "query_id": 54438,
+    "candidate_id": 3037,
+    "a": 54438,
+    "b": 3037
+   },
+   {
+    "key": "aef439abccd329cd18892eb878b4b1d8",
+    "query_id": 54438,
+    "candidate_id": 38648,
+    "a": 54438,
+    "b": 38648
+   },
+   {
+    "key": "9bc2bf199c8831e6f932dd746fdbfb37",
+    "query_id": 54438,
+    "candidate_id": 51496,
+    "a": 54438,
+    "b": 51496
+   },
+   {
+    "key": "747fed6e4353165821c027a26066d5f4",
+    "query_id": 54438,
+    "candidate_id": 52727,
+    "a": 54438,
+    "b": 52727
+   },
+   {
+    "key": "aeb3881e5c5c58be3195fcc78ed45a4f",
+    "query_id": 54438,
+    "candidate_id": 55951,
+    "a": 54438,
+    "b": 55951
+   },
+   {
+    "key": "01e8f024f878676fe73e26775ab3c79e",
+    "query_id": 54438,
+    "candidate_id": 56455,
+    "a": 54438,
+    "b": 56455
+   },
+   {
+    "key": "fad40dcfe8240f22ddc5d62f533f2e45",
+    "query_id": 56077,
+    "candidate_id": 14702,
+    "a": 56077,
+    "b": 14702
+   },
+   {
+    "key": "08b6553dd98d14725aeb561a2280546b",
+    "query_id": 56077,
+    "candidate_id": 15278,
+    "a": 56077,
+    "b": 15278
+   },
+   {
+    "key": "2c795d6dee6e8a74afb7e00073ace7b1",
+    "query_id": 56077,
+    "candidate_id": 18289,
+    "a": 56077,
+    "b": 18289
+   },
+   {
+    "key": "bccb25449b44551d6bb4981a47e65e65",
+    "query_id": 56077,
+    "candidate_id": 24054,
+    "a": 56077,
+    "b": 24054
+   },
+   {
+    "key": "9db844dc74e7ce58db751b55624b48e9",
+    "query_id": 56077,
+    "candidate_id": 26826,
+    "a": 56077,
+    "b": 26826
+   },
+   {
+    "key": "a355577434b9c78c5c3ae610fe04143a",
+    "query_id": 56077,
+    "candidate_id": 30304,
+    "a": 56077,
+    "b": 30304
+   },
+   {
+    "key": "3a4d9a50dad35f4d7c65a8917eb0496f",
+    "query_id": 56077,
+    "candidate_id": 36094,
+    "a": 56077,
+    "b": 36094
+   },
+   {
+    "key": "ce6aa288381ef16145f32dd6197dca29",
+    "query_id": 56077,
+    "candidate_id": 40388,
+    "a": 56077,
+    "b": 40388
+   },
+   {
+    "key": "49c350a595989b8d3caabeccd3f698e3",
+    "query_id": 56077,
+    "candidate_id": 50372,
+    "a": 56077,
+    "b": 50372
+   },
+   {
+    "key": "b76795523c1c67c19efbd4bd1ebdf787",
+    "query_id": 56077,
+    "candidate_id": 57161,
+    "a": 56077,
+    "b": 57161
+   },
+   {
+    "key": "a51a83a1c73e05b96382e81094ce8fc2",
+    "query_id": 56077,
+    "candidate_id": 59414,
+    "a": 56077,
+    "b": 59414
+   },
+   {
+    "key": "240f754a124b680bd33375d96a406dcb",
+    "query_id": 56077,
+    "candidate_id": 6579,
+    "a": 56077,
+    "b": 6579
+   },
+   {
+    "key": "7e1fdfd577f51fa3d47740d3de139505",
+    "query_id": 57702,
+    "candidate_id": 13945,
+    "a": 57702,
+    "b": 13945
+   },
+   {
+    "key": "e7820fd29d42b434d50771eb1dd5847c",
+    "query_id": 57702,
+    "candidate_id": 18289,
+    "a": 57702,
+    "b": 18289
+   },
+   {
+    "key": "d7b56dcbbc76aca4c47af137224c7d09",
+    "query_id": 57702,
+    "candidate_id": 18928,
+    "a": 57702,
+    "b": 18928
+   },
+   {
+    "key": "377fc160c4477545c76b1703bcb49dac",
+    "query_id": 57702,
+    "candidate_id": 32980,
+    "a": 57702,
+    "b": 32980
+   },
+   {
+    "key": "d6d4bcfc87dfa8c61c13b747bf81f0f4",
+    "query_id": 57702,
+    "candidate_id": 34752,
+    "a": 57702,
+    "b": 34752
+   },
+   {
+    "key": "70d7ba1e22fc83ce1ba8d69fb60025e9",
+    "query_id": 57702,
+    "candidate_id": 41241,
+    "a": 57702,
+    "b": 41241
+   },
+   {
+    "key": "288f1e326f173fe5e57c2159b4dff1ec",
+    "query_id": 57702,
+    "candidate_id": 41663,
+    "a": 57702,
+    "b": 41663
+   },
+   {
+    "key": "fbdf5d150396680fc7ecd068646c8822",
+    "query_id": 57702,
+    "candidate_id": 45620,
+    "a": 57702,
+    "b": 45620
+   },
+   {
+    "key": "4b76b0707ed31c26b83608dfae58bc7f",
+    "query_id": 57702,
+    "candidate_id": 47002,
+    "a": 57702,
+    "b": 47002
+   },
+   {
+    "key": "aaf39d96958fcf0ebcd28fddb8af455e",
+    "query_id": 57702,
+    "candidate_id": 9792,
+    "a": 57702,
+    "b": 9792
+   },
+   {
+    "key": "20d6113c42b4fc5bac71852505bce564",
+    "query_id": 5872,
+    "candidate_id": 10107,
+    "a": 5872,
+    "b": 10107
+   },
+   {
+    "key": "c4d0f72e24096e20d9bb45aac5f82084",
+    "query_id": 5872,
+    "candidate_id": 25420,
+    "a": 5872,
+    "b": 25420
+   },
+   {
+    "key": "1c5d0510df3afb4de7986628b49379a0",
+    "query_id": 5872,
+    "candidate_id": 31418,
+    "a": 5872,
+    "b": 31418
+   },
+   {
+    "key": "4c609ba9b631a96565440901cc6ee6f7",
+    "query_id": 5872,
+    "candidate_id": 37054,
+    "a": 5872,
+    "b": 37054
+   },
+   {
+    "key": "dde998d509d742f6eac550bc51b3030c",
+    "query_id": 5872,
+    "candidate_id": 43147,
+    "a": 5872,
+    "b": 43147
+   },
+   {
+    "key": "c81579d5d070acf23e4bb96de8fecde1",
+    "query_id": 5872,
+    "candidate_id": 52565,
+    "a": 5872,
+    "b": 52565
+   },
+   {
+    "key": "0a7ae5baf1bfc452d8bbaeab4089e849",
+    "query_id": 5872,
+    "candidate_id": 54421,
+    "a": 5872,
+    "b": 54421
+   },
+   {
+    "key": "6c03f8bb63f246ab7473eb95b799b6f5",
+    "query_id": 6482,
+    "candidate_id": 16106,
+    "a": 6482,
+    "b": 16106
+   },
+   {
+    "key": "a69e556bb4e2e4f1b13f17fba558f635",
+    "query_id": 6482,
+    "candidate_id": 26418,
+    "a": 6482,
+    "b": 26418
+   },
+   {
+    "key": "e1956c4b21ffaaa4bac7099c8db52dbf",
+    "query_id": 6482,
+    "candidate_id": 27679,
+    "a": 6482,
+    "b": 27679
+   },
+   {
+    "key": "0a29bf088ebc026a5a8be74f7ca7d3a1",
+    "query_id": 6482,
+    "candidate_id": 28013,
+    "a": 6482,
+    "b": 28013
+   },
+   {
+    "key": "ebe9c36785759372df87fb34232f5d9e",
+    "query_id": 6482,
+    "candidate_id": 30892,
+    "a": 6482,
+    "b": 30892
+   },
+   {
+    "key": "c545647671caa9b5ef87a6446ddbbb6c",
+    "query_id": 6482,
+    "candidate_id": 58933,
+    "a": 6482,
+    "b": 58933
+   },
+   {
+    "key": "c53a13db40a0ad34124a902c5ec1c344",
+    "query_id": 6482,
+    "candidate_id": 5999,
+    "a": 6482,
+    "b": 5999
+   }
+  ],
+  "most": 16.7774,
+  "sent": "2026-12-13T17:01:42+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_01Qmzg7c1uPD6fyVoQuGRBV3",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "few-shot",
+  "run": 1,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "9414668eae5054e2ad4ac69fca60864e",
+    "query_id": 41241,
+    "candidate_id": 15196,
+    "a": 41241,
+    "b": 15196
+   },
+   {
+    "key": "89b6cbf5d29e32794dc935691316ce9a",
+    "query_id": 20893,
+    "candidate_id": 43997,
+    "a": 20893,
+    "b": 43997
+   },
+   {
+    "key": "813402ac10121301d67d1b17dea52fbb",
+    "query_id": 18137,
+    "candidate_id": 40565,
+    "a": 18137,
+    "b": 40565
+   },
+   {
+    "key": "354776091553366035215ecd7d1f5e1d",
+    "query_id": 18697,
+    "candidate_id": 46002,
+    "a": 18697,
+    "b": 46002
+   },
+   {
+    "key": "155d357d0bfc4d270b5c45ec44e83263",
+    "query_id": 57702,
+    "candidate_id": 47002,
+    "a": 57702,
+    "b": 47002
+   },
+   {
+    "key": "95fe7fe6f8a14aa20b013aeb3ec946d0",
+    "query_id": 41241,
+    "candidate_id": 16480,
+    "a": 41241,
+    "b": 16480
+   },
+   {
+    "key": "e50a4e07ced0ec2d3c3500017f2c2ea8",
+    "query_id": 46626,
+    "candidate_id": 58660,
+    "a": 46626,
+    "b": 58660
+   },
+   {
+    "key": "f2f7f07da6405d4d9699ab3e345cd1f1",
+    "query_id": 56077,
+    "candidate_id": 6579,
+    "a": 56077,
+    "b": 6579
+   },
+   {
+    "key": "24a7bec23c84dd425ccbc5b222284fe8",
+    "query_id": 51064,
+    "candidate_id": 54602,
+    "a": 51064,
+    "b": 54602
+   },
+   {
+    "key": "f4e4f60ed99180b446c0bcec83209dfc",
+    "query_id": 18697,
+    "candidate_id": 1755,
+    "a": 18697,
+    "b": 1755
+   },
+   {
+    "key": "29708f96900534d0c85ba82a99c4c38b",
+    "query_id": 56077,
+    "candidate_id": 14702,
+    "a": 56077,
+    "b": 14702
+   },
+   {
+    "key": "64145f3e7ae9e4119a554e00241f185e",
+    "query_id": 18697,
+    "candidate_id": 30758,
+    "a": 18697,
+    "b": 30758
+   },
+   {
+    "key": "30b4131de4fe39478edadf75b0e95e48",
+    "query_id": 46626,
+    "candidate_id": 25733,
+    "a": 46626,
+    "b": 25733
+   },
+   {
+    "key": "85f34557b8aad7d577e338bae40125c6",
+    "query_id": 120,
+    "candidate_id": 47331,
+    "a": 120,
+    "b": 47331
+   },
+   {
+    "key": "ece6eae32d17f6e11e40344e112572af",
+    "query_id": 56077,
+    "candidate_id": 18289,
+    "a": 56077,
+    "b": 18289
+   },
+   {
+    "key": "b6766e75ec3f2558c57ae54e7a3ee6a3",
+    "query_id": 56077,
+    "candidate_id": 30304,
+    "a": 56077,
+    "b": 30304
+   },
+   {
+    "key": "49d5a3b2b708aa1fd631203f48deeb76",
+    "query_id": 20893,
+    "candidate_id": 39393,
+    "a": 20893,
+    "b": 39393
+   },
+   {
+    "key": "49804959cdd6b36f73069bf7c165ec72",
+    "query_id": 51064,
+    "candidate_id": 4677,
+    "a": 51064,
+    "b": 4677
+   },
+   {
+    "key": "ed38ab7a3b587ec70c1f2379d208712c",
+    "query_id": 54438,
+    "candidate_id": 52727,
+    "a": 54438,
+    "b": 52727
+   },
+   {
+    "key": "5247d508f5efceb764f52eff23cdc78c",
+    "query_id": 51064,
+    "candidate_id": 9715,
+    "a": 51064,
+    "b": 9715
+   },
+   {
+    "key": "e772a61d95cf67d789fecd6c1ce8bb65",
+    "query_id": 18137,
+    "candidate_id": 39860,
+    "a": 18137,
+    "b": 39860
+   },
+   {
+    "key": "aa2e1a2f2fb229371531c2d10310db59",
+    "query_id": 16142,
+    "candidate_id": 29169,
+    "a": 16142,
+    "b": 29169
+   },
+   {
+    "key": "318e7c326782c859d1c14d569d7e0f72",
+    "query_id": 5872,
+    "candidate_id": 37054,
+    "a": 5872,
+    "b": 37054
+   },
+   {
+    "key": "b707f1c8442bd0b7e93b2071f026d086",
+    "query_id": 16142,
+    "candidate_id": 32726,
+    "a": 16142,
+    "b": 32726
+   },
+   {
+    "key": "1092ae7232ff1737548b2ffea40b483a",
+    "query_id": 6482,
+    "candidate_id": 26418,
+    "a": 6482,
+    "b": 26418
+   },
+   {
+    "key": "239ffb0cc8d62e29adf8fab7afc2434d",
+    "query_id": 24876,
+    "candidate_id": 222,
+    "a": 24876,
+    "b": 222
+   },
+   {
+    "key": "e227b1803db0f033adaa933972eba008",
+    "query_id": 50429,
+    "candidate_id": 30597,
+    "a": 50429,
+    "b": 30597
+   },
+   {
+    "key": "9e57323c39cb03604ba9190200e11d58",
+    "query_id": 51064,
+    "candidate_id": 27575,
+    "a": 51064,
+    "b": 27575
+   },
+   {
+    "key": "9a30a3939e7e624b33f72861e208a2c5",
+    "query_id": 24876,
+    "candidate_id": 32148,
+    "a": 24876,
+    "b": 32148
+   },
+   {
+    "key": "eafceda0dd52ff2ded25f208332c73af",
+    "query_id": 120,
+    "candidate_id": 13495,
+    "a": 120,
+    "b": 13495
+   },
+   {
+    "key": "eaddedc19dd66b857f5f28c409aef83e",
+    "query_id": 16142,
+    "candidate_id": 38195,
+    "a": 16142,
+    "b": 38195
+   },
+   {
+    "key": "f6bf3682a1df671a4930aeb18dc3ca1c",
+    "query_id": 20893,
+    "candidate_id": 8827,
+    "a": 20893,
+    "b": 8827
+   },
+   {
+    "key": "754c63824453fa15b1db3f8530ac2bc9",
+    "query_id": 6482,
+    "candidate_id": 58933,
+    "a": 6482,
+    "b": 58933
+   },
+   {
+    "key": "4581d57ec0d6892c7d0ce2953069bcff",
+    "query_id": 18137,
+    "candidate_id": 8030,
+    "a": 18137,
+    "b": 8030
+   },
+   {
+    "key": "a21046569031ff99d476864e72f63829",
+    "query_id": 46626,
+    "candidate_id": 55457,
+    "a": 46626,
+    "b": 55457
+   },
+   {
+    "key": "757e482d1bcc024e5ec2cd14d1d177a6",
+    "query_id": 57702,
+    "candidate_id": 41663,
+    "a": 57702,
+    "b": 41663
+   },
+   {
+    "key": "e7bcd2f96f2cda024869645ea11aaa5e",
+    "query_id": 54438,
+    "candidate_id": 24640,
+    "a": 54438,
+    "b": 24640
+   },
+   {
+    "key": "0704a78b99395434b513aa7fd0a1cacc",
+    "query_id": 18137,
+    "candidate_id": 1157,
+    "a": 18137,
+    "b": 1157
+   },
+   {
+    "key": "296770f54578fb16436079a3717beb8d",
+    "query_id": 50429,
+    "candidate_id": 8962,
+    "a": 50429,
+    "b": 8962
+   },
+   {
+    "key": "6f681825eacadc97a29cc139f7773275",
+    "query_id": 18137,
+    "candidate_id": 44274,
+    "a": 18137,
+    "b": 44274
+   }
+  ],
+  "most": 5.0164,
+  "sent": "2026-12-13T17:07:53+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_01LqYRGF22kwRSSTHsPpzDEU",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "few-shot",
+  "run": 2,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "23aa15ee21542da66ae7d9dcfd8dffe8",
+    "query_id": 41241,
+    "candidate_id": 15196,
+    "a": 41241,
+    "b": 15196
+   },
+   {
+    "key": "4abd83f82888ce11e1089159dd40f01b",
+    "query_id": 20893,
+    "candidate_id": 43997,
+    "a": 20893,
+    "b": 43997
+   },
+   {
+    "key": "669bc9ef4a97356cf7e0f9e71c84863f",
+    "query_id": 18137,
+    "candidate_id": 40565,
+    "a": 18137,
+    "b": 40565
+   },
+   {
+    "key": "9c019ec6f3528bc90c78cf20d167e930",
+    "query_id": 18697,
+    "candidate_id": 46002,
+    "a": 18697,
+    "b": 46002
+   },
+   {
+    "key": "46d93a5263a58d9ac364ba1268fe857b",
+    "query_id": 57702,
+    "candidate_id": 47002,
+    "a": 57702,
+    "b": 47002
+   },
+   {
+    "key": "b92b61d1ff89339663311422ad2d54f9",
+    "query_id": 41241,
+    "candidate_id": 16480,
+    "a": 41241,
+    "b": 16480
+   },
+   {
+    "key": "9b044b825e0677697483a71671f8de50",
+    "query_id": 46626,
+    "candidate_id": 58660,
+    "a": 46626,
+    "b": 58660
+   },
+   {
+    "key": "0e6ba393e1c27671cd3f9b5a28a4c63d",
+    "query_id": 56077,
+    "candidate_id": 6579,
+    "a": 56077,
+    "b": 6579
+   },
+   {
+    "key": "1de03c2b4e5ea33a462c2e23e6f6bd83",
+    "query_id": 51064,
+    "candidate_id": 54602,
+    "a": 51064,
+    "b": 54602
+   },
+   {
+    "key": "508be9279f700baf5fda0af9670e1d83",
+    "query_id": 18697,
+    "candidate_id": 1755,
+    "a": 18697,
+    "b": 1755
+   },
+   {
+    "key": "9da2d37f2612995ca5d56d0224cd1924",
+    "query_id": 56077,
+    "candidate_id": 14702,
+    "a": 56077,
+    "b": 14702
+   },
+   {
+    "key": "31185fb47fd7dd0813f2ad016ca2656a",
+    "query_id": 18697,
+    "candidate_id": 30758,
+    "a": 18697,
+    "b": 30758
+   },
+   {
+    "key": "6944aa791145e472473231173aa147be",
+    "query_id": 46626,
+    "candidate_id": 25733,
+    "a": 46626,
+    "b": 25733
+   },
+   {
+    "key": "2f4296899fc81a6b285aa1e24abb424b",
+    "query_id": 120,
+    "candidate_id": 47331,
+    "a": 120,
+    "b": 47331
+   },
+   {
+    "key": "49abe73fe6870112a3e1f29133f7aa81",
+    "query_id": 56077,
+    "candidate_id": 18289,
+    "a": 56077,
+    "b": 18289
+   },
+   {
+    "key": "08d581c6f0932d347f7e3ae1c48ba80a",
+    "query_id": 56077,
+    "candidate_id": 30304,
+    "a": 56077,
+    "b": 30304
+   },
+   {
+    "key": "b438237327e81ca47b8282a9e3e5849f",
+    "query_id": 20893,
+    "candidate_id": 39393,
+    "a": 20893,
+    "b": 39393
+   },
+   {
+    "key": "05bb7310f2ce39d22e20fea7f52bd37c",
+    "query_id": 51064,
+    "candidate_id": 4677,
+    "a": 51064,
+    "b": 4677
+   },
+   {
+    "key": "ba2ff85daf1dd0b5ce5ce6cbcdfb863c",
+    "query_id": 54438,
+    "candidate_id": 52727,
+    "a": 54438,
+    "b": 52727
+   },
+   {
+    "key": "012cb395b3ca596e185b4a0645562266",
+    "query_id": 51064,
+    "candidate_id": 9715,
+    "a": 51064,
+    "b": 9715
+   },
+   {
+    "key": "8d6d6c71171c921c98c0b2080ba1d976",
+    "query_id": 18137,
+    "candidate_id": 39860,
+    "a": 18137,
+    "b": 39860
+   },
+   {
+    "key": "e3f01ad80a1f39b4feb6f153cd55d9f8",
+    "query_id": 16142,
+    "candidate_id": 29169,
+    "a": 16142,
+    "b": 29169
+   },
+   {
+    "key": "bb5ef39b095645fe5257108d9a76dfc5",
+    "query_id": 5872,
+    "candidate_id": 37054,
+    "a": 5872,
+    "b": 37054
+   },
+   {
+    "key": "0734cb7381cfbbbd0d033403baf9c536",
+    "query_id": 16142,
+    "candidate_id": 32726,
+    "a": 16142,
+    "b": 32726
+   },
+   {
+    "key": "fb21c88a3ceda4325be61e694ab05977",
+    "query_id": 6482,
+    "candidate_id": 26418,
+    "a": 6482,
+    "b": 26418
+   },
+   {
+    "key": "3211d36871aa4f258eb012ca0dbfb053",
+    "query_id": 24876,
+    "candidate_id": 222,
+    "a": 24876,
+    "b": 222
+   },
+   {
+    "key": "34735454fe7f5ec16b38f43e05ea4797",
+    "query_id": 50429,
+    "candidate_id": 30597,
+    "a": 50429,
+    "b": 30597
+   },
+   {
+    "key": "c754b515581d1168e9dfb30fbe432188",
+    "query_id": 51064,
+    "candidate_id": 27575,
+    "a": 51064,
+    "b": 27575
+   },
+   {
+    "key": "0cf68105dc6905418efaad74ca3f943f",
+    "query_id": 24876,
+    "candidate_id": 32148,
+    "a": 24876,
+    "b": 32148
+   },
+   {
+    "key": "aec2dc2a5ef85b7e3a1c491418fbad5f",
+    "query_id": 120,
+    "candidate_id": 13495,
+    "a": 120,
+    "b": 13495
+   },
+   {
+    "key": "1a59e3eb8d66694c91a309eef77fc40b",
+    "query_id": 16142,
+    "candidate_id": 38195,
+    "a": 16142,
+    "b": 38195
+   },
+   {
+    "key": "5ecb64bee4a06210a732284cf800b6a7",
+    "query_id": 20893,
+    "candidate_id": 8827,
+    "a": 20893,
+    "b": 8827
+   },
+   {
+    "key": "b80a1961b031fb6789e3dfb9827164d8",
+    "query_id": 6482,
+    "candidate_id": 58933,
+    "a": 6482,
+    "b": 58933
+   },
+   {
+    "key": "62b6d22ac1424a5a69cc0f6c05f5cf81",
+    "query_id": 18137,
+    "candidate_id": 8030,
+    "a": 18137,
+    "b": 8030
+   },
+   {
+    "key": "e03f3963f8fa009a3fe405bf3b9d8bcf",
+    "query_id": 46626,
+    "candidate_id": 55457,
+    "a": 46626,
+    "b": 55457
+   },
+   {
+    "key": "3457c23dca75ab28d2c165eefa18e1ff",
+    "query_id": 57702,
+    "candidate_id": 41663,
+    "a": 57702,
+    "b": 41663
+   },
+   {
+    "key": "d7c9802b715b68bfdd89cd09659422e9",
+    "query_id": 54438,
+    "candidate_id": 24640,
+    "a": 54438,
+    "b": 24640
+   },
+   {
+    "key": "0e9246250ec2b59d8f669a0b000e9b5a",
+    "query_id": 18137,
+    "candidate_id": 1157,
+    "a": 18137,
+    "b": 1157
+   },
+   {
+    "key": "c34ab2cce4564c8c8014677207464276",
+    "query_id": 50429,
+    "candidate_id": 8962,
+    "a": 50429,
+    "b": 8962
+   },
+   {
+    "key": "3303d4373fdf7fe9036feac45619667c",
+    "query_id": 18137,
+    "candidate_id": 44274,
+    "a": 18137,
+    "b": 44274
+   }
+  ],
+  "most": 5.0164,
+  "sent": "2026-12-13T17:07:54+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "msgbatch_01QUPrQwPfC4YKEfKNgxRbns",
+  "provider": "anthropic",
+  "judge": "claude",
+  "version": "few-shot",
+  "run": 0,
+  "swapped": true,
+  "jobs": [
+   {
+    "key": "46302f0ca96902c38bf8eeff4ac5e91a",
+    "query_id": 41241,
+    "candidate_id": 15196,
+    "a": 15196,
+    "b": 41241
+   },
+   {
+    "key": "8d45433bc449bee56d8b4c0b81fcbaf8",
+    "query_id": 20893,
+    "candidate_id": 43997,
+    "a": 43997,
+    "b": 20893
+   },
+   {
+    "key": "75e0cf0939dffb5f636020ac8d814083",
+    "query_id": 18137,
+    "candidate_id": 40565,
+    "a": 40565,
+    "b": 18137
+   },
+   {
+    "key": "8415bf0ed2d3b45b6488eaae41535f98",
+    "query_id": 18697,
+    "candidate_id": 46002,
+    "a": 46002,
+    "b": 18697
+   },
+   {
+    "key": "40e8574c4ac31064398396d3ec1d1d1f",
+    "query_id": 57702,
+    "candidate_id": 47002,
+    "a": 47002,
+    "b": 57702
+   },
+   {
+    "key": "c444d0926f504422f279ffc0fc08db80",
+    "query_id": 41241,
+    "candidate_id": 16480,
+    "a": 16480,
+    "b": 41241
+   },
+   {
+    "key": "cb1ff16c94d18477e30e21e0687362de",
+    "query_id": 46626,
+    "candidate_id": 58660,
+    "a": 58660,
+    "b": 46626
+   },
+   {
+    "key": "da309be4d40b3d65a2f4b0576ff78cb9",
+    "query_id": 56077,
+    "candidate_id": 6579,
+    "a": 6579,
+    "b": 56077
+   },
+   {
+    "key": "a1e257dcc67cb4ae2c61206b4a5d1b6a",
+    "query_id": 51064,
+    "candidate_id": 54602,
+    "a": 54602,
+    "b": 51064
+   },
+   {
+    "key": "1692f0e1225f4e2ea82f38017296f2dd",
+    "query_id": 18697,
+    "candidate_id": 1755,
+    "a": 1755,
+    "b": 18697
+   },
+   {
+    "key": "553f167f5a6cddca2041566cc64737ab",
+    "query_id": 56077,
+    "candidate_id": 14702,
+    "a": 14702,
+    "b": 56077
+   },
+   {
+    "key": "e2a36924378429539d95ac69129c85cb",
+    "query_id": 18697,
+    "candidate_id": 30758,
+    "a": 30758,
+    "b": 18697
+   },
+   {
+    "key": "ae054e7b443ad708094f4f25b3af53ca",
+    "query_id": 46626,
+    "candidate_id": 25733,
+    "a": 25733,
+    "b": 46626
+   },
+   {
+    "key": "d039fc44217040138261388f7ac2ad8a",
+    "query_id": 120,
+    "candidate_id": 47331,
+    "a": 47331,
+    "b": 120
+   },
+   {
+    "key": "5f4f707a1a43f9a31114896521a93b3d",
+    "query_id": 56077,
+    "candidate_id": 18289,
+    "a": 18289,
+    "b": 56077
+   },
+   {
+    "key": "5cf147294db9ce38bbf283f65b28cbb9",
+    "query_id": 56077,
+    "candidate_id": 30304,
+    "a": 30304,
+    "b": 56077
+   },
+   {
+    "key": "64c210cb1a4ec7419036001a577d009d",
+    "query_id": 20893,
+    "candidate_id": 39393,
+    "a": 39393,
+    "b": 20893
+   },
+   {
+    "key": "c5508042ec2c8062687e45c7035207a1",
+    "query_id": 51064,
+    "candidate_id": 4677,
+    "a": 4677,
+    "b": 51064
+   },
+   {
+    "key": "48175f61f8773b534d4d2a934d08c9e8",
+    "query_id": 54438,
+    "candidate_id": 52727,
+    "a": 52727,
+    "b": 54438
+   },
+   {
+    "key": "e631eab03de0487a638c0abe804cb51b",
+    "query_id": 51064,
+    "candidate_id": 9715,
+    "a": 9715,
+    "b": 51064
+   },
+   {
+    "key": "8e039c74595a853c4140d78d65aa31fd",
+    "query_id": 18137,
+    "candidate_id": 39860,
+    "a": 39860,
+    "b": 18137
+   },
+   {
+    "key": "09a8dfe50d56aa4702c61ad6761f91a2",
+    "query_id": 16142,
+    "candidate_id": 29169,
+    "a": 29169,
+    "b": 16142
+   },
+   {
+    "key": "dbcc2755dc3231e67798ba20951fc002",
+    "query_id": 5872,
+    "candidate_id": 37054,
+    "a": 37054,
+    "b": 5872
+   },
+   {
+    "key": "f9d9ec113b958894f8dc9f7c8598ce8b",
+    "query_id": 16142,
+    "candidate_id": 32726,
+    "a": 32726,
+    "b": 16142
+   },
+   {
+    "key": "7dc0d1c4d09dd6e9b7af39be3b3aac38",
+    "query_id": 6482,
+    "candidate_id": 26418,
+    "a": 26418,
+    "b": 6482
+   },
+   {
+    "key": "11e0f4e616380bb32b29e70a6c75c015",
+    "query_id": 24876,
+    "candidate_id": 222,
+    "a": 222,
+    "b": 24876
+   },
+   {
+    "key": "c5f4e6219032b854264d79048542384e",
+    "query_id": 50429,
+    "candidate_id": 30597,
+    "a": 30597,
+    "b": 50429
+   },
+   {
+    "key": "4573499f6ef39902a41b881705bf88d5",
+    "query_id": 51064,
+    "candidate_id": 27575,
+    "a": 27575,
+    "b": 51064
+   },
+   {
+    "key": "458539041b4a2d352ae4f826470cff42",
+    "query_id": 24876,
+    "candidate_id": 32148,
+    "a": 32148,
+    "b": 24876
+   },
+   {
+    "key": "703dcf112924e138c9376d5fbfaf168b",
+    "query_id": 120,
+    "candidate_id": 13495,
+    "a": 13495,
+    "b": 120
+   },
+   {
+    "key": "18124677e3e750bfe1ab80c90561f545",
+    "query_id": 16142,
+    "candidate_id": 38195,
+    "a": 38195,
+    "b": 16142
+   },
+   {
+    "key": "08641aad9334b3319f916a17be6d66d3",
+    "query_id": 20893,
+    "candidate_id": 8827,
+    "a": 8827,
+    "b": 20893
+   },
+   {
+    "key": "ad09d697a1c1c3c50f65acc5d68d2f03",
+    "query_id": 6482,
+    "candidate_id": 58933,
+    "a": 58933,
+    "b": 6482
+   },
+   {
+    "key": "18ba086bbf51b4326f676c3767fa0516",
+    "query_id": 18137,
+    "candidate_id": 8030,
+    "a": 8030,
+    "b": 18137
+   },
+   {
+    "key": "a0bf9315360cdf4a6e5ade306a60db8d",
+    "query_id": 46626,
+    "candidate_id": 55457,
+    "a": 55457,
+    "b": 46626
+   },
+   {
+    "key": "d603c7cc3925382f4a8ef8534ea05087",
+    "query_id": 57702,
+    "candidate_id": 41663,
+    "a": 41663,
+    "b": 57702
+   },
+   {
+    "key": "a363b021f402d11131eab3a0da85cb6b",
+    "query_id": 54438,
+    "candidate_id": 24640,
+    "a": 24640,
+    "b": 54438
+   },
+   {
+    "key": "62af54db1968330a95c1940ac995dca2",
+    "query_id": 18137,
+    "candidate_id": 1157,
+    "a": 1157,
+    "b": 18137
+   },
+   {
+    "key": "77b1f0b4485adcce503074ad2a1cad43",
+    "query_id": 50429,
+    "candidate_id": 8962,
+    "a": 8962,
+    "b": 50429
+   },
+   {
+    "key": "e05aaaea963c651c75bb8156cd923f13",
+    "query_id": 18137,
+    "candidate_id": 44274,
+    "a": 44274,
+    "b": 18137
+   }
+  ],
+  "most": 5.0164,
+  "sent": "2026-12-13T17:07:56+00:00",
+  "read": true
+ },
+ {
+  "batch_id": "batch_6b1ed0f0386481908f13b35f01b140b6",
+  "provider": "openai",
+  "judge": "sol",
+  "version": "few-shot",
+  "run": 0,
+  "swapped": false,
+  "jobs": [
+   {
+    "key": "ca1f69f599ebe8fbd7e187624143d6b2",
+    "query_id": 120,
+    "candidate_id": 13495,
+    "a": 120,
+    "b": 13495
+   },
+   {
+    "key": "2b47d904db90613e8665b0404e0e93ed",
+    "query_id": 120,
+    "candidate_id": 22017,
+    "a": 120,
+    "b": 22017
+   },
+   {
+    "key": "4f74857d0032f65e6d0a3674ebc352d5",
+    "query_id": 120,
+    "candidate_id": 32372,
+    "a": 120,
+    "b": 32372
+   },
+   {
+    "key": "a019f030ba1e07385f44686252e715b9",
+    "query_id": 120,
+    "candidate_id": 47299,
+    "a": 120,
+    "b": 47299
+   },
+   {
+    "key": "ef0556c954f09e2bdfa06e5cadb142ff",
+    "query_id": 120,
+    "candidate_id": 47331,
+    "a": 120,
+    "b": 47331
+   },
+   {
+    "key": "b3199ddf7e5ae6d159558ff97bc505d4",
+    "query_id": 120,
+    "candidate_id": 476,
+    "a": 120,
+    "b": 476
+   },
+   {
+    "key": "522cf3a77497240a04c43a5439c0fa46",
+    "query_id": 120,
+    "candidate_id": 54211,
+    "a": 120,
+    "b": 54211
+   },
+   {
+    "key": "9ba5a1d4d8d6cd7164f22d3cfe1f68a8",
+    "query_id": 120,
+    "candidate_id": 58602,
+    "a": 120,
+    "b": 58602
+   },
+   {
+    "key": "160b51b4f78f3ee554c904d5c403b9a2",
+    "query_id": 16142,
+    "candidate_id": 12393,
+    "a": 16142,
+    "b": 12393
+   },
+   {
+    "key": "89c37d7a57f7b58957f27ffd62ac2c68",
+    "query_id": 16142,
+    "candidate_id": 20097,
+    "a": 16142,
+    "b": 20097
+   },
+   {
+    "key": "643436533b4d9239718bb2ad9befedba",
+    "query_id": 16142,
+    "candidate_id": 29169,
+    "a": 16142,
+    "b": 29169
+   },
+   {
+    "key": "a4cbcc324a4e578a341191c9f28e6d7d",
+    "query_id": 16142,
+    "candidate_id": 32726,
+    "a": 16142,
+    "b": 32726
+   },
+   {
+    "key": "79ec3f5d1d3b92c1f5ca07e08ca207d0",
+    "query_id": 16142,
+    "candidate_id": 38195,
+    "a": 16142,
+    "b": 38195
+   },
+   {
+    "key": "84e9688fbf9fcb4a88de5233f7e66eb4",
+    "query_id": 16142,
+    "candidate_id": 54454,
+    "a": 16142,
+    "b": 54454
+   },
+   {
+    "key": "03cd68fe31e55df7d4ba717591050911",
+    "query_id": 16142,
+    "candidate_id": 8292,
+    "a": 16142,
+    "b": 8292
+   },
+   {
+    "key": "e385a07bd8173a5474009fe372a99eaf",
+    "query_id": 18137,
+    "candidate_id": 1157,
+    "a": 18137,
+    "b": 1157
+   },
+   {
+    "key": "28fdcc98e43bdca77c4fc2aa167316d8",
+    "query_id": 18137,
+    "candidate_id": 20790,
+    "a": 18137,
+    "b": 20790
+   },
+   {
+    "key": "014dbc30315d0bd7388cb62908ae85e2",
+    "query_id": 18137,
+    "candidate_id": 3373,
+    "a": 18137,
+    "b": 3373
+   },
+   {
+    "key": "2ebf57280aeeffe71a3e630b784c7333",
+    "query_id": 18137,
+    "candidate_id": 39860,
+    "a": 18137,
+    "b": 39860
+   },
+   {
+    "key": "41d2cee64791910062d8d9d76ed25131",
+    "query_id": 18137,
+    "candidate_id": 40565,
+    "a": 18137,
+    "b": 40565
+   },
+   {
+    "key": "e53bf2a0d1c759cf8fec47b78b46f88a",
+    "query_id": 18137,
+    "candidate_id": 42378,
+    "a": 18137,
+    "b": 42378
+   },
+   {
+    "key": "d7c91e3e543a0d95cd2ce7d082d9aa18",
+    "query_id": 18137,
+    "candidate_id": 43971,
+    "a": 18137,
+    "b": 43971
+   },
+   {
+    "key": "50573c1cfa8c5818f6adf45719c142ee",
+    "query_id": 18137,
+    "candidate_id": 44274,
+    "a": 18137,
+    "b": 44274
+   },
+   {
+    "key": "ad5644e005bca3dbbd39edd22fba130a",
+    "query_id": 18137,
+    "candidate_id": 49072,
+    "a": 18137,
+    "b": 49072
+   },
+   {
+    "key": "3797a61a947628aa3d158988fb28e792",
+    "query_id": 18137,
+    "candidate_id": 8030,
+    "a": 18137,
+    "b": 8030
+   },
+   {
+    "key": "fb862a84588a5f5f507f6d01538426ab",
+    "query_id": 18697,
+    "candidate_id": 15044,
+    "a": 18697,
+    "b": 15044
+   },
+   {
+    "key": "fae8f9a881e43b5635ac5b5aa253f755",
+    "query_id": 18697,
+    "candidate_id": 1755,
+    "a": 18697,
+    "b": 1755
+   },
+   {
+    "key": "de1168d1bbde9e9599eb48db8eee3ad9",
+    "query_id": 18697,
+    "candidate_id": 30758,
+    "a": 18697,
+    "b": 30758
+   },
+   {
+    "key": "f3a3d91fb618044ff119f5acf41c534e",
+    "query_id": 18697,
+    "candidate_id": 37750,
+    "a": 18697,
+    "b": 37750
+   },
+   {
+    "key": "cb7ac9b7951a48fb13bcb8b68bd3b821",
+    "query_id": 18697,
+    "candidate_id": 38194,
+    "a": 18697,
+    "b": 38194
+   },
+   {
+    "key": "11c032709c505d0dcafd5dc437844ffc",
+    "query_id": 18697,
+    "candidate_id": 43971,
+    "a": 18697,
+    "b": 43971
+   },
+   {
+    "key": "e817fdf742bcb80413f1766804a1ad7b",
+    "query_id": 18697,
+    "candidate_id": 46002,
+    "a": 18697,
+    "b": 46002
+   },
+   {
+    "key": "928e01943bdf1e2513413109c80a71c7",
+    "query_id": 20893,
+    "candidate_id": 15359,
+    "a": 20893,
+    "b": 15359
+   },
+   {
+    "key": "16c3ab4cae2b1deb253d582fdf716848",
+    "query_id": 20893,
+    "candidate_id": 21593,
+    "a": 20893,
+    "b": 21593
+   },
+   {
+    "key": "98808d4e57a13dfc1241a69f2eba3265",
+    "query_id": 20893,
+    "candidate_id": 27100,
+    "a": 20893,
+    "b": 27100
+   },
+   {
+    "key": "b74dd9e7b916025120c39643332f8182",
+    "query_id": 20893,
+    "candidate_id": 32989,
+    "a": 20893,
+    "b": 32989
+   },
+   {
+    "key": "f1d0ca26405933e764fe585145be666d",
+    "query_id": 20893,
+    "candidate_id": 39393,
+    "a": 20893,
+    "b": 39393
+   },
+   {
+    "key": "c37c3fb734c90f8ff78d9d2a192f0bb4",
+    "query_id": 20893,
+    "candidate_id": 42072,
+    "a": 20893,
+    "b": 42072
+   },
+   {
+    "key": "65c20448b982dfad84e084f7298f54dc",
+    "query_id": 20893,
+    "candidate_id": 43146,
+    "a": 20893,
+    "b": 43146
+   },
+   {
+    "key": "4326a19cdc763de98ca835d5c5a11925",
+    "query_id": 20893,
+    "candidate_id": 43971,
+    "a": 20893,
+    "b": 43971
+   },
+   {
+    "key": "b4a4451eb87ea1a9a4fd8bdaf127d7c5",
+    "query_id": 20893,
+    "candidate_id": 43997,
+    "a": 20893,
+    "b": 43997
+   },
+   {
+    "key": "9b7472f7605b936964bea215fe12885f",
+    "query_id": 20893,
+    "candidate_id": 45245,
+    "a": 20893,
+    "b": 45245
+   },
+   {
+    "key": "3fcf17d1e01df7596c6ea4bd8a25a990",
+    "query_id": 20893,
+    "candidate_id": 8827,
+    "a": 20893,
+    "b": 8827
+   },
+   {
+    "key": "e405973557fdbb6763b5c68231319db5",
+    "query_id": 24876,
+    "candidate_id": 16447,
+    "a": 24876,
+    "b": 16447
+   },
+   {
+    "key": "a57c7c9e0063786500a709d6a976f5b7",
+    "query_id": 24876,
+    "candidate_id": 19683,
+    "a": 24876,
+    "b": 19683
+   },
+   {
+    "key": "1dbc31794eb190c8b561f02bf4aa0ed1",
+    "query_id": 24876,
+    "candidate_id": 222,
+    "a": 24876,
+    "b": 222
+   },
+   {
+    "key": "2ff57e6b7af9633be6c92b8ea90e9c93",
+    "query_id": 24876,
+    "candidate_id": 30435,
+    "a": 24876,
+    "b": 30435
+   },
+   {
+    "key": "7fd792ae67f285d5ff492334d0cecd20",
+    "query_id": 24876,
+    "candidate_id": 32148,
+    "a": 24876,
+    "b": 32148
+   },
+   {
+    "key": "3e37f0bc62b657a3c807d51922396696",
+    "query_id": 24876,
+    "candidate_id": 39315,
+    "a": 24876,
+    "b": 39315
+   },
+   {
+    "key": "a4458e9fdc196d819c099e03feb31d83",
+    "query_id": 24876,
+    "candidate_id": 42990,
+    "a": 24876,
+    "b": 42990
+   },
+   {
+    "key": "afa0f0d7b4ff478d6251ae64a4f7cc0f",
+    "query_id": 24876,
+    "candidate_id": 43929,
+    "a": 24876,
+    "b": 43929
+   },
+   {
+    "key": "4dc254d1cec4ea447090ce96b2f691ee",
+    "query_id": 24876,
+    "candidate_id": 43966,
+    "a": 24876,
+    "b": 43966
+   },
+   {
+    "key": "e64f5923e39204879dbcd57a56e182fa",
+    "query_id": 24876,
+    "candidate_id": 7308,
+    "a": 24876,
+    "b": 7308
+   },
+   {
+    "key": "b1f580ceea4c315ed4f01dfcaccaa38e",
+    "query_id": 24876,
+    "candidate_id": 9223,
+    "a": 24876,
+    "b": 9223
+   },
+   {
+    "key": "28d73f9f05f7e6cfbb05acbfc0a3aee8",
+    "query_id": 41241,
+    "candidate_id": 10050,
+    "a": 41241,
+    "b": 10050
+   },
+   {
+    "key": "7d06ca1980622e129cfd5ef7d6f8bbbb",
+    "query_id": 41241,
+    "candidate_id": 15196,
+    "a": 41241,
+    "b": 15196
+   },
+   {
+    "key": "5c1e0d3c1ef1660e6d3bc5e0f5bf6b05",
+    "query_id": 41241,
+    "candidate_id": 16480,
+    "a": 41241,
+    "b": 16480
+   },
+   {
+    "key": "61007978ebe4f1e9b9c07cecf33fc068",
+    "query_id": 41241,
+    "candidate_id": 48078,
+    "a": 41241,
+    "b": 48078
+   },
+   {
+    "key": "6b503fce2c0deeaaa25d51249dd0830a",
+    "query_id": 41241,
+    "candidate_id": 54866,
+    "a": 41241,
+    "b": 54866
+   },
+   {
+    "key": "df73e9f03519c9281667fdf9b159ff5f",
+    "query_id": 41241,
+    "candidate_id": 7660,
+    "a": 41241,
+    "b": 7660
+   },
+   {
+    "key": "175a15dede74bd53179dbf6dab760c3a",
+    "query_id": 46626,
+    "candidate_id": 12684,
+    "a": 46626,
+    "b": 12684
+   },
+   {
+    "key": "a45fbdb60cc12a201d45b68dc55ef4bd",
+    "query_id": 46626,
+    "candidate_id": 1652,
+    "a": 46626,
+    "b": 1652
+   },
+   {
+    "key": "c2fe201e26acc9ceeb7192fe4d8d125e",
+    "query_id": 46626,
+    "candidate_id": 16966,
+    "a": 46626,
+    "b": 16966
+   },
+   {
+    "key": "3e73cae8aafa707fb6634dc7f923add0",
+    "query_id": 46626,
+    "candidate_id": 19040,
+    "a": 46626,
+    "b": 19040
+   },
+   {
+    "key": "aaae0579cde5933703e252df4f81c599",
+    "query_id": 46626,
+    "candidate_id": 25733,
+    "a": 46626,
+    "b": 25733
+   },
+   {
+    "key": "59019882d757d287a3798592f5f1338e",
+    "query_id": 46626,
+    "candidate_id": 3275,
+    "a": 46626,
+    "b": 3275
+   },
+   {
+    "key": "b847c42d43a5868c5a7474f03295b9b6",
+    "query_id": 46626,
+    "candidate_id": 51447,
+    "a": 46626,
+    "b": 51447
+   },
+   {
+    "key": "528da6cda6534c9ec01732f89965ced1",
+    "query_id": 46626,
+    "candidate_id": 55457,
+    "a": 46626,
+    "b": 55457
+   },
+   {
+    "key": "7b0f868d2c020d3df4afa1488c674140",
+    "query_id": 46626,
+    "candidate_id": 57550,
+    "a": 46626,
+    "b": 57550
+   },
+   {
+    "key": "902abd4f5b38448f86db053b698b68e3",
+    "query_id": 46626,
+    "candidate_id": 58660,
+    "a": 46626,
+    "b": 58660
+   },
+   {
+    "key": "fd4eae4ace83c102d0969ba90dd735f6",
+    "query_id": 50429,
+    "candidate_id": 30597,
+    "a": 50429,
+    "b": 30597
+   },
+   {
+    "key": "8d2e0f7c84cc95dd52f387de0660c382",
+    "query_id": 50429,
+    "candidate_id": 45769,
+    "a": 50429,
+    "b": 45769
+   },
+   {
+    "key": "293a319032ad1bf31b065530854e6b8b",
+    "query_id": 50429,
+    "candidate_id": 48056,
+    "a": 50429,
+    "b": 48056
+   },
+   {
+    "key": "6c61b77ef51ab88e0212e7e83308bc61",
+    "query_id": 50429,
+    "candidate_id": 4819,
+    "a": 50429,
+    "b": 4819
+   },
+   {
+    "key": "89ef84c01ae801079d55cba7fade5513",
+    "query_id": 50429,
+    "candidate_id": 52045,
+    "a": 50429,
+    "b": 52045
+   },
+   {
+    "key": "171b52db1b2a06c1b9bd136fad9ce950",
+    "query_id": 50429,
+    "candidate_id": 7204,
+    "a": 50429,
+    "b": 7204
+   },
+   {
+    "key": "0896e6f760a7d042dc7459cbea13d20b",
+    "query_id": 50429,
+    "candidate_id": 8730,
+    "a": 50429,
+    "b": 8730
+   },
+   {
+    "key": "c8b636f950fbf7ef547e4e34ebf1f2ba",
+    "query_id": 50429,
+    "candidate_id": 8962,
+    "a": 50429,
+    "b": 8962
+   },
+   {
+    "key": "b3038333542350bcdef0f01f6d745f35",
+    "query_id": 51064,
+    "candidate_id": 27575,
+    "a": 51064,
+    "b": 27575
+   },
+   {
+    "key": "0fd1a5ebdb17ce14b903c759407d333c",
+    "query_id": 51064,
+    "candidate_id": 31780,
+    "a": 51064,
+    "b": 31780
+   },
+   {
+    "key": "7893a69984c9029974b79323834f5d89",
+    "query_id": 51064,
+    "candidate_id": 4677,
+    "a": 51064,
+    "b": 4677
+   },
+   {
+    "key": "54b3cabeca4fa7d9feeec539b9c1740a",
+    "query_id": 51064,
+    "candidate_id": 54602,
+    "a": 51064,
+    "b": 54602
+   },
+   {
+    "key": "219df13c1000887f04d5f476b6230df5",
+    "query_id": 51064,
+    "candidate_id": 56874,
+    "a": 51064,
+    "b": 56874
+   },
+   {
+    "key": "bc1a5de74a7f81c2b36616c9acd22172",
+    "query_id": 51064,
+    "candidate_id": 57532,
+    "a": 51064,
+    "b": 57532
+   },
+   {
+    "key": "ba8655f6eebfa1d92bdf3399b6f1a48d",
+    "query_id": 51064,
+    "candidate_id": 9715,
+    "a": 51064,
+    "b": 9715
+   },
+   {
+    "key": "50864d7f2427fe98604b7811d9878157",
+    "query_id": 54438,
+    "candidate_id": 14403,
+    "a": 54438,
+    "b": 14403
+   },
+   {
+    "key": "51d986b6bd639be293181f6786d5026c",
+    "query_id": 54438,
+    "candidate_id": 16199,
+    "a": 54438,
+    "b": 16199
+   },
+   {
+    "key": "09638823ff0acdbe1b47cae7b57d81f4",
+    "query_id": 54438,
+    "candidate_id": 19421,
+    "a": 54438,
+    "b": 19421
+   },
+   {
+    "key": "15aa4398d17aacd401007aada0843b08",
+    "query_id": 54438,
+    "candidate_id": 23383,
+    "a": 54438,
+    "b": 23383
+   },
+   {
+    "key": "aa637efa12db5017a10579040c0ce7f9",
+    "query_id": 54438,
+    "candidate_id": 24640,
+    "a": 54438,
+    "b": 24640
+   },
+   {
+    "key": "76c849207e2a633277af5f1c8bd97a79",
+    "query_id": 54438,
+    "candidate_id": 3037,
+    "a": 54438,
+    "b": 3037
+   },
+   {
+    "key": "19d1bca8972f987878b69c2669abc544",
+    "query_id": 54438,
+    "candidate_id": 38648,
+    "a": 54438,
+    "b": 38648
+   },
+   {
+    "key": "fd68bd80ae5697bd3f57539bf1b5d7e1",
+    "query_id": 54438,
+    "candidate_id": 51496,
+    "a": 54438,
+    "b": 51496
+   },
+   {
+    "key": "41e61325bb5a953622ebf092db565335",
+    "query_id": 54438,
+    "candidate_id": 52727,
+    "a": 54438,
+    "b": 52727
+   },
+   {
+    "key": "541823b80acec1fdcc8b7c65bfffd792",
+    "query_id": 54438,
+    "candidate_id": 56455,
+    "a": 54438,
+    "b": 56455
+   },
+   {
+    "key": "54270233eebcb9f19c33aaa03b74f34f",
+    "query_id": 56077,
+    "candidate_id": 14702,
+    "a": 56077,
+    "b": 14702
+   },
+   {
+    "key": "7fff6ef40b35c6f6fffe1f105f59ab60",
+    "query_id": 56077,
+    "candidate_id": 15278,
+    "a": 56077,
+    "b": 15278
+   },
+   {
+    "key": "a74ef404052e4ca206d086f07177456f",
+    "query_id": 56077,
+    "candidate_id": 18289,
+    "a": 56077,
+    "b": 18289
+   },
+   {
+    "key": "b98ba22a607f0034ba875c291c75ecba",
+    "query_id": 56077,
+    "candidate_id": 24054,
+    "a": 56077,
+    "b": 24054
+   },
+   {
+    "key": "3c58df17b60728e584bfd8396aa597a1",
+    "query_id": 56077,
+    "candidate_id": 26826,
+    "a": 56077,
+    "b": 26826
+   },
+   {
+    "key": "fe1c87ec3e5f10f7665a32da1c4c4963",
+    "query_id": 56077,
+    "candidate_id": 30304,
+    "a": 56077,
+    "b": 30304
+   },
+   {
+    "key": "1f731e0b5d06905b9c95cbbcd5791a88",
+    "query_id": 56077,
+    "candidate_id": 36094,
+    "a": 56077,
+    "b": 36094
+   },
+   {
+    "key": "6441f9249c9be899076e68613e42d95c",
+    "query_id": 56077,
+    "candidate_id": 50372,
+    "a": 56077,
+    "b": 50372
+   },
+   {
+    "key": "95c8e8d8cdb84c2935e807871b5982ee",
+    "query_id": 56077,
+    "candidate_id": 57161,
+    "a": 56077,
+    "b": 57161
+   },
+   {
+    "key": "b39ef4e71923cd35d48b48e1f7e5530e",
+    "query_id": 56077,
+    "candidate_id": 59414,
+    "a": 56077,
+    "b": 59414
+   },
+   {
+    "key": "616684422cb2ff58b5ecbf6c3aba48cf",
+    "query_id": 56077,
+    "candidate_id": 6579,
+    "a": 56077,
+    "b": 6579
+   },
+   {
+    "key": "0acd9f9d572ba3fa367913651977b276",
+    "query_id": 57702,
+    "candidate_id": 13945,
+    "a": 57702,
+    "b": 13945
+   },
+   {
+    "key": "f441f9b6efaa71202faac771992b1de9",
+    "query_id": 57702,
+    "candidate_id": 18289,
+    "a": 57702,
+    "b": 18289
+   },
+   {
+    "key": "91e54dfaa1f17f5afb26f8a4a871f1f0",
+    "query_id": 57702,
+    "candidate_id": 18928,
+    "a": 57702,
+    "b": 18928
+   },
+   {
+    "key": "9bb8991f407d3c4ea2595583a9fa637d",
+    "query_id": 57702,
+    "candidate_id": 32980,
+    "a": 57702,
+    "b": 32980
+   },
+   {
+    "key": "2884df9e5ad28658df4e48b9955e5b95",
+    "query_id": 57702,
+    "candidate_id": 34752,
+    "a": 57702,
+    "b": 34752
+   },
+   {
+    "key": "3ebf271afb01b5751b10c69b33772f57",
+    "query_id": 57702,
+    "candidate_id": 41241,
+    "a": 57702,
+    "b": 41241
+   },
+   {
+    "key": "6be50609549600ee3a1cdfd88f43dc95",
+    "query_id": 57702,
+    "candidate_id": 41663,
+    "a": 57702,
+    "b": 41663
+   },
+   {
+    "key": "7fd4041721fc7ee6b399ca055ece5e11",
+    "query_id": 57702,
+    "candidate_id": 45620,
+    "a": 57702,
+    "b": 45620
+   },
+   {
+    "key": "83297488728415aca97d42ec3c06756f",
+    "query_id": 57702,
+    "candidate_id": 47002,
+    "a": 57702,
+    "b": 47002
+   },
+   {
+    "key": "f70f2b92b500d818090d9c4183b9de8e",
+    "query_id": 57702,
+    "candidate_id": 9792,
+    "a": 57702,
+    "b": 9792
+   },
+   {
+    "key": "147ec0909dfd9fa215b2a061d6b417b8",
+    "query_id": 5872,
+    "candidate_id": 10107,
+    "a": 5872,
+    "b": 10107
+   },
+   {
+    "key": "788d71be609cf241e4ee245ab0d66934",
+    "query_id": 5872,
+    "candidate_id": 25420,
+    "a": 5872,
+    "b": 25420
+   },
+   {
+    "key": "e70b63ac320adac325f7a954a3f45292",
+    "query_id": 5872,
+    "candidate_id": 31418,
+    "a": 5872,
+    "b": 31418
+   },
+   {
+    "key": "2e1671684c39605c5cee4a7f37d354eb",
+    "query_id": 5872,
+    "candidate_id": 37054,
+    "a": 5872,
+    "b": 37054
+   },
+   {
+    "key": "0f00c73be32df612472152f72bba2f75",
+    "query_id": 5872,
+    "candidate_id": 43147,
+    "a": 5872,
+    "b": 43147
+   },
+   {
+    "key": "a328f5d1f08d2ac7e475fb03593fa0cd",
+    "query_id": 5872,
+    "candidate_id": 52565,
+    "a": 5872,
+    "b": 52565
+   },
+   {
+    "key": "18c65d7042ace4e47b5873ca14c54843",
+    "query_id": 5872,
+    "candidate_id": 54421,
+    "a": 5872,
+    "b": 54421
+   },
+   {
+    "key": "79aebbc793eaf5fc8a1db60508f50406",
+    "query_id": 6482,
+    "candidate_id": 16106,
+    "a": 6482,
+    "b": 16106
+   },
+   {
+    "key": "3fa30ba093004b1eeccfec8a7675c7be",
+    "query_id": 6482,
+    "candidate_id": 26418,
+    "a": 6482,
+    "b": 26418
+   },
+   {
+    "key": "0f670a2734ea42c832edad35b45b5468",
+    "query_id": 6482,
+    "candidate_id": 27679,
+    "a": 6482,
+    "b": 27679
+   },
+   {
+    "key": "5e526cacf2f260f9b997075a0e5bc304",
+    "query_id": 6482,
+    "candidate_id": 28013,
+    "a": 6482,
+    "b": 28013
+   },
+   {
+    "key": "48b681dd152f199080258ce30d4602d7",
+    "query_id": 6482,
+    "candidate_id": 58933,
+    "a": 6482,
+    "b": 58933
+   },
+   {
+    "key": "7000b23b5262125113403eb4c067ab42",
+    "query_id": 6482,
+    "candidate_id": 5999,
+    "a": 6482,
+    "b": 5999
+   }
+  ],
+  "most": 8.0801,
+  "sent": "2026-12-13T17:08:00+00:00",
+  "read": true
+ }
+]

@@ -1,0 +1,18 @@
+check,judge,goal,"judge, same pairs","second reviewer, same pairs",passes
+weighted kappa,0.5319595346683872,">= 0.38, or >= the second reviewer in both",0.7104792577659644,0.7302420530766988,True
+within one point,0.8959276018099548,">= 0.79, or >= the second reviewer in both",0.972972972972973,0.9459459459459459,True
+Spearman per query person (mean),0.5668615306324171,">= 0.7, or >= the second reviewer in both",0.5882321919821568,0.6299608061246946,False
+pairwise order,0.75,">= 0.75, or >= the second reviewer in both",0.7761029411764706,0.7941176470588236,True
+worse than a second reviewer (top of interval),0.12962962962962962,<= 0.25,,,True
+same order of 08's lists,True,yes,,,True
+"can't tell, judge minus people",-0.1882716049382716,within 0.1,,,False
+missing,0.0,<= 0.05,,,True
+"check runs answered (all three runs, and swapped)",1.0,>= 0.95,,,True
+"dealbreakers people found, judge says breaks a must",0.25,>= 0.75,,,False
+"dealbreakers people found, judge says better than no",1,0,,,False
+breaks a must where people said fairly or better,0.013793103448275862,<= 0.02,,,True
+same label when asked again,0.525,>= 0.8,,,False
+same label when swapped,0.6625,>= 0.8,,,False
+quotes found,,not asked by the few-shot prompt,,,
+"MAE (ideal, does not decide)",0.6923076923076923,<= 0.5,0.5,0.4594594594594595,
+Spearman over all pairs (does not decide),0.6350622986070382,,0.5404408337229804,0.7354888068202239,

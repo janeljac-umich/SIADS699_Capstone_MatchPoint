@@ -1,0 +1,193 @@
+item_id,question,profile_id,group,claim_id,hypothesis,polarity,strength
+E000,c0,23635,random with preferences,26786.0,I have an interest in mushroom hunting.,want,unspecified
+E000,c1,23635,random with preferences,26787.0,I live to kiss.,want,unspecified
+E000,c2,23635,random with preferences,26788.0,I would like to find an occasional makeout buddy.,want,unspecified
+E000,c3,23635,random with preferences,26789.0,I have an oral fixation.,want,unspecified
+E000,missed,23635,random with preferences,,,,
+E001,missed,21694,nothing found,,,,
+E002,c0,42524,with a tag,47691.0,I balance my financial statements.,want,required
+E002,c1,42524,with a tag,47692.0,I learn how to eat better.,want,required
+E002,c2,42524,with a tag,47693.0,I learn how to eat exercise regularly.,want,required
+E002,missed,42524,with a tag,,,,
+E003,c0,56783,random with preferences,63919.0,I am simple enough.,want,unspecified
+E003,c1,56783,random with preferences,63920.0,I am simple right.,want,unspecified
+E003,c2,56783,random with preferences,63921.0,I am not looking for a casual encounter.,avoid,required
+E003,missed,56783,random with preferences,,,,
+E004,c0,892,with a tag,969.0,I am drawn to the ocean.,want,unspecified
+E004,c1,892,with a tag,970.0,I want to go for a run.,want,unspecified
+E004,c2,892,with a tag,971.0,I want to talk about music/movies over coffee.,want,optional
+E004,missed,892,with a tag,,,,
+E005,missed,38139,nothing found,,,,
+E006,c0,41358,random with preferences,46410.0,I listen to this american life.,want,unspecified
+E006,c1,41358,random with preferences,46411.0,I am not looking for a one night stand or casual sex.,avoid,required
+E006,c2,41358,random with preferences,46412.0,I am there really that many samantha's out there.,want,optional
+E006,missed,41358,random with preferences,,,,
+E007,missed,27476,nothing found,,,,
+E008,c0,59810,random with preferences,67343.0,I am an artist.,want,unspecified
+E008,c1,59810,random with preferences,67344.0,I can handle strong women.,want,unspecified
+E008,missed,59810,random with preferences,,,,
+E009,missed,30026,nothing found,,,,
+E010,missed,12893,nothing found,,,,
+E011,c0,9945,with a tag,11244.0,I would like to get a drink.,want,optional
+E011,c1,9945,with a tag,11245.0,"I have a conversation with a somewhat rational, somewhat sane individual.",want,optional
+E011,c2,9945,with a tag,11246.0,I would like to play a game of pool.,want,optional
+E011,missed,9945,with a tag,,,,
+E012,c0,33659,random with preferences,37855.0,I want to live the questions.,want,unspecified
+E012,c1,33659,random with preferences,37856.0,I like people who sunburn easily.,want,unspecified
+E012,missed,33659,random with preferences,,,,
+E013,missed,34950,nothing found,,,,
+E014,c0,44573,random with preferences,50096.0,I am intelligent.,want,unspecified
+E014,c1,44573,random with preferences,50097.0,I am attractive.,want,unspecified
+E014,c2,44573,random with preferences,50098.0,I am kind.,want,unspecified
+E014,c3,44573,random with preferences,50099.0,I love what I do.,want,unspecified
+E014,missed,44573,random with preferences,,,,
+E015,c0,12254,with a tag,13874.0,I want good company.,want,optional
+E015,missed,12254,with a tag,,,,
+E016,missed,56039,nothing found,,,,
+E017,missed,14497,nothing found,,,,
+E018,c0,46846,with a tag,52682.0,I just want to split a bottle of wine.,want,optional
+E018,c1,46846,with a tag,52683.0,I just want to go to the zoo.,want,optional
+E018,missed,46846,with a tag,,,,
+E019,missed,38414,nothing found,,,,
+E020,missed,24055,nothing found,,,,
+E021,c0,9348,random with preferences,10653.0,I can say yes to any or all of these.,want,unspecified
+E021,c1,9348,random with preferences,10654.0,I know the call.,want,unspecified
+E021,c2,9348,random with preferences,10655.0,I laugh at myself.,want,unspecified
+E021,c3,9348,random with preferences,10656.0,I laugh at others.,want,unspecified
+E021,c4,9348,random with preferences,10657.0,I don't mind dating short(er) filipino guys.,want,unspecified
+E021,c5,9348,random with preferences,10658.0,I work out.,want,unspecified
+E021,missed,9348,random with preferences,,,,
+E022,missed,17545,nothing found,,,,
+E023,missed,4251,nothing found,,,,
+E024,missed,53544,nothing found,,,,
+E025,c0,55713,random with preferences,62749.0,"I am not moralist, religious.",want,unspecified
+E025,c1,55713,random with preferences,62750.0,"I am not moralist, judgmental.",want,unspecified
+E025,missed,55713,random with preferences,,,,
+E026,missed,33137,nothing found,,,,
+E027,missed,13155,nothing found,,,,
+E028,c0,49434,with a tag,55709.0,I would not disagree that new order's temptation might just be the greatest song ever made.,want,unspecified
+E028,c1,49434,with a tag,55710.0,I am just a nice girl.,want,optional
+E028,missed,49434,with a tag,,,,
+E029,missed,17335,nothing found,,,,
+E030,missed,34612,nothing found,,,,
+E031,c0,8542,with a tag,9695.0,I want to get a couple of drinks.,want,unspecified
+E031,c1,8542,with a tag,9696.0,I want to make out awkwardly in a corner somewhere.,want,unspecified
+E031,c2,8542,with a tag,9697.0,I am the quiet type.,want,unspecified
+E031,c3,8542,with a tag,9698.0,I just want to be supportive.,want,optional
+E031,missed,8542,with a tag,,,,
+E032,missed,1506,nothing found,,,,
+E033,c0,15196,with a tag,17348.0,I want to debate something interesting.,want,optional
+E033,c1,15196,with a tag,17349.0,I need advice.,want,optional
+E033,missed,15196,with a tag,,,,
+E034,missed,25465,nothing found,,,,
+E035,c0,38122,random with preferences,42846.0,I enjoy integrating myself among new groups of people.,want,unspecified
+E035,c1,38122,random with preferences,42847.0,I am easy-going.,want,unspecified
+E035,c2,38122,random with preferences,42848.0,I am fun-loving.,want,unspecified
+E035,missed,38122,random with preferences,,,,
+E036,missed,41508,nothing found,,,,
+E037,c0,21983,random with preferences,24972.0,I have a great sense of humor.,want,unspecified
+E037,c1,21983,random with preferences,24973.0,I am up for new encounters.,want,unspecified
+E037,c2,21983,random with preferences,24974.0,"I am not shy to say ""hi"".",want,unspecified
+E037,missed,21983,random with preferences,,,,
+E038,c0,57510,random with preferences,64784.0,I have similar points of views/opinions or I am willing to constructively argue my point of view.,want,unspecified
+E038,c1,57510,random with preferences,64785.0,I am not afraid to be nerdy.,want,unspecified
+E038,c2,57510,random with preferences,64786.0,I can cook a mean apple pie.,want,unspecified
+E038,c3,57510,random with preferences,64787.0,I am really easy going.,want,unspecified
+E038,c4,57510,random with preferences,64788.0,I am really easy non-judgy.,want,unspecified
+E038,missed,57510,random with preferences,,,,
+E039,missed,15947,nothing found,,,,
+E040,c0,21618,random with preferences,24545.0,I am queer.,want,unspecified
+E040,c1,21618,random with preferences,24546.0,I am geeky.,want,unspecified
+E040,missed,21618,random with preferences,,,,
+E041,missed,52080,nothing found,,,,
+E042,c0,14989,random with preferences,17078.0,"I am interesting, excited at the prospect of meeting someone new.",want,unspecified
+E042,c1,14989,random with preferences,17079.0,I am a gentleman despite my best intentions.,want,unspecified
+E042,c2,14989,random with preferences,17080.0,I want to/are able to meet in person within one week of responding.,want,unspecified
+E042,c3,14989,random with preferences,17081.0,I have showered within the past 48 hrs.,want,unspecified
+E042,c4,14989,random with preferences,17082.0,I am ready willing.,want,unspecified
+E042,c5,14989,random with preferences,17083.0,I am able to enjoy company.,want,unspecified
+E042,c6,14989,random with preferences,17084.0,I have company enjoy me.,want,unspecified
+E042,missed,14989,random with preferences,,,,
+E043,missed,28365,nothing found,,,,
+E044,missed,26067,nothing found,,,,
+E045,missed,1603,nothing found,,,,
+E046,missed,12961,nothing found,,,,
+E047,c0,5449,random with preferences,6338.0,I am not horrible.,want,unspecified
+E047,missed,5449,random with preferences,,,,
+E048,c0,54690,with a tag,61661.0,I love pets.,want,unspecified
+E048,c1,54690,with a tag,61662.0,I love cats.,want,unspecified
+E048,c2,54690,with a tag,61663.0,I love dogs.,want,unspecified
+E048,c3,54690,with a tag,61664.0,I do not have snakes.,want,required
+E048,c4,54690,with a tag,61665.0,I love to cuddle.,want,unspecified
+E048,c5,54690,with a tag,61666.0,I have a night in with movie.,want,unspecified
+E048,c6,54690,with a tag,61667.0,I have a night in with cuddle in front of the tv.,want,unspecified
+E048,missed,54690,with a tag,,,,
+E049,missed,4264,nothing found,,,,
+E050,c0,7448,with a tag,8596.0,I own both grown up suits.,want,unspecified
+E050,c1,7448,with a tag,8597.0,I own ironic t-shirts.,want,unspecified
+E050,c2,7448,with a tag,8598.0,I don't mind a gal who travels a bunch.,want,unspecified
+E050,c3,7448,with a tag,8599.0,I love to travel a bunch.,want,unspecified
+E050,c4,7448,with a tag,8600.0,I love books.,want,unspecified
+E050,c5,7448,with a tag,8601.0,I love movies.,want,unspecified
+E050,c6,7448,with a tag,8602.0,I love food.,want,unspecified
+E050,c7,7448,with a tag,8603.0,"I have an affinity towards journey, chicago or genesis.",want,bonus
+E050,missed,7448,with a tag,,,,
+E051,missed,40759,nothing found,,,,
+E052,c0,44888,with a tag,50456.0,I am single.,want,optional
+E052,c1,44888,with a tag,50457.0,I am looking for someone laid back.,want,optional
+E052,c2,44888,with a tag,50458.0,I am non-dramatic to hangout with.,want,optional
+E052,missed,44888,with a tag,,,,
+E053,missed,58575,nothing found,,,,
+E054,missed,2501,nothing found,,,,
+E055,c0,17295,random with preferences,19645.0,I am bold enough to meet in person my messages are welcome.,want,unspecified
+E055,missed,17295,random with preferences,,,,
+E056,c0,43730,with a tag,49059.0,I want someone to dance with.,want,unspecified
+E056,c1,43730,with a tag,49060.0,I want someone to climb with.,want,unspecified
+E056,c2,43730,with a tag,49061.0,I want a new friend.,want,optional
+E056,missed,43730,with a tag,,,,
+E057,missed,59740,nothing found,,,,
+E058,missed,27611,nothing found,,,,
+E059,missed,25884,nothing found,,,,
+E060,c0,22841,with a tag,25901.0,"I am fun-loving, sensitive, charming, romantic, smart, authentic, liberal, respectful, flexible, and trustworthy.",want,unspecified
+E060,c1,22841,with a tag,25902.0,I am sophisticated.,want,unspecified
+E060,c2,22841,with a tag,25903.0,I am well-traveled.,want,unspecified
+E060,c3,22841,with a tag,25904.0,I am not pretentious.,want,unspecified
+E060,c4,22841,with a tag,25905.0,I have the same kind of relationship with my loved ones.,want,unspecified
+E060,c5,22841,with a tag,25906.0,I have a dog or are a dog-lover.,want,bonus
+E060,missed,22841,with a tag,,,,
+E061,missed,37083,nothing found,,,,
+E062,missed,16868,nothing found,,,,
+E063,c0,11525,random with preferences,12975.0,I I can have deep conversations with or just play some cod with.,want,unspecified
+E063,missed,11525,random with preferences,,,,
+E064,missed,46998,nothing found,,,,
+E065,c0,18837,with a tag,21381.0,I still consider those compliments.,want,optional
+E065,missed,18837,with a tag,,,,
+E066,c0,42059,random with preferences,47175.0,"I am a positive, upbeat person.",want,unspecified
+E066,c1,42059,random with preferences,47176.0,I am classy.,want,unspecified
+E066,c2,42059,random with preferences,47177.0,I am sophisticated.,want,unspecified
+E066,c3,42059,random with preferences,47178.0,I am cultured.,want,unspecified
+E066,c4,42059,random with preferences,47179.0,I am ballsy.,want,unspecified
+E066,c5,42059,random with preferences,47180.0,I like having adventures.,want,unspecified
+E066,c6,42059,random with preferences,47181.0,I am independent from my parents.,want,unspecified
+E066,c7,42059,random with preferences,47182.0,I don't mind showing off.,want,unspecified
+E066,c8,42059,random with preferences,47183.0,I like to exchange.,want,unspecified
+E066,c9,42059,random with preferences,47184.0,I do not smoke and do not drink heavily.,want,unspecified
+E066,c10,42059,random with preferences,47185.0,I am not currently on the rebound from a recent breakup or contemplating getting back together with an ex.,want,unspecified
+E066,missed,42059,random with preferences,,,,
+E067,c0,47845,with a tag,53893.0,"I am intelligent, non-smoking, animal lover/veg-head, environmentally conscious, active and fun.",want,optional
+E067,missed,47845,with a tag,,,,
+E068,c0,44106,with a tag,49472.0,I can tolerate a little nerdy-ness.,want,optional
+E068,c1,44106,with a tag,49473.0,I know my way around an xbox controller.,want,optional
+E068,c2,44106,with a tag,49474.0,I surf wikipedia for fun.,want,optional
+E068,c3,44106,with a tag,49475.0,I am capable of hiking to the top of half dome (or I would at least like to try).,want,optional
+E068,c4,44106,with a tag,49476.0,I can be an indoors.,want,optional
+E068,c5,44106,with a tag,49477.0,I can be outdoors person.,want,optional
+E068,c6,44106,with a tag,49478.0,I get at least half of the references on the big bang theory.,want,optional
+E068,c7,44106,with a tag,49479.0,I am very concerned that keanu reeves has been cast to play spike spiegel.,want,optional
+E068,c8,44106,with a tag,49480.0,I didn't need to use google to understand the previous requirements.,want,optional
+E068,c9,44106,with a tag,49481.0,I want to meet up at some point.,want,optional
+E068,missed,44106,with a tag,,,,
+E069,missed,14439,nothing found,,,,
+E070,c0,2516,random with preferences,2974.0,I am interested in human chemistry experiments that yield awesome results.,want,unspecified
+E070,missed,2516,random with preferences,,,,
+E071,missed,48232,nothing found,,,,

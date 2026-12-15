@@ -1,0 +1,24 @@
+lists,list,places,rated,not rated,human score of its rated places,"if the others all scored 0, or all 3",best five of the rated candidates in its order
+the lists people rated (08 section 5),DeBERTa N=90 (as rated),150,150 (100%),0,1.38,1.38 to 1.38,1.38
+the lists people rated (08 section 5),Adjusted reciprocal (as rated),150,150 (100%),0,1.13,1.13 to 1.13,1.11
+the lists people rated (08 section 5),Random (as rated),60,60 (100%),0,0.46,0.46 to 0.46,
+07's lists now,Raw reciprocal,150,82 (55%),68,1.46,0.80 to 2.16,
+07's lists now,Adjusted reciprocal,150,142 (95%),8,1.13,1.07 to 1.23,1.11
+07's lists now,One-way,150,8 (5%),142,too few rated,0.06 to 2.90,
+07's lists now,Profile similarity,150,0 (0%),150,too few rated,0.00 to 3.00,
+07's lists now,Random,150,1 (1%),149,too few rated,0.01 to 2.99,
+07's lists now,DeBERTa N=30,150,137 (91%),13,1.32,1.20 to 1.46,
+07's lists now,DeBERTa N=90,150,145 (97%),5,1.39,1.35 to 1.45,1.38
+07's lists now,"DeBERTa N=90, matches only",82,80 (98%),2,1.67,1.63 to 1.71,
+scoring options (08a),07 now,150,145 (97%),5,1.39,1.35 to 1.45,1.38
+scoring options (08a),continuous DeBERTa,150,66 (44%),84,too few rated,0.69 to 2.37,1.38
+scoring options (08a),"yes or no, continuous breaks ties",150,79 (53%),71,1.64,0.87 to 2.29,1.37
+scoring options (08a),symmetric shortlist,150,106 (71%),44,1.51,1.07 to 1.95,1.34
+scoring options (08a),support cosine 0.2,150,138 (92%),12,1.40,1.29 to 1.53,1.38
+scoring options (08a),support cosine 0.4,150,133 (89%),17,1.32,1.17 to 1.51,1.27
+scoring options (08a),threshold 0.7,150,131 (87%),19,1.40,1.22 to 1.60,1.38
+scoring options (08a),threshold 0.9,150,126 (84%),24,1.26,1.06 to 1.54,1.29
+scoring options (08a),8 sentences,150,138 (92%),12,1.39,1.28 to 1.52,1.38
+scoring options (08a),every sentence with cosine 0.3 or more,150,138 (92%),12,1.41,1.30 to 1.54,1.38
+scoring options (08a),related sentences joined,150,112 (75%),38,1.37,1.02 to 1.78,1.38
+scoring options (08a),score fusion,150,88 (59%),62,1.61,0.94 to 2.18,1.42

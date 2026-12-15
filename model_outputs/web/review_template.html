@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review</title>
+<style>
+:root {
+  --bg: #f4f3ef; --panel: #ffffff; --ink: #1c1c1e; --muted: #6e6e73; --line: #e3e1da; --hl: #fde68a; --soft: #eef4fb;
+  --good: #19803d; --mid: #b7791f; --bad: #be4b2a; --worse: #9f1239; --grey: #8a8a8e; --blue: #2f6fb3;
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161618; --panel: #222225; --ink: #ececef; --muted: #a0a0a6; --line: #36363a; --hl: #6b5310; --soft: #1d2a38;
+    --good: #4cc77a; --mid: #e6b450; --bad: #f0805f; --worse: #f0577b; --grey: #8e8e93; --blue: #6aa8ea;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.3);
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+button { font: inherit; color: inherit; }
+
+header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 14px; padding: 10px 18px; background: var(--panel); border-bottom: 1px solid var(--line); }
+header .who { font-weight: 650; white-space: nowrap; }
+.dots { display: flex; gap: 4px; flex-wrap: wrap; flex: 1; min-width: 0; }
+.dot { width: 12px; height: 12px; border-radius: 3px; border: 1.5px solid var(--line); background: transparent; padding: 0; cursor: pointer; }
+.dot.half { background: linear-gradient(90deg, var(--muted) 50%, transparent 50%); border-color: var(--muted); }
+.dot.done { background: var(--muted); border-color: var(--muted); }
+.dot.here { outline: 2px solid var(--ink); outline-offset: 1px; }
+.save { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 6px 14px; cursor: pointer; white-space: nowrap; }
+.save.ready { background: var(--good); border-color: var(--good); color: #fff; font-weight: 600; }
+
+main { max-width: 880px; margin: 0 auto; padding: 18px 18px 40px; }
+.count { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+.box { background: var(--panel); border: 1.5px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+.box + .box { margin-top: 12px; }
+.label { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 650; margin-bottom: 6px; }
+.text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 17px; }
+.small { color: var(--muted); font-size: 14px; margin-top: 6px; }
+.empty { color: var(--muted); font-style: italic; }
+mark { background: var(--hl); color: inherit; border-radius: 3px; padding: 1px 0; }
+
+.rows { margin-top: 16px; display: grid; gap: 8px; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--panel); transition: border-color .15s, box-shadow .15s, opacity .15s; }
+.row.active { border-color: var(--blue); box-shadow: 0 0 0 3px var(--soft); }
+.row.answered:not(.active) { opacity: .75; }
+.row .what { font-weight: 600; }
+.row .what .sub { display: block; font-weight: 400; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.tag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--soft); color: var(--blue); vertical-align: 1px; }
+.opts { display: flex; gap: 6px; }
+.opt { min-width: 78px; border: 1.5px solid var(--line); background: var(--panel); border-radius: 10px; padding: 6px 8px 5px; cursor: pointer; text-align: center; line-height: 1.2; transition: transform .08s, background .15s, border-color .15s; }
+.opt:hover { transform: translateY(-1px); border-color: var(--c); }
+.opt .bar { height: 4px; border-radius: 2px; background: var(--c); margin: 0 auto 5px; width: 60%; }
+.opt b { display: block; font-size: 14px; font-weight: 650; }
+.opt kbd { font: 11px ui-monospace, monospace; color: var(--muted); }
+.opt.on { background: var(--c); border-color: var(--c); color: #fff; }
+.opt.on .bar { background: #fff; } .opt.on kbd { color: rgba(255,255,255,.8); }
+
+.nav { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+.nav button { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 5px 12px; cursor: pointer; color: var(--muted); }
+.nav textarea { flex: 1; min-height: 34px; max-height: 90px; resize: vertical; border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; font: 14px/1.4 inherit; background: var(--panel); color: var(--ink); }
+
+.cover { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 5; }
+.cover.show { display: flex; }
+.card { background: var(--panel); border-radius: 16px; padding: 28px; max-width: 420px; text-align: center; box-shadow: var(--shadow); }
+.card .big { font-size: 44px; line-height: 1; }
+.card button { margin-top: 14px; }
+
+@media (max-width: 700px) {
+  header { flex-wrap: wrap; }
+  .dots { order: 3; flex: 1 1 100%; flex-wrap: nowrap; overflow-x: auto; padding: 3px 3px 4px; }
+  .dot { flex: 0 0 12px; }
+  main { padding: 12px 12px 32px; }
+  .row { grid-template-columns: 1fr; gap: 8px; }
+  .opts { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+  .opt { min-width: 0; } .opt kbd { display: none; } .opt b { font-size: 13px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="who" id="who"></div>
+  <div class="dots" id="dots"></div>
+  <button class="save" id="save" type="button"></button>
+</header>
+<main>
+  <div class="count" id="count"></div>
+  <div id="blocks"></div>
+  <div class="rows" id="rows"></div>
+  <div class="nav">
+    <button type="button" id="back">&larr; Back</button>
+    <textarea id="note" placeholder="Note (optional)" rows="1"></textarea>
+    <button type="button" id="next">Next &rarr;</button>
+  </div>
+</main>
+<div class="cover" id="cover">
+  <div class="card">
+    <div class="big">&#10003;</div>
+    <h2>All done</h2>
+    <p id="doneText"></p>
+    <button class="save ready" id="saveDone" type="button">Download answers</button>
+    <div><button class="save" id="closeDone" type="button">Back to the review</button></div>
+  </div>
+</div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = "matchpoint-" + DATA.file + "-" + DATA.version;
+const $ = (id) => document.getElementById(id);
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { answers = {}; }
+const store = () => { try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {} };
+const answerOf = (id) => answers[id] || (answers[id] = { rows: {}, note: "", seconds: 0 });
+const complete = (it) => { const x = answers[it.id]; return !!x && it.rows.every((r) => x.rows[r.key]); };
+const started = (it) => { const x = answers[it.id]; return !!x && it.rows.some((r) => x.rows[r.key]); };
+const doneCount = () => DATA.items.filter(complete).length;
+let at = Math.max(0, DATA.items.findIndex((it) => !complete(it))), shownAt = Date.now(), coverSeen = false;
+
+function activeRow(it) { const x = answers[it.id] || { rows: {} }; return it.rows.findIndex((r) => !x.rows[r.key]); }
+
+function render() {
+  const it = DATA.items[at], x = answerOf(it.id), active = activeRow(it);
+  $("who").textContent = DATA.title;
+  $("count").textContent = `${at + 1} of ${DATA.items.length}`;
+  // text blocks. A block with spans highlights the part that belongs to the open row
+  const blocks = $("blocks"); blocks.innerHTML = "";
+  for (const b of it.blocks) {
+    const box = document.createElement("div"); box.className = "box";
+    if (b.label) box.append(Object.assign(document.createElement("div"), { className: "label", textContent: b.label }));
+    const p = document.createElement("p"); p.className = "text" + (b.text ? "" : " empty");
+    const row = it.rows[active >= 0 ? active : -1];
+    if (b.spans && row && row.span && b.text) {
+      const [s, e] = row.span;
+      const m = document.createElement("mark"); m.textContent = b.text.slice(s, e);
+      p.append(b.text.slice(0, s), m, b.text.slice(e));
+    } else p.textContent = b.text || "(left blank)";
+    box.append(p);
+    if (b.small) box.append(Object.assign(document.createElement("div"), { className: "small", textContent: b.small }));
+    blocks.append(box);
+  }
+  // one row per question, with its buttons
+  const rows = $("rows"); rows.innerHTML = "";
+  it.rows.forEach((r, i) => {
+    const row = document.createElement("div");
+    row.className = "row" + (i === active ? " active" : "") + (x.rows[r.key] ? " answered" : "");
+    const what = document.createElement("div"); what.className = "what"; what.textContent = r.label;
+    for (const t of r.tags || []) what.append(Object.assign(document.createElement("span"), { className: "tag", textContent: t }));
+    if (r.sub) what.append(Object.assign(document.createElement("span"), { className: "sub", textContent: r.sub }));
+    const opts = document.createElement("div"); opts.className = "opts";
+    const options = DATA.options[r.options]; opts.style.setProperty("--n", options.length);
+    options.forEach((o, k) => {
+      const b = document.createElement("button"); b.type = "button";
+      b.className = "opt" + (x.rows[r.key] === o.v ? " on" : ""); b.style.setProperty("--c", `var(--${o.c})`);
+      b.innerHTML = `<div class="bar"></div><b></b><kbd>${k + 1}</kbd>`; b.querySelector("b").textContent = o.t;
+      b.addEventListener("click", () => choose(i, o.v));
+      opts.append(b);
+    });
+    row.append(what, opts); rows.append(row);
+  });
+  $("note").value = x.note || "";
+  $("back").disabled = at === 0;
+  dots();
+  shownAt = Date.now();
+}
+
+function dots() {
+  const box = $("dots"); box.innerHTML = "";
+  DATA.items.forEach((it, i) => {
+    const d = document.createElement("button"); d.type = "button";
+    d.className = "dot" + (complete(it) ? " done" : started(it) ? " half" : "") + (i === at ? " here" : "");
+    d.title = String(i + 1); d.addEventListener("click", () => go(i)); box.append(d);
+  });
+  const n = doneCount(), all = DATA.items.length;
+  $("save").textContent = n === all ? "Download answers \u2713" : `Download answers (${n}/${all})`;
+  $("save").classList.toggle("ready", n === all);
+}
+
+function keepTime() {
+  const it = DATA.items[at]; if (!it) return;
+  if (!document.hidden) answerOf(it.id).seconds += Math.min((Date.now() - shownAt) / 1000, 600);
+  shownAt = Date.now(); store();
+}
+
+function choose(i, v) {
+  const it = DATA.items[at], x = answerOf(it.id), key = it.rows[i].key, was = complete(it);
+  x.rows[key] = x.rows[key] === v ? "" : v;   // a second click on the same answer clears it
+  x.at = new Date().toISOString(); keepTime(); render();
+  if (!was && complete(it)) setTimeout(() => { if (DATA.items[at] === it) next(); }, 350);
+}
+
+function go(i) {
+  keepTime(); answerOf(DATA.items[at].id).note = $("note").value; store();
+  at = Math.max(0, Math.min(DATA.items.length - 1, i)); render(); window.scrollTo(0, 0);
+}
+function next() {
+  const all = DATA.items.length;
+  if (doneCount() === all && !coverSeen) { coverSeen = true; keepTime(); $("doneText").textContent = `You finished all ${all}. Please send the file to the team.`; $("cover").classList.add("show"); return; }
+  for (let j = 1; j <= all; j++) { const i = (at + j) % all; if (!complete(DATA.items[i])) return go(i); }
+  go(Math.min(at + 1, all - 1));
+}
+
+function download() {
+  keepTime();
+  const esc = (s) => `"${String(s ?? "").replace(/"/g, '""')}"`;
+  const lines = [["item_id", "question", "answer", "note", "seconds", "answered_at"].join(",")];
+  for (const it of DATA.items) {
+    const x = answers[it.id] || { rows: {} };
+    for (const r of it.rows) lines.push([it.id, r.key, x.rows[r.key] || "", x.note || "", Math.round(x.seconds || 0), x.at || ""].map(esc).join(","));
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" }));
+  a.download = DATA.file; document.body.append(a); a.click(); a.remove();
+}
+
+$("back").addEventListener("click", () => go(at - 1));
+$("next").addEventListener("click", () => go(at + 1));
+$("save").addEventListener("click", download);
+$("saveDone").addEventListener("click", download);
+$("closeDone").addEventListener("click", () => $("cover").classList.remove("show"));
+$("note").addEventListener("input", () => { answerOf(DATA.items[at].id).note = $("note").value; store(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) keepTime(); else shownAt = Date.now(); });
+window.addEventListener("beforeunload", keepTime);
+window.addEventListener("storage", (e) => { if (e.key === KEY && e.newValue) { try { answers = JSON.parse(e.newValue); render(); } catch (err) {} } });
+document.addEventListener("keydown", (e) => {
+  if (e.target === $("note")) return;
+  const it = DATA.items[at], i = activeRow(it), row = it.rows[i >= 0 ? i : it.rows.length - 1];
+  const o = DATA.options[row.options][Number(e.key) - 1];
+  if (o) { choose(i >= 0 ? i : it.rows.length - 1, o.v); e.preventDefault(); }
+  else if (e.key === "ArrowRight") go(at + 1);
+  else if (e.key === "ArrowLeft") go(at - 1);
+});
+render();
+</script>
+</body>
+</html>
