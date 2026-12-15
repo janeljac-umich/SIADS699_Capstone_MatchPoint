@@ -20,14 +20,14 @@ To access the MatchPooint App visit this site: https://lovable.dev/preview/P32r8
 
 ## Data Access and Usage
 
-The OkCupid dataset was published by Kim and Escobedo-Land (2015) and revised in 2021. It originally contains 59,946 profiles from the San Francisco area.
+The OkCupid dataset was originally published by Kim and Escobedo-Land (2015) and revised in 2021 to address privacy concerns. It originally contains 59,946 profiles from the San Francisco area.
 
-- **Access:** [Original GitHub repository](https://github.com/rudeboybert/JSE_OkCupid/okcupid_codebook_revised.txt). Cleaned data is included in `data/processed/`.
-- **Permission:** OkCupid granted the authors permission to use the dataset on the condition that it remains public, as stated in the original repository and paper. No separate dataset license is specified. 
-	- https://github.com/rudeboybert/JSE_OkCupid/blob/master/okcupid_codebook_revised.txt#L8C141-L8C141
-	- https://www.tandfonline.com/action/showCopyRight?scroll=top&doi=10.1080%2F26939169.2021.1930812
+- **Access:** [Original GitHub repository](https://github.com/rudeboybert/JSE_OkCupid). Cleaned data is included in `data/processed/`.
+- **Permission:** OkCupid granted the authors permission to use the dataset under the condition that it remains public, as stated in the [revised dataset codebook](https://github.com/rudeboybert/JSE_OkCupid/blob/master/okcupid_codebook_revised.txt#L8) and the [original paper's Acknowledgements section](https://github.com/rudeboybert/JSE_OkCupid/blob/master/JSE_revised.Rnw). No separate dataset license is specified.
 - **Privacy:** Usernames are excluded. Links and email addresses are removed during preprocessing.
-- **Citation:** Kim, A. Y., & Escobedo-Land, A. (2015). [OkCupid Profile Data for Introductory Statistics and Data Science Courses](https://doi.org/10.1080/10691898.2015.11889737).
+- **Citations:**
+- Kim, A. Y., & Escobedo-Land, A. (2015). [OkCupid Profile Data for Introductory Statistics and Data Science Courses](https://doi.org/10.1080/10691898.2015.11889737).
+- [2021 publication addressing the OkCupid dataset](https://doi.org/10.1080/26939169.2021.1930812).
 
 ## Repository Structure
 
@@ -90,4 +90,4 @@ The notebooks reuse saved files in `model_outputs/` when they exist. Keep the fo
 - `model_outputs/llm_labels/deberta_top5.csv` and `deberta_top5_details.csv`: Full-pool rankings (about 10 hours to rerun).
 - `model_outputs/web/*review_template.html`: Human review templates.
 
-The other files in `model_outputs/` are recreated by rerunning notebooks 04, 07, 08, 08a–08d and 10.
+Note: `model_outputs/people.parquet`, the master profile table (57,797 profiles, 156 MB), is excluded due to GitHub's file size limit. It can be reproduced by running notebook 04 and is required by downstream recommendation and evaluation notebooks. Other files in `model_outputs/` can be recreated by rerunning notebooks 04, 07, 08, 08a–08d and 10.
