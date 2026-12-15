@@ -2,6 +2,9 @@
 
 MatchPoint is a dating recommendation tool built using OkCupid profile essays. We use essay 9 to understand what people are looking for and essays 0–8 to learn about them. The goal is to find matches that work for both people.
 
+To access the MatchPooint App visit this site:
+https://lovable.dev/preview/P32r8MSlGxY8L7zLUm1C9dwFGuI3cM2b
+
 ## What’s in this repo
 
 - `data/processed/`: cleaned OkCupid and PANDORA data
